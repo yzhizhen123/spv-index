@@ -2,6 +2,19 @@
 
 个人开发者、无海外服务器、无个人网站 —— 这套文件就是按这个前提写的：**纯静态，丢进 GitHub Pages 就有 HTTPS 链接**，不需要服务器、不需要域名、不需要备案。
 
+## 已发布（2026-12-12，全部实测 200）
+
+| 用途 | 线上地址 |
+|---|---|
+| 仓库 | https://github.com/yzhizhen123/spv-legal |
+| 落地页 | https://yzhizhen123.github.io/spv-legal/ |
+| **隐私政策**（填 ASC 用） | https://yzhizhen123.github.io/spv-legal/privacy-policy.html |
+| 使用条款 / EULA | https://yzhizhen123.github.io/spv-legal/terms-of-use.html |
+
+三份页面均返回 `HTTP 200` + `content-type: text/html`，落地页两个链接可互相跳转。
+
+改内容的方式：编辑 `privacy-policy.md` / `terms-of-use.md` → `python3 工具-md转html.py` → `git push`，约 1 分钟后线上更新。**不要直接改 HTML**，下次生成会被覆盖。
+
 ## 文件
 
 | 文件 | 用途 | 是否需要上传 |
