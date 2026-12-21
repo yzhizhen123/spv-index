@@ -19,7 +19,8 @@
 
 | 文件 | 用途 | 是否需要上传 |
 |---|---|---|
-| `index.html` | 落地页，链到下面两份（App 里「隐私政策」入口也可指这里） | 是 |
+| `index.html` | 产品落地页（Hero/功能/截图/隐私/PRO，页脚链到下面两份法律文档） | 是 |
+| `assets/` | 产品页截图（6 张英文，宽度 1400 JPEG，共约 650KB） | 是 |
 | `privacy-policy.html` | **隐私政策**（App Store Connect 的 Privacy Policy URL 填这个） | 是 |
 | `terms-of-use.html` | **使用条款 / EULA**（含订阅自动续费条款） | 是 |
 | `privacy-policy.md` / `terms-of-use.md` | 同内容 Markdown 源，方便 GitHub 上阅读、留改动记录 | 可选 |

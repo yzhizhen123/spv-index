@@ -1,62 +1,401 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SPV – Legal</title>
-<meta name="description" content="Privacy Policy and Terms of Use for SPV – Private Photo Vault.">
+<title>SPV — Private Photo Vault</title>
+<meta name="description" content="SPV keeps your photos, videos, audio and files in a vault only you can open. No account, no cloud upload — everything stays on your device.">
+<meta name="theme-color" content="#080914">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%238B7CFF'/%3E%3Cstop offset='1' stop-color='%238199FC'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='20' y='28' width='24' height='18' rx='4' fill='none' stroke='white' stroke-width='3'/%3E%3Cpath d='M25 28v-4a7 7 0 0 1 14 0v4' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
 <style>
-:root{--brand:#8B7CFF;--brand2:#819FFC;--ink:#1A2140;--ink2:#3A4256;--ink3:#6E7689;--line:#E3E6F2}
+:root{
+  --bg:#080914;--bg2:#0B0C1B;--panel:#101223;--panel2:#15172b;
+  --line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.14);
+  --ink:#F6F5FF;--muted:#A7A8C4;--dim:#777996;
+  --acc:#A99BFF;--acc2:#7FD4FF;--brand:#8B7CFF;--brand2:#819FFC;
+  --grad:linear-gradient(98deg,#8B7CFF,#819FFC);
+  --grad-txt:linear-gradient(98deg,#D6C8FF,#AEB8FF 45%,#82D8FF);
+}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
-background:#F2F3F9;color:var(--ink);
-font:400 16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-.card{width:100%;max-width:620px;margin:40px 22px;background:#fff;border-radius:14px;
-box-shadow:0 14px 44px rgba(26,33,64,.10);overflow:hidden}
-.bar{height:5px;background:linear-gradient(100deg,var(--brand),var(--brand2))}
-.inner{padding:42px 40px 36px}
-.brand{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:2.2px;
-text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:16px}
-.dot{width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand2))}
-h1{font-size:27px;margin:0 0 10px;font-weight:700;letter-spacing:-.3px}
-p.lead{margin:0 0 26px;color:var(--ink2);font-size:15px}
-a.item{display:flex;align-items:center;gap:14px;padding:16px 16px;border:1px solid var(--line);
-border-radius:10px;text-decoration:none;color:inherit;margin-bottom:12px;transition:.16s}
-a.item:hover{border-color:#C9CDF2;box-shadow:0 6px 18px rgba(139,124,255,.14);transform:translateY(-1px)}
-.ico{width:38px;height:38px;border-radius:9px;flex:0 0 38px;display:flex;align-items:center;
-justify-content:center;background:linear-gradient(135deg,rgba(139,124,255,.16),rgba(129,159,252,.12));
-font-size:18px}
-.t{font-weight:650;font-size:15px}
-.s{font-size:12.5px;color:var(--ink3);margin-top:2px}
-.foot{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink3)}
-.foot a{color:#5B62C9;text-decoration:none}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(1100px 700px at 82% -8%,rgba(129,159,252,.18),transparent 60%),
+             radial-gradient(900px 700px at -6% 12%,rgba(139,124,255,.16),transparent 62%)}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:750;
+  letter-spacing:.19em;text-transform:uppercase;color:var(--acc)}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 14px var(--acc)}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+h1{font-size:clamp(44px,6.4vw,80px)}
+h2{font-size:clamp(30px,4.2vw,52px)}
+.grad{background:var(--grad-txt);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:clamp(16px,1.7vw,19px);line-height:1.6;font-weight:400}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  background:rgba(8,9,20,.72);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1180px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:11px}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:var(--grad);display:grid;place-items:center;
+  box-shadow:0 6px 18px rgba(139,124,255,.4)}
+.logo .mark svg{width:20px;height:20px}
+.logo b{font-size:18px;letter-spacing:-.02em}
+.logo span{font-size:10px;letter-spacing:.16em;color:var(--dim);text-transform:uppercase;font-weight:700;margin-left:2px}
+.nav-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:12px;
+  background:var(--grad);color:#fff;font-weight:700;font-size:14px;box-shadow:0 8px 22px rgba(139,124,255,.3);
+  transition:transform .18s,box-shadow .18s}
+.nav-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(139,124,255,.45)}
+.nav-btn svg{width:16px;height:16px}
+
+/* hero */
+.hero{padding:clamp(56px,8vw,104px) 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,72px);align-items:center}
+.hero h1{margin:20px 0 22px}
+.hero .lead{max-width:540px}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:34px}
+.abtn{display:inline-flex;align-items:center;gap:11px;padding:13px 22px;border-radius:14px;
+  background:var(--grad);color:#fff;transition:transform .18s,box-shadow .18s;
+  box-shadow:0 12px 30px rgba(139,124,255,.35)}
+.abtn:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(139,124,255,.5)}
+.abtn svg{width:26px;height:26px}
+.abtn .t{display:flex;flex-direction:column;line-height:1.1;text-align:left}
+.abtn .t small{font-size:10px;font-weight:500;opacity:.9}
+.abtn .t b{font-size:17px;font-weight:700;letter-spacing:-.01em}
+.cta-note{font-size:13px;color:var(--dim);display:flex;align-items:center;gap:7px}
+.cta-note svg{width:15px;height:15px;color:var(--acc2)}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-visual::before{content:"";position:absolute;width:78%;height:78%;top:11%;left:11%;border-radius:50%;
+  background:radial-gradient(circle,rgba(139,124,255,.4),transparent 68%);filter:blur(28px)}
+.hero-visual img{position:relative;width:min(100%,390px);border-radius:30px;
+  box-shadow:0 40px 90px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.09);transform:rotate(2deg)}
+.float{position:absolute;background:rgba(20,22,42,.86);backdrop-filter:blur(12px);border:1px solid var(--line2);
+  border-radius:14px;padding:11px 15px;font-size:13px;font-weight:650;display:flex;align-items:center;gap:9px;
+  box-shadow:0 12px 34px rgba(0,0,0,.45);z-index:2}
+.float .ic{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:rgba(139,124,255,.2)}
+.float .ic svg{width:15px;height:15px}
+.float.a{top:14%;left:-3%;animation:fl 6s ease-in-out infinite}
+.float.b{bottom:16%;right:-4%;animation:fl 6s ease-in-out infinite 1.4s}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* trust strip */
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.02)}
+.trust-in{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 44px;padding:24px 28px}
+.trust-in span{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;font-weight:600}
+.trust-in svg{width:19px;height:19px;color:var(--acc)}
+
+/* section base */
+section{padding:clamp(70px,9vw,120px) 0}
+.sec-head{text-align:center;max-width:720px;margin:0 auto 56px}
+.sec-head .eyebrow{margin-bottom:16px}
+.sec-head h2{margin-bottom:16px}
+.sec-head p{color:var(--muted);font-size:16px;line-height:1.65;margin:0}
+
+/* bento features */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);
+  border-radius:26px;padding:32px;position:relative;overflow:hidden;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-5px);border-color:rgba(169,155,255,.4)}
+.card .num{position:absolute;top:24px;right:28px;font-size:13px;font-weight:750;letter-spacing:.1em;color:var(--dim)}
+.card .ic{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;margin-bottom:22px;
+  background:linear-gradient(135deg,rgba(139,124,255,.22),rgba(129,159,252,.12));border:1px solid rgba(169,155,255,.2)}
+.card .ic svg{width:25px;height:25px;color:var(--acc)}
+.card h3{font-size:23px;margin-bottom:11px}
+.card p{color:var(--muted);font-size:15px;line-height:1.62;margin:0}
+.card.wide{grid-column:span 7}
+.card.small{grid-column:span 5}
+.card.third{grid-column:span 4}
+.card .mini{position:absolute;right:-14px;bottom:-20px;width:180px;opacity:.5;transform:rotate(9deg);pointer-events:none;
+  mask-image:linear-gradient(180deg,#000,transparent)}
+.card.tall{min-height:290px}
+
+/* showcase */
+.showcase{background:linear-gradient(180deg,transparent,rgba(139,124,255,.05),transparent)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gallery figure{margin:0;border-radius:22px;overflow:hidden;background:var(--panel);border:1px solid var(--line);
+  transition:transform .22s,border-color .22s}
+.gallery figure:hover{transform:translateY(-6px);border-color:rgba(169,155,255,.45)}
+.gallery img{width:100%;aspect-ratio:1206/2622;object-fit:cover}
+
+/* privacy split */
+.privacy-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:center}
+.privacy-copy .eyebrow{margin-bottom:16px}
+.privacy-copy h2{margin-bottom:20px}
+.privacy-copy p{color:var(--muted);font-size:16px;line-height:1.7;margin-bottom:16px}
+.plist{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:16px}
+.plist li{display:flex;gap:14px;align-items:flex-start}
+.plist .ch{flex:0 0 30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  background:rgba(127,212,255,.12);border:1px solid rgba(127,212,255,.22)}
+.plist .ch svg{width:17px;height:17px;color:var(--acc2)}
+.plist b{display:block;font-size:15.5px;margin-bottom:3px}
+.plist span{color:var(--muted);font-size:14px;line-height:1.5}
+.privacy-art{position:relative;background:linear-gradient(160deg,var(--panel2),var(--panel));
+  border:1px solid var(--line);border-radius:30px;padding:44px;min-height:420px;display:flex;flex-direction:column;
+  justify-content:center;gap:16px;overflow:hidden}
+.privacy-art::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 300px at 70% 20%,rgba(139,124,255,.18),transparent 65%)}
+.pa-row{position:relative;display:flex;align-items:center;gap:18px;padding:18px 20px;border-radius:16px;
+  background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.pa-row .ic{width:42px;height:42px;border-radius:12px;background:var(--grad);display:grid;place-items:center;flex:0 0 42px}
+.pa-row .ic svg{width:21px;height:21px}
+.pa-row b{font-size:16px;display:block}
+.pa-row small{color:var(--dim);font-size:13px}
+.pa-row .ok{margin-left:auto;color:var(--acc2);font-size:13px;font-weight:700}
+
+/* pro */
+.pro{text-align:center}
+.pro-box{max-width:820px;margin:0 auto;background:linear-gradient(150deg,rgba(139,124,255,.16),rgba(20,22,40,.7));
+  border:1px solid rgba(169,155,255,.28);border-radius:32px;padding:clamp(36px,6vw,64px)}
+.pro-box .crown{width:58px;height:58px;border-radius:17px;background:var(--grad);display:grid;place-items:center;margin:0 auto 22px;
+  box-shadow:0 12px 30px rgba(139,124,255,.4)}
+.pro-box .crown svg{width:30px;height:30px}
+.pro-box h2{margin-bottom:16px}
+.pro-box p{color:var(--muted);font-size:16px;line-height:1.65;max-width:560px;margin:0 auto 30px}
+.pro-feats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:34px}
+.pro-feats span{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;
+  padding:9px 16px;font-size:13.5px;font-weight:600;display:flex;align-items:center;gap:7px}
+.pro-feats svg{width:14px;height:14px;color:var(--acc2)}
+.pro .abtn{margin:0 auto}
+
+/* final cta */
+.final{text-align:center;padding:clamp(80px,10vw,130px) 0}
+.final h2{margin-bottom:18px}
+.final p{color:var(--muted);font-size:17px;margin-bottom:34px}
+.final .abtn{margin:0 auto 18px}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:52px 0 40px}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+.foot-brand{display:flex;align-items:center;gap:11px}
+.foot-brand .mark{width:34px;height:34px;border-radius:10px;background:var(--grad);display:grid;place-items:center}
+.foot-brand .mark svg{width:20px;height:20px}
+.foot-brand b{font-size:18px}
+.foot-links{display:flex;flex-wrap:wrap;gap:26px}
+.foot-links a{color:var(--muted);font-size:14px;font-weight:600;transition:color .16s}
+.foot-links a:hover{color:var(--ink)}
+.foot-bot{padding-top:26px;color:var(--dim);font-size:12.5px;line-height:1.8;display:flex;flex-wrap:wrap;
+  justify-content:space-between;gap:12px}
+.foot-bot a{color:var(--acc)}
+.legal-note{max-width:100%;color:var(--dim);font-size:12px;margin-top:6px}
+
+@media(max-width:900px){
+  .hero-grid,.privacy-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;margin-bottom:10px}
+  .hero-visual img{width:min(100%,320px)}
+  .float.a{left:6%}.float.b{right:6%}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .card.wide,.card.small,.card.third{grid-column:span 12}
+  .card .mini{display:none}
+}
+@media(max-width:600px){
+  .wrap{padding:0 20px}
+  .nav-in{padding:12px 20px}
+  .logo span{display:none}
+  .nav-btn{padding:9px 14px;font-size:13px}
+  .nav-btn svg{width:14px;height:14px}
+  .gallery{grid-template-columns:1fr}
+  .hero-cta{gap:14px}
+  .abtn{padding:12px 18px}
+  .sec-head{margin-bottom:40px}
+  .card,.pro-box{padding:26px}
+  .privacy-art{padding:26px;min-height:auto}
+  .float{display:none}
+}
 </style>
 </head>
 <body>
-<div class="card">
-  <div class="bar"></div>
-  <div class="inner">
-    <div class="brand"><span class="dot"></span>SPV · Legal</div>
-    <h1>SPV – Private Photo Vault</h1>
-    <p class="lead">The documents below govern your use of the SPV iOS app. Both are available in English.</p>
 
-    <a class="item" href="privacy-policy.html">
-      <div class="ico">🔒</div>
-      <div><div class="t">Privacy Policy</div>
-      <div class="s">What stays on your device, what third-party services receive, your rights</div></div>
+<!-- NAV -->
+<nav>
+  <div class="nav-in">
+    <a href="#top" class="logo">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none"><rect x="6" y="10" width="12" height="9" rx="2.5" stroke="white" stroke-width="1.8"/><path d="M8.5 10V7.5a3.5 3.5 0 0 1 7 0V10" stroke="white" stroke-width="1.8"/></svg></span>
+      <b>SPV</b><span>Private Photo Vault</span>
     </a>
+    <a href="#download" class="nav-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v11m0 0-4-4m4 4 4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/></svg>Get the app</a>
+  </div>
+</nav>
 
-    <a class="item" href="terms-of-use.html">
-      <div class="ico">📄</div>
-      <div><div class="t">Terms of Use (EULA)</div>
-      <div class="s">Licence, subscriptions and auto-renewal, refunds, liability</div></div>
-    </a>
-
-    <div class="foot">
-      App Store ID 6751084207 · Bundle ID com.zz.MyPrivateFile ·
-      Questions: <a href="mailto:a26225737@gmail.com">a26225737@gmail.com</a>
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="dot"></span>Private Photo Vault for iPhone &amp; iPad</span>
+      <h1>Keep what's yours,<br><span class="grad">yours alone.</span></h1>
+      <p class="lead">A private vault for your photos, videos, voice notes and files. Locked with your password or Face ID — and stored only on your device, never in the cloud.</p>
+      <div class="hero-cta">
+        <a href="#download" class="abtn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.5 2-3.7 2.1-3.8-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.7.9-.8 0-1.9-.9-3.1-.8-1.6 0-3 .9-3.9 2.3-1.6 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3.1-.7s1.9.7 3.1.7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.3-.9-2.3-3.5ZM14.1 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3.1 1.1.1 2.2-.6 2.9-1.4Z"/></svg>
+          <span class="t"><small>Download on the</small><b>App Store</b></span>
+        </a>
+        <span class="cta-note"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4 6v5c0 4.5 3.2 8.3 8 10 4.8-1.7 8-5.5 8-10V6l-8-3Z" stroke="currentColor" stroke-width="1.8"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8"/></svg>Free to download · No account needed</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="assets/01_unlock.jpg" alt="SPV unlock screen with passcode, pattern and Face ID options">
+      <div class="float a"><span class="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.8"/></svg></span>Face ID unlock</div>
+      <div class="float b"><span class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4 6v5c0 4.5 3.2 8.3 8 10 4.8-1.7 8-5.5 8-10V6l-8-3Z" stroke="currentColor" stroke-width="1.8"/></svg></span>On-device only</div>
     </div>
   </div>
+</header>
+
+<!-- TRUST STRIP -->
+<div class="trust">
+  <div class="trust-in">
+    <span><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c0-3.3 3-6 7-6s7 2.7 7 6" stroke="currentColor" stroke-width="1.8"/></svg>No account, no sign-up</span>
+    <span><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16v12H4z" stroke="currentColor" stroke-width="1.8"/><path d="M8 7V5a4 4 0 0 1 8 0v2" stroke="currentColor" stroke-width="1.8"/></svg>Everything stays on your device</span>
+    <span><svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5" stroke="currentColor" stroke-width="1.8"/><path d="M18 3v4h-4M6 21v-4h4" stroke="currentColor" stroke-width="1.8"/></svg>No cloud upload of your vault</span>
+  </div>
 </div>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="dot"></span>Built for real privacy</span>
+      <h2>One app. <span class="grad">Every kind of secret.</span></h2>
+      <p>More than a photo lock. SPV is a complete private space with the tools to keep it hidden and keep it safe.</p>
+    </div>
+    <div class="bento">
+      <article class="card wide tall">
+        <span class="num">01</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3>Two passwords. Two worlds.</h3>
+        <p>Keep a second, completely separate vault that opens only with its own code. What's in there stays there — even if someone knows your main password.</p>
+        <img class="mini" src="assets/02_two_spaces.jpg" alt="">
+      </article>
+      <article class="card small tall">
+        <span class="num">02</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16v12H4z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="13" r="3" stroke="currentColor" stroke-width="1.8"/><path d="M9 4h6" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3>Caught on camera.</h3>
+        <p>After too many wrong passwords, the front camera quietly snaps a photo. Open View Intruders to see who tried.</p>
+        <img class="mini" src="assets/03_intrusion.jpg" alt="">
+      </article>
+      <article class="card third">
+        <span class="num">03</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="6" y="6" width="12" height="12" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M9 12h6M12 9v6" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3>Hide in plain sight.</h3>
+        <p>Swap the app icon for one that blends right into your home screen. Only you know which one is SPV.</p>
+      </article>
+      <article class="card third">
+        <span class="num">04</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M5 8l7-5 7 5" stroke="currentColor" stroke-width="1.8"/><path d="M5 8v8l7 5 7-5V8" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3>Face down. Gone.</h3>
+        <p>Lay the phone face down to close the app instantly — or jump straight to the App Store or Safari.</p>
+      </article>
+      <article class="card third">
+        <span class="num">05</span>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="1.8"/><circle cx="8.5" cy="11" r="1.8" stroke="currentColor" stroke-width="1.6"/><path d="m5 17 4-4 3 2 3-3 4 4" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <h3>More than photos.</h3>
+        <p>Vault videos, audio, documents and ID copies. Record voice notes and snap private shots — all in one place.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SHOWCASE -->
+<section class="showcase" id="screenshots">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="dot"></span>A closer look</span>
+      <h2>See it in <span class="grad">action.</span></h2>
+      <p>A clean, focused interface that keeps your private world one tap away — and everyone else out.</p>
+    </div>
+    <div class="gallery">
+      <figure><img src="assets/01_unlock.jpg" alt="Multiple unlock options"></figure>
+      <figure><img src="assets/02_two_spaces.jpg" alt="Two private spaces"></figure>
+      <figure><img src="assets/03_intrusion.jpg" alt="Intruder alarm"></figure>
+      <figure><img src="assets/04_custom_icon.jpg" alt="Custom app icon"></figure>
+      <figure><img src="assets/05_emergency.jpg" alt="Emergency switch"></figure>
+      <figure><img src="assets/06_all_in_one.jpg" alt="All-in-one vault"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section id="privacy">
+  <div class="wrap privacy-grid">
+    <div class="privacy-copy">
+      <span class="eyebrow"><span class="dot"></span>Privacy by design</span>
+      <h2>Your vault never leaves your device.</h2>
+      <p>SPV has no account system and no server for your content. Everything you store is created and kept inside the app's private storage on your device. We can't see it, and there's nothing of yours for us to upload.</p>
+      <p>We never sell your personal information. Purchases are handled entirely by Apple, so we never see your payment details.</p>
+      <ul class="plist">
+        <li><span class="ch"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2"/></svg></span><div><b>Stored locally</b><span>Photos, videos, audio and files live only in the app's private storage.</span></div></li>
+        <li><span class="ch"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2"/></svg></span><div><b>You control backups</b><span>Backups and transfers go only to a destination you choose — never to us.</span></div></li>
+        <li><span class="ch"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2"/></svg></span><div><b>Delete means deleted</b><span>Remove the app and its data is gone. We hold no copy to recover.</span></div></li>
+      </ul>
+    </div>
+    <div class="privacy-art">
+      <div class="pa-row"><span class="ic"><svg viewBox="0 0 24 24" fill="none"><rect x="5" y="10" width="14" height="10" rx="2.5" stroke="white" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="white" stroke-width="1.8"/></svg></span><div><b>Your device</b><small>Where your vault actually lives</small></div><span class="ok">100%</span></div>
+      <div class="pa-row"><span class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 0 1 14-5M20 12a8 8 0 0 1-14 5" stroke="white" stroke-width="1.8"/></svg></span><div><b>Our servers</b><small>No copy of your content, ever</small></div><span class="ok">0%</span></div>
+      <div class="pa-row"><span class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4 6v5c0 4.5 3.2 8.3 8 10 4.8-1.7 8-5.5 8-10V6l-8-3Z" stroke="white" stroke-width="1.8"/></svg></span><div><b>Third parties</b><small>Only aggregate analytics and ads, if any</small></div><span class="ok">Opt-in</span></div>
+      <a href="privacy-policy.html" style="position:relative;text-align:center;color:var(--acc);font-size:14px;font-weight:650;margin-top:6px">Read the full Privacy Policy →</a>
+    </div>
+  </div>
+</section>
+
+<!-- PRO -->
+<section class="pro" id="pro">
+  <div class="wrap">
+    <div class="pro-box">
+      <div class="crown"><svg viewBox="0 0 24 24" fill="none"><path d="m3 8 4 4 5-7 5 7 4-4-2 11H5L3 8Z" stroke="white" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+      <h2>More room with <span class="grad">SPV PRO</span></h2>
+      <p>SPV is free to use with ads. SPV PRO removes ads and unlocks extra features — with a monthly plan, a yearly plan, or a one-time lifetime purchase.</p>
+      <div class="pro-feats">
+        <span><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2"/></svg>No ads</span>
+        <span><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2"/></svg>Extra features</span>
+        <span><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2"/></svg>Lifetime option</span>
+        <span><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2"/></svg>Manage in Settings</span>
+      </div>
+      <a href="#download" class="abtn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.5 2-3.7 2.1-3.8-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.7.9-.8 0-1.9-.9-3.1-.8-1.6 0-3 .9-3.9 2.3-1.6 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3.1-.7s1.9.7 3.1.7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.3-.9-2.3-3.5ZM14.1 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3.1 1.1.1 2.2-.6 2.9-1.4Z"/></svg>
+        <span class="t"><small>Download on the</small><b>App Store</b></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="download">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span>Ready when you are</span>
+    <h2 style="margin:16px 0 0">Your private space is <span class="grad">one tap away.</span></h2>
+    <p>Download SPV for free. Set your password. Move what matters.</p>
+    <a href="https://apps.apple.com/us/app/hideit-private-photo-vault/id6751084207" target="_blank" rel="noopener" class="abtn">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.7c0-2.5 2-3.7 2.1-3.8-1.1-1.7-2.9-1.9-3.6-1.9-1.5-.2-3 .9-3.7.9-.8 0-1.9-.9-3.1-.8-1.6 0-3 .9-3.9 2.3-1.6 2.9-.4 7.2 1.2 9.5.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3.1-.7s1.9.7 3.1.7c1.3 0 2.1-1.1 2.9-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.3-.9-2.3-3.5ZM14.1 5.2c.7-.8 1.1-2 1-3.2-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3.1 1.1.1 2.2-.6 2.9-1.4Z"/></svg>
+      <span class="t"><small>Download on the</small><b>App Store</b></span>
+    </a>
+    <div><span class="cta-note"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4 6v5c0 4.5 3.2 8.3 8 10 4.8-1.7 8-5.5 8-10V6l-8-3Z" stroke="currentColor" stroke-width="1.8"/></svg>iPhone and iPad · iOS 15.0 or later</span></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="none"><rect x="6" y="10" width="12" height="9" rx="2.5" stroke="white" stroke-width="1.8"/><path d="M8.5 10V7.5a3.5 3.5 0 0 1 7 0V10" stroke="white" stroke-width="1.8"/></svg></span>
+        <b>SPV</b>
+      </div>
+      <div class="foot-links">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#privacy">Privacy</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+        <a href="mailto:a26225737@gmail.com">Contact</a>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <div>© 2026 SPV — Private Photo Vault. All rights reserved.</div>
+      <div>SPV is an independent app, not affiliated with Apple. Apple and the Apple logo are trademarks of Apple Inc.</div>
+    </div>
+  </div>
+</footer>
+
 </body>
 </html>
