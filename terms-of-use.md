@@ -55,13 +55,13 @@ The App offers the following auto-renewable subscriptions. The product names and
 
 | Subscription | Product ID | Length | Price (USD, reference) | Renewal |
 |---|---|---|---|---|
-| SPV PRO Monthly | `com.zz.MyPrivateFile.subscription.1.month` | 1 month | US$3.99 per month | Auto-renews monthly |
-| SPV PRO Yearly | `com.zz.MyPrivateFile.subscription.1.year` | 12 months | US$19.99 per year, with a 3-day free trial | Auto-renews every 12 months |
+| SPV PRO Monthly | `com.zz.MyPrivateFile.subscription.1.month` | 1 month | US$3.99 per month, first month free for eligible new subscribers | Auto-renews monthly |
+| SPV PRO Yearly | `com.zz.MyPrivateFile.subscription.1.year` | 12 months | US$19.99 per year | Auto-renews every 12 months |
 
 - **Price:** prices in the App are shown in your local currency and **may differ by region**; the price shown at the moment of purchase is the price that applies.
 - **Payment:** charged to your Apple Account at confirmation of purchase.
 - **Auto-renewal:** each subscription renews automatically for the same length, and your Apple Account is charged for renewal **within 24 hours before the end of the current period**, unless auto-renewal is turned off at least 24 hours before the period ends.
-- **Free trial:** the yearly subscription includes a 3-day free trial for eligible new subscribers. If you do not cancel at least 24 hours before the trial ends, the subscription starts automatically and the yearly price is charged. Eligibility is determined by Apple, typically once per Apple Account. **Any unused portion of a free trial period is forfeited when you purchase a subscription.**
+- **Free trial:** the monthly subscription includes a first-month free trial for eligible new subscribers. If you do not cancel at least 24 hours before the trial ends, the subscription starts automatically and the monthly price is charged. Eligibility is determined by Apple, typically once per Apple Account. **Any unused portion of a free trial period is forfeited when you purchase a subscription.**
 - **Managing and cancelling:** manage or cancel at any time in **iOS Settings → your Apple Account → Subscriptions** (https://apps.apple.com/account/subscriptions), or in the App's purchase screen. Deleting the App does **not** cancel a subscription.
 - Unused portions of a period are not refunded when you cancel, except where required by law.
 
