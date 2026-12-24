@@ -202,7 +202,10 @@ PAGE = """<!DOCTYPE html>
     if(sel.value!==lang) sel.value=lang;
   }}
   var saved=null; try{{ saved=localStorage.getItem(KEY); }}catch(e){{}}
-  apply(saved||'en');
+  var qp=null; try{{ qp=new URLSearchParams(location.search).get('lang'); }}catch(e){{}}
+  var initial=(qp && supported.indexOf(qp)>=0) ? qp : (saved||'en');
+  apply(initial);
+  if(qp && supported.indexOf(qp)>=0){{ try{{ localStorage.setItem(KEY,qp); }}catch(e){{}} }}
   sel.addEventListener('change',function(){{
     apply(sel.value);
     try{{ localStorage.setItem(KEY, sel.value); }}catch(e){{}}

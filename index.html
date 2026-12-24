@@ -463,7 +463,11 @@ footer{border-top:1px solid var(--line);padding:52px 0 40px}
   }
   var saved = null;
   try { saved = localStorage.getItem('spv_lang'); } catch(e){}
-  apply(saved || 'en');
+  var qp = null;
+  try { qp = new URLSearchParams(location.search).get('lang'); } catch(e){}
+  var initial = (qp && D[qp]) ? qp : (saved || 'en');
+  apply(initial);
+  if (qp && D[qp]) { try { localStorage.setItem('spv_lang', qp); } catch(e){} }
   sel.addEventListener('change', function(){
     apply(sel.value);
     try { localStorage.setItem('spv_lang', sel.value); } catch(e){}

@@ -6,10 +6,10 @@
 
 | 用途 | 线上地址 |
 |---|---|
-| 仓库 | https://github.com/yzhizhen123/spv-legal |
-| 落地页 | https://yzhizhen123.github.io/spv-legal/ |
-| **隐私政策**（填 ASC 用） | https://yzhizhen123.github.io/spv-legal/privacy-policy.html |
-| 使用条款 / EULA | https://yzhizhen123.github.io/spv-legal/terms-of-use.html |
+| 仓库 | https://github.com/yzhizhen123/spv-index |
+| 落地页 | https://yzhizhen123.github.io/spv-index/ |
+| **隐私政策**（填 ASC 用） | https://yzhizhen123.github.io/spv-index/privacy-policy.html |
+| 使用条款 / EULA | https://yzhizhen123.github.io/spv-index/terms-of-use.html |
 
 三份页面均返回 `HTTP 200` + `content-type: text/html`，落地页两个链接可互相跳转。
 
@@ -30,13 +30,13 @@
 
 ## 发布到 GitHub Pages（约 3 分钟）
 
-1. 新建一个**public** 仓库，名字随意，建议 `spv-legal`。
+1. 新建一个**public** 仓库，名字随意，建议 `spv-index`。
 2. 把本目录的 `index.html`、`privacy-policy.html`、`terms-of-use.html`（以及两个 `.md`）上传到仓库根目录。
 3. 仓库 → **Settings → Pages** → Source 选 **Deploy from a branch** → Branch 选 `main`，目录选 **/ (root)** → Save。
 4. 等 1 分钟左右，得到地址：
-   - 落地页：`https://<你的用户名>.github.io/spv-legal/`
-   - 隐私政策：`https://<你的用户名>.github.io/spv-legal/privacy-policy.html`
-   - 使用条款：`https://<你的用户名>.github.io/spv-legal/terms-of-use.html`
+   - 落地页：`https://<你的用户名>.github.io/spv-index/`
+   - 隐私政策：`https://<你的用户名>.github.io/spv-index/privacy-policy.html`
+   - 使用条款：`https://<你的用户名>.github.io/spv-index/terms-of-use.html`
 
 > 用 `github.io` 子域在国内访问可能不稳定，但 App Store 审核与海外用户访问没问题；审核方只需要能打开。
 
@@ -44,9 +44,9 @@
 
 | 字段 | 填什么 |
 |---|---|
-| App 信息 → **隐私政策网址**（14 种语言各一处） | `https://<用户名>.github.io/spv-legal/privacy-policy.html` |
+| App 信息 → **隐私政策网址**（14 种语言各一处） | `https://<用户名>.github.io/spv-index/privacy-policy.html` |
 | App 信息 → **许可协议**（License Agreement） | 留空用 Apple 标准 EULA，或粘贴 `terms-of-use.md` 全文 / 填上面的条款链接 |
-| 版本页 → **支持网址**（Support URL） | 可用落地页 `https://<用户名>.github.io/spv-legal/` |
+| 版本页 → **支持网址**（Support URL） | 可用落地页 `https://<用户名>.github.io/spv-index/` |
 | 应用内（设置页） | 「隐私政策」「使用条款」两个入口指向上面对应链接 |
 
 ⚠️ 隐私政策网址是**每个语言各一条**。同一份英文文件可以填 14 次，但 Apple 会检查语言一致性 —— 若某语言版本必须本地化，再按同结构补译（`工具-md转html.py` 可复用，加一个文件即可）。
