@@ -172,7 +172,7 @@ PAGE = """<!DOCTYPE html>
 <body>
 <div class="wrap">
 {body}
-<footer>SPV – Private Photo Vault · App Store ID 6751084207 · Contact: a26225737@gmail.com</footer>
+<footer>SPV – Private Photo Vault · Contact: a26225737@gmail.com</footer>
 </div>
 </body>
 </html>

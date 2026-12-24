@@ -1,8 +1,6 @@
 # Terms of Use (End User License Agreement)
 
 **App:** SPV – Private Photo Vault (iOS)
-**Bundle ID:** com.zz.MyPrivateFile
-**App Store ID:** 6751084207
 **Licensor:** an independent individual developer ("we", "us", "our")
 **Contact:** a26225737@gmail.com
 **Last updated:** December 12, 2026
