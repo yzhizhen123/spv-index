@@ -49,22 +49,25 @@ You may not:
 
 The App can be used free of charge with core features and with advertising. **SPV PRO** removes ads and unlocks additional features. The exact feature set is shown in the App before you purchase.
 
-### 4.1 Subscriptions
+### 4.1 Subscription products (auto-renewable)
 
-| Plan | Price (USD, reference) | Billing |
-|---|---|---|
-| Monthly | US$3.99 per month | Auto-renewing, 1 month |
-| Yearly | US$19.99 per year, with a 3-day free trial | Auto-renewing, 12 months |
+The App offers the following auto-renewable subscriptions. The product names and product IDs below are the ones listed on the App Store:
 
-- Prices in the App are shown in your local currency and **may differ by region**; the price shown at the moment of purchase is the price that applies.
-- **Auto-renewal:** payment is charged to your Apple Account at confirmation of purchase, and again **within 24 hours before the end of each period**, unless auto-renewal is turned off at least 24 hours before the period ends.
-- **Free trial:** the yearly plan includes a 3-day free trial for eligible new subscribers. If you do not cancel at least 24 hours before the trial ends, the subscription starts automatically and the yearly price is charged. Eligibility for a trial is determined by Apple, typically once per Apple Account.
-- **Managing and cancelling:** manage or cancel in **iOS Settings → your Apple Account → Subscriptions**, or in the App's purchase screen. Deleting the App does **not** cancel a subscription.
+| Subscription | Product ID | Length | Price (USD, reference) | Renewal |
+|---|---|---|---|---|
+| SPV PRO Monthly | `com.zz.MyPrivateFile.subscription.1.month` | 1 month | US$3.99 per month | Auto-renews monthly |
+| SPV PRO Yearly | `com.zz.MyPrivateFile.subscription.1.year` | 12 months | US$19.99 per year, with a 3-day free trial | Auto-renews every 12 months |
+
+- **Price:** prices in the App are shown in your local currency and **may differ by region**; the price shown at the moment of purchase is the price that applies.
+- **Payment:** charged to your Apple Account at confirmation of purchase.
+- **Auto-renewal:** each subscription renews automatically for the same length, and your Apple Account is charged for renewal **within 24 hours before the end of the current period**, unless auto-renewal is turned off at least 24 hours before the period ends.
+- **Free trial:** the yearly subscription includes a 3-day free trial for eligible new subscribers. If you do not cancel at least 24 hours before the trial ends, the subscription starts automatically and the yearly price is charged. Eligibility is determined by Apple, typically once per Apple Account. **Any unused portion of a free trial period is forfeited when you purchase a subscription.**
+- **Managing and cancelling:** manage or cancel at any time in **iOS Settings → your Apple Account → Subscriptions** (https://apps.apple.com/account/subscriptions), or in the App's purchase screen. Deleting the App does **not** cancel a subscription.
 - Unused portions of a period are not refunded when you cancel, except where required by law.
 
-### 4.2 Lifetime purchase
+### 4.2 Lifetime product (one-time purchase)
 
-The lifetime option is a **one-time, non-consumable purchase** that unlocks the same PRO features without renewal. It is tied to the Apple Account used for the purchase and can be restored with "Restore Purchases".
+The lifetime product — **SPV PRO Lifetime**, product ID `MyprivateFile.InPurchase.PRO` — is a **one-time, non-consumable purchase**. It is not a subscription: it does not renew and you are not charged again. It unlocks the same PRO features and is tied to the Apple Account used for the purchase; it can be restored with "Restore Purchases".
 
 ### 4.3 Payments, refunds and price changes
 

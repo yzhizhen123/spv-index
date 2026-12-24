@@ -42,13 +42,27 @@ em{color:var(--ink3)}
 .note{margin-top:44px;padding:16px 18px;border-left:3px solid var(--brand);background:var(--soft);
 border-radius:0 6px 6px 0;font-size:14px;color:var(--ink2)}
 footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink3)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0 16px;margin-bottom:30px;border-bottom:1px solid var(--line)}
+.topbar .brand{border:0;margin:0;text-decoration:none}
+.lang-sel{appearance:none;-webkit-appearance:none;font-family:inherit;font-weight:600;font-size:13px;line-height:1.2;color:var(--ink2);
+background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%236E7689' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center/10px 7px;
+border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;cursor:pointer;max-width:56vw}
+.lang-sel:hover,.lang-sel:focus{border-color:var(--brand);outline:none}
+.doc[hidden]{display:none}
+.meta-block{margin:0 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.meta-block .meta{margin-bottom:2px}
 @media (max-width:560px){body{font-size:15px}h1{font-size:25px}h2{font-size:18px}table{font-size:13px}}
 @media print{body{background:#fff;font-size:13px;line-height:1.6}header{padding:0 0 14px;margin-bottom:18px}.wrap{max-width:none;padding:0 0 8px}h1{font-size:24px}h2{font-size:16px;margin:20px 0 8px;page-break-after:avoid}h3{font-size:14px;page-break-after:avoid}table,tr,li,.note{page-break-inside:avoid}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header><div class="brand"><span class="dot"></span>SPV · Legal</div>
+<div class="topbar">
+<div class="brand"><span class="dot"></span>SPV · Legal</div>
+<select id="langSel" class="lang-sel" aria-label="Language"><option value="en" selected>English</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="zh-HK">繁體中文（香港）</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="ru">Русский</option><option value="pl">Polski</option><option value="nl">Nederlands</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option></select>
+</div>
+<div class="doc" data-lang="en" data-title="Terms of Use">
+<header>
 <h1>Terms of Use (End User License Agreement)</h1>
 </header>
 <div class="meta"><strong>App:</strong> SPV – Private Photo Vault (iOS)<br><strong>Licensor:</strong> an independent individual developer ("we", "us", "our")<br><strong>Contact:</strong> a26225737@gmail.com<br><strong>Last updated:</strong> December 12, 2026</div>
@@ -83,20 +97,22 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);font-si
 <hr>
 <h2>4. Free features, SPV PRO and purchases</h2>
 <p>The App can be used free of charge with core features and with advertising. <strong>SPV PRO</strong> removes ads and unlocks additional features. The exact feature set is shown in the App before you purchase.</p>
-<h3>4.1 Subscriptions</h3>
-<table><thead><tr><th>Plan</th><th>Price (USD, reference)</th><th>Billing</th></tr></thead><tbody>
-<tr><td>Monthly</td><td>US$3.99 per month</td><td>Auto-renewing, 1 month</td></tr>
-<tr><td>Yearly</td><td>US$19.99 per year, with a 3-day free trial</td><td>Auto-renewing, 12 months</td></tr>
+<h3>4.1 Subscription products (auto-renewable)</h3>
+<p>The App offers the following auto-renewable subscriptions. The product names and product IDs below are the ones listed on the App Store:</p>
+<table><thead><tr><th>Subscription</th><th>Product ID</th><th>Length</th><th>Price (USD, reference)</th><th>Renewal</th></tr></thead><tbody>
+<tr><td>SPV PRO Monthly</td><td><code>com.zz.MyPrivateFile.subscription.1.month</code></td><td>1 month</td><td>US$3.99 per month</td><td>Auto-renews monthly</td></tr>
+<tr><td>SPV PRO Yearly</td><td><code>com.zz.MyPrivateFile.subscription.1.year</code></td><td>12 months</td><td>US$19.99 per year, with a 3-day free trial</td><td>Auto-renews every 12 months</td></tr>
 </tbody></table>
 <ul>
-<li>Prices in the App are shown in your local currency and <strong>may differ by region</strong>; the price shown at the moment of purchase is the price that applies.</li>
-<li><strong>Auto-renewal:</strong> payment is charged to your Apple Account at confirmation of purchase, and again <strong>within 24 hours before the end of each period</strong>, unless auto-renewal is turned off at least 24 hours before the period ends.</li>
-<li><strong>Free trial:</strong> the yearly plan includes a 3-day free trial for eligible new subscribers. If you do not cancel at least 24 hours before the trial ends, the subscription starts automatically and the yearly price is charged. Eligibility for a trial is determined by Apple, typically once per Apple Account.</li>
-<li><strong>Managing and cancelling:</strong> manage or cancel in <strong>iOS Settings → your Apple Account → Subscriptions</strong>, or in the App's purchase screen. Deleting the App does <strong>not</strong> cancel a subscription.</li>
+<li><strong>Price:</strong> prices in the App are shown in your local currency and <strong>may differ by region</strong>; the price shown at the moment of purchase is the price that applies.</li>
+<li><strong>Payment:</strong> charged to your Apple Account at confirmation of purchase.</li>
+<li><strong>Auto-renewal:</strong> each subscription renews automatically for the same length, and your Apple Account is charged for renewal <strong>within 24 hours before the end of the current period</strong>, unless auto-renewal is turned off at least 24 hours before the period ends.</li>
+<li><strong>Free trial:</strong> the yearly subscription includes a 3-day free trial for eligible new subscribers. If you do not cancel at least 24 hours before the trial ends, the subscription starts automatically and the yearly price is charged. Eligibility is determined by Apple, typically once per Apple Account. <strong>Any unused portion of a free trial period is forfeited when you purchase a subscription.</strong></li>
+<li><strong>Managing and cancelling:</strong> manage or cancel at any time in <strong>iOS Settings → your Apple Account → Subscriptions</strong> (<a href="https://apps.apple.com/account/subscriptions">https://apps.apple.com/account/subscriptions</a>), or in the App's purchase screen. Deleting the App does <strong>not</strong> cancel a subscription.</li>
 <li>Unused portions of a period are not refunded when you cancel, except where required by law.</li>
 </ul>
-<h3>4.2 Lifetime purchase</h3>
-<p>The lifetime option is a <strong>one-time, non-consumable purchase</strong> that unlocks the same PRO features without renewal. It is tied to the Apple Account used for the purchase and can be restored with "Restore Purchases".</p>
+<h3>4.2 Lifetime product (one-time purchase)</h3>
+<p>The lifetime product — <strong>SPV PRO Lifetime</strong>, product ID <code>MyprivateFile.InPurchase.PRO</code> — is a <strong>one-time, non-consumable purchase</strong>. It is not a subscription: it does not renew and you are not charged again. It unlocks the same PRO features and is tied to the Apple Account used for the purchase; it can be restored with "Restore Purchases".</p>
 <h3>4.3 Payments, refunds and price changes</h3>
 <p>All payments are processed by Apple. <strong>We never receive your payment details.</strong> Refund requests are decided by Apple at <a href="https://reportaproblem.apple.com,">https://reportaproblem.apple.com,</a> in accordance with Apple's policy. We may change prices; changes apply to future billing periods and are shown to you before they take effect, as required by Apple's rules.</p>
 <hr>
@@ -161,7 +177,1155 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);font-si
 <h2>14. Contact</h2>
 <div class="meta"><strong>Email:</strong> a26225737@gmail.com</div>
 <p>We aim to reply within 7 days.</p>
+</div>
+<div class="doc" data-lang="zh-Hans" data-title="使用协议（最终用户许可协议）" hidden>
+<div class="meta-block"><div class="meta">应用：SPV – 私密照片保险柜（iOS）</div><div class="meta">授权方：个人独立开发者（下称&quot;我们&quot;）</div><div class="meta">最后更新：2026 年 12 月 12 日</div></div><h1>使用协议（最终用户许可协议）</h1>
+<h2>1. 协议</h2>
+<p>下载、安装或使用 SPV（下称&quot;本应用&quot;）即表示你同意本条款。如果你不同意，请勿使用本应用，并将其从你的设备上删除。</p>
+<p>本条款仅在你与我们之间成立，并非你与 Apple 之间。Apple 不对本应用或其内容负责。</p>
+<h2>2. Apple 的角色</h2>
+<p>你承认：</p>
+<p>1. 本条款在你与我们之间订立，而非与 Apple 订立。Apple 不是本条款的一方。</p>
+<p>2. Apple 没有义务为本应用提供维护或支持。我们对此全权负责。</p>
+<p>3. 如果本应用不符合任何适用的保证，你可以通知 Apple，Apple 可能向你退还购买价款。在法律允许的最大范围内，Apple 对本应用不承担其他保证义务，因不符合保证而引起的任何其他索赔、损失、责任、损害、费用或开支均由我们承担。</p>
+<p>4. 对你或第三方就本应用提出的任何索赔（包括产品责任索赔、本应用不符合法律或监管要求的索赔，以及消费者保护或类似法规下的索赔），由我们而非 Apple 负责处理。</p>
+<p>5. 对于本应用或你持有或使用本应用侵犯第三方知识产权的任何索赔，由我们而非 Apple 负责调查、辩护、和解和清偿。</p>
+<p>6. 你声明你不位于受美国政府禁运的国家，也不位于被指定为&quot;支持恐怖主义&quot;的国家，且你不在美国政府任何禁止或限制方名单上。</p>
+<p>7. Apple 及其子公司是本条款的第三方受益人，Apple 有权（并被视为已接受该权利）对你执行本条款。</p>
+<p>8. 你还必须遵守 Apple 媒体服务条款与条件以及 App Store 审核指南（适用于你使用本应用的情况）。</p>
+<h2>3. 许可</h2>
+<p>我们授予你一项不可转让、非独占、可撤销的许可，允许你在你拥有或控制的 Apple 品牌设备上，按照 App Store 使用规则安装和使用本应用。</p>
+<p>本应用是获得许可而非出售。我们及我们的许可方保留本条款未明确授予的所有权利，包括本应用、其设计、图标和文本的所有知识产权。</p>
+<p>你不得：</p>
+<p>复制、再分发、转许可、出租、租赁或出售本应用或对其的访问权； 对本应用进行逆向工程、反编译或反汇编，法律允许的范围除外； 移除或更改任何专有声明； 使用本应用构建竞争性产品，或提取其资源用于其他地方。</p>
+<h2>4. 免费功能、SPV PRO 与购买</h2>
+<p>本应用可免费使用核心功能并带有广告。SPV PRO 会移除广告并解锁更多功能。购买前，应用内会显示确切的功能集。</p>
+<h2>4.1 订阅商品（自动续订）</h2>
+<p>SPV PRO 月付（商品 ID：com.zz.MyPrivateFile.subscription.1.month）：1 个月，参考价 US$3.99/月，每月自动续订。</p>
+<p>SPV PRO 年付（商品 ID：com.zz.MyPrivateFile.subscription.1.year）：12 个月，参考价 US$19.99/年，含 3 天免费试用，每 12 个月自动续订。</p>
+<p>应用内价格以你的本地货币显示，可能因地区而异；购买时显示的价格即为适用价格。</p>
+<p>付款：在购买确认时从你的 Apple 帐号扣除。</p>
+<p>自动续订：每个订阅会自动续期相同期限，并在当前周期结束前 24 小时内从你的 Apple 帐号扣除续费，除非你在周期结束前至少 24 小时关闭自动续订。</p>
+<p>免费试用：年付方案为符合条件的新订阅者提供 3 天免费试用。如果你未在试用结束前至少 24 小时取消，订阅将自动开始并扣除年付费用。试用资格由 Apple 决定，通常每个 Apple 帐号仅限一次。购买订阅后，免费试用期内未使用的部分将失效。</p>
+<p>管理和取消：可随时在 iOS 设置 → 你的 Apple 帐号 → 订阅（https://apps.apple.com/account/subscriptions），或在应用的购买页面管理或取消。删除本应用不会取消订阅。</p>
+<p>取消时，未使用的周期部分不予退款，法律另有要求的除外。</p>
+<h2>4.2 永久商品（一次性购买）</h2>
+<p>SPV PRO 永久（商品 ID：MyprivateFile.InPurchase.PRO）是一次性、非消耗型购买，不是订阅：不会自动续订，也不会再次扣款。它可解锁相同的 PRO 功能，与购买时使用的 Apple 帐号绑定，可通过&quot;恢复购买&quot;恢复。</p>
+<h2>4.3 付款、退款与价格变更</h2>
+<p>所有付款由 Apple 处理。我们永远不会收到你的付款信息。退款请求由 Apple 按其政策在 https://reportaproblem.apple.com 决定。我们可能会变更价格；变更适用于未来的计费周期，并按 Apple 规则在生效前向你显示。</p>
+<h2>5. 你的内容与你应承担的责任</h2>
+<p>你保留在应用中存储的照片、视频、音频、文档及其他内容（下称&quot;你的内容&quot;）的所有权利。我们不主张其所有权，且由于内容存储在本地，我们根本无法访问它。</p>
+<p>你需自行负责：</p>
+<p>备份。除非你导出或备份，你的内容仅存在于你的设备上。删除本应用、删除其中项目、丢失设备或设备故障都可能导致永久丢失。请备份任何你无法承受丢失的内容。</p>
+<p>你的密码。没有帐号也没有服务器，因此我们无法重置、恢复或绕过你的密码，也无法在忘记密码时恢复内容。如果你配置了应用内恢复选项，请使用它们，并将你自己的记录保存在安全的地方。</p>
+<p>设备安全。任何能解锁你设备的人都可能访问你的内容。请保护好你的设备密码和生物识别信息。</p>
+<p>合法使用。你不得存储或传播在你的司法管辖区属非法、侵犯他人权利或你无权持有的内容。你不得使用本应用骚扰、跟踪或虐待任何人，也绝不得存储任何对未成年人进行性剥削的材料。我们不会监控你的内容（也无法监控），但非法使用违反本条款，并可能构成犯罪。</p>
+<h2>6. 可接受的使用</h2>
+<p>你同意不：</p>
+<p>违反任何适用法律使用本应用； 干扰本应用的正常运行，或试图绕过其安全或付款机制； 使用本应用传播恶意软件或攻击网络或设备（包括通过内置的本地传输服务器，你只能在你被授权使用的网络上使用它）； 将本应用冒充为你的产品，或以误导方式使用其名称或图标。</p>
+<p>如果你严重违反本条款，我们可暂停或终止许可。由于本应用没有帐号，&quot;终止&quot;意味着你必须停止使用并删除它。</p>
+<h2>7. 更新、变更与可用性</h2>
+<p>我们可能发布更新以添加、更改或移除功能，并可能停止支持较旧的 iOS 版本。我们也可能停止提供本应用或某个订阅方案；如果我们停止某个付费方案，我们会提前合理通知，且你不会被收取停止之后周期的费用。</p>
+<p>某些功能依赖第三方（Apple 服务、Google 广告和分析、你选择的存储服务商）。我们对其可用性不负责。</p>
+<h2>8. 保证的免责声明</h2>
+<p>在法律允许的最大范围内，本应用按&quot;现状&quot;和&quot;现有&quot;提供，不附带任何明示、默示或法定的保证，包括适销性、特定用途适用性、准确性和不侵权的默示保证。</p>
+<p>我们不保证本应用不会中断或出错、缺陷会被修复，或本应用能在每个 iOS 版本或设备上运行。我们不保证你的内容永不丢失——见第 5 节。</p>
+<p>本条款中的任何内容均不排除或限制你所在国家法律中不可排除或限制的任何保证或权利。</p>
+<h2>9. 责任限制</h2>
+<p>在法律允许的最大范围内：</p>
+<p>对于因使用本应用引起或与之相关的任何间接、附带、特殊、后果性或惩罚性损害，或利润损失、数据丢失、商誉损失或替代服务成本，包括你的内容丢失，我们均不承担责任。</p>
+<p>我们因与本应用相关的所有索赔而承担的总责任，限于以下两者中较高者：(a) 你在索赔前 12 个月内为本应用或其应用内购买实际支付的金额，或 (b) US$10。</p>
+<p>这些限制适用于任何责任理论，即使我们已被告知发生此类损害的可能性。</p>
+<p>这些限制不适用于法律不可限制的责任，包括因过失导致的死亡或人身伤害的责任、欺诈，或在禁止限制此类责任情况下的重大过失或故意不当行为。</p>
+<h2>10. 赔偿</h2>
+<p>在法律允许的范围内，你同意就因你滥用本应用或违反本条款（包括与你存储内容相关的索赔）而引起的索赔、损害和费用（包括合理的律师费）对我们进行赔偿并使我们免受损害。</p>
+<h2>11. 适用法律与争议</h2>
+<p>本条款受中华人民共和国法律管辖，不适用其冲突法规则。</p>
+<p>如果你是中国境外的消费者居民，此法律选择不会剥夺你所在国家法律强制性规定给予的保护，你可以在原本对你有管辖权的法院提起诉讼。</p>
+<p>在提起正式诉讼之前，请先通过应用内的反馈入口与我们联系——多数问题可直接解决。</p>
+<h2>12. 本条款的变更</h2>
+<p>我们可能会更新本条款。你安装或更新本应用时生效的版本适用于此后你对本应用的使用。重大变更将反映在上方的&quot;最后更新&quot;日期中，并在适当情况下反映在应用的版本说明中。如果你不接受某项变更，请停止使用并删除本应用。</p>
+<h2>13. 其他</h2>
+<p>如果任何条款被认定不可执行，其余条款仍然有效。</p>
+<p>我们未能执行某项条款，不构成对该条款的放弃。</p>
+<p>本条款连同隐私政策（见下文），构成你就本应用与我们之间的完整协议。</p>
+<p>你不得转让本条款；我们可将其转让给本应用的继承方。</p>
+<p>隐私政策：与本文件一同发布，并从应用及其 App Store 页面链接。它说明本应用及其第三方服务商处理哪些数据。</p>
+<h2>14. 联系我们</h2>
+<p>我们力争在 7 天内回复。</p>
+</div>
+<div class="doc" data-lang="zh-Hant" data-title="使用協議（最終用戶許可協議）" hidden>
+<div class="meta-block"><div class="meta">應用：SPV – 私密照片保險柜（iOS）</div><div class="meta">授權方：個人獨立開發者（下稱&quot;我們&quot;）</div><div class="meta">最後更新：2026 年 12 月 12 日</div></div><h1>使用協議（最終用戶許可協議）</h1>
+<h2>1. 協議</h2>
+<p>下載、安裝或使用 SPV（下稱&quot;本應用&quot;）即表示你同意本條款。如果你不同意，請勿使用本應用，並將其從你的裝置上刪除。</p>
+<p>本條款僅在你與我們之間成立，並非你與 Apple 之間。Apple 不對本應用或其內容負責。</p>
+<h2>2. Apple 的角色</h2>
+<p>你承認：</p>
+<p>1. 本條款在你與我們之間訂立，而非與 Apple 訂立。Apple 不是本條款的一方。</p>
+<p>2. Apple 沒有義務為本應用提供維護或支持。我們對此全權負責。</p>
+<p>3. 如果本應用不符合任何適用的保證，你可以通知 Apple，Apple 可能向你退還購買價款。在法律允許的最大範圍內，Apple 對本應用不承擔其他保證義務，因不符合保證而引起的任何其他索賠、損失、責任、損害、費用或開支均由我們承擔。</p>
+<p>4. 對你或第三方就本應用提出的任何索賠（包括產品責任索賠、本應用不符合法律或監管要求的索賠，以及消費者保護或類似法規下的索賠），由我們而非 Apple 負責處理。</p>
+<p>5. 對於本應用或你持有或使用本應用侵犯第三方知識產權的任何索賠，由我們而非 Apple 負責調查、辯護、和解和清償。</p>
+<p>6. 你聲明你不位於受美國政府禁運的國家，也不位於被指定為&quot;支持恐怖主義&quot;的國家，且你不在美國政府任何禁止或限制方名單上。</p>
+<p>7. Apple 及其子公司是本條款的第三方受益人，Apple 有權（並被視為已接受該權利）對你執行本條款。</p>
+<p>8. 你還必須遵守 Apple 媒體服務條款與條件以及 App Store 審核指南（適用於你使用本應用的情況）。</p>
+<h2>3. 許可</h2>
+<p>我們授予你一項不可轉讓、非獨佔、可撤銷的許可，允許你在你擁有或控制的 Apple 品牌裝置上，按照 App Store 使用規則安裝和使用本應用。</p>
+<p>本應用是獲得許可而非出售。我們及我們的許可方保留本條款未明確授予的所有權利，包括本應用、其設計、圖標和文本的所有知識產權。</p>
+<p>你不得：</p>
+<p>複製、再分發、轉許可、出租、租賃或出售本應用或對其的訪問權； 對本應用進行逆向工程、反編譯或反匯編，法律允許的範圍除外； 移除或更改任何專有聲明； 使用本應用構建競爭性產品，或提取其資源用於其他地方。</p>
+<h2>4. 免費功能、SPV PRO 與購買</h2>
+<p>本應用可免費使用核心功能並帶有廣告。SPV PRO 會移除廣告並解鎖更多功能。購買前，應用內會顯示確切的功能集。</p>
+<h2>4.1 訂閱商品（自動續訂）</h2>
+<p>SPV PRO 月付（商品 ID：com.zz.MyPrivateFile.subscription.1.month）：1 個月，參考價 US$3.99/月，每月自動續訂。</p>
+<p>SPV PRO 年付（商品 ID：com.zz.MyPrivateFile.subscription.1.year）：12 個月，參考價 US$19.99/年，含 3 天免費試用，每 12 個月自動續訂。</p>
+<p>應用內價格以你的本地貨幣顯示，可能因地區而異；購買時顯示的價格即為適用價格。</p>
+<p>付款：在購買確認時從你的 Apple 帳號扣除。</p>
+<p>自動續訂：每個訂閱會自動續期相同期限，並在當前周期結束前 24 小時內從你的 Apple 帳號扣除續費，除非你在周期結束前至少 24 小時關閉自動續訂。</p>
+<p>免費試用：年付方案為符合條件的新訂閱者提供 3 天免費試用。如果你未在試用結束前至少 24 小時取消，訂閱將自動開始並扣除年付費用。試用資格由 Apple 決定，通常每個 Apple 帳號僅限一次。購買訂閱後，免費試用期內未使用的部分將失效。</p>
+<p>管理和取消：可隨時在 iOS 設置 → 你的 Apple 帳號 → 訂閱（https://apps.apple.com/account/subscriptions），或在應用的購買頁面管理或取消。刪除本應用不會取消訂閱。</p>
+<p>取消時，未使用的周期部分不予退款，法律另有要求的除外。</p>
+<h2>4.2 永久商品（一次性購買）</h2>
+<p>SPV PRO 永久（商品 ID：MyprivateFile.InPurchase.PRO）是一次性、非消耗性購買，不是訂閱：不會自動續訂，也不會再次扣款。它可解鎖相同的 PRO 功能，與購買時使用的 Apple 帳號綁定，可通過&quot;恢復購買&quot;恢復。</p>
+<h2>4.3 付款、退款與價格變更</h2>
+<p>所有付款由 Apple 處理。我們永遠不會收到你的付款訊息。退款請求由 Apple 按其政策在 https://reportaproblem.apple.com 決定。我們可能會變更價格；變更適用於未來的計費周期，並按 Apple 規則在生效前向你顯示。</p>
+<h2>5. 你的內容與你應承擔的責任</h2>
+<p>你保留在應用中存儲的照片、影片、音訊、文檔及其他內容（下稱&quot;你的內容&quot;）的所有權利。我們不主張其所有權，且由於內容存儲在本地，我們根本無法訪問它。</p>
+<p>你需自行負責：</p>
+<p>備份。除非你導出或備份，你的內容僅存在於你的裝置上。刪除本應用、刪除其中項目、丟失裝置或裝置故障都可能導致永久丟失。請備份任何你無法承受丟失的內容。</p>
+<p>你的密碼。沒有帳號也沒有伺服器，因此我們無法重置、恢復或繞過你的密碼，也無法在忘記密碼時恢復內容。如果你配置了應用內恢復選項，請使用它們，並將你自己的記錄保存在安全的地方。</p>
+<p>裝置安全。任何能解鎖你裝置的人都可能訪問你的內容。請保護好你的裝置密碼和生物識別訊息。</p>
+<p>合法使用。你不得存儲或傳播在你的司法管轄區屬非法、侵犯他人權利或你無權持有的內容。你不得使用本應用騷擾、跟蹤或虐待任何人，也絕不得存儲任何對未成年人進行性剝削的材料。我們不會監控你的內容（也無法監控），但非法使用違反本條款，並可能構成犯罪。</p>
+<h2>6. 可接受的使用</h2>
+<p>你同意不：</p>
+<p>違反任何適用法律使用本應用； 幹擾本應用的正常運行，或試圖繞過其安全或付款機制； 使用本應用傳播惡意軟件或攻擊網絡或裝置（包括通過內置的本地傳輸伺服器，你只能在你被授權使用的網絡上使用它）； 將本應用冒充為你的產品，或以誤導方式使用其名稱或圖標。</p>
+<p>如果你嚴重違反本條款，我們可暫停或終止許可。由於本應用沒有帳號，&quot;終止&quot;意味着你必須停止使用並刪除它。</p>
+<h2>7. 更新、變更與可用性</h2>
+<p>我們可能發布更新以添加、更改或移除功能，並可能停止支持較舊的 iOS 版本。我們也可能停止提供本應用或某個訂閱方案；如果我們停止某個付費方案，我們會提前合理通知，且你不會被收取停止之後周期的費用。</p>
+<p>某些功能依賴第三方（Apple 服務、Google 廣告和分析、你選擇的存儲服務商）。我們對其可用性不負責。</p>
+<h2>8. 保證的免責聲明</h2>
+<p>在法律允許的最大範圍內，本應用按&quot;現狀&quot;和&quot;現有&quot;提供，不附帶任何明示、默示或法定的保證，包括適銷性、特定用途適用性、準確性和不侵權的默示保證。</p>
+<p>我們不保證本應用不會中斷或出錯、缺陷會被修復，或本應用能在每個 iOS 版本或裝置上運行。我們不保證你的內容永不丟失——見第 5 節。</p>
+<p>本條款中的任何內容均不排除或限制你所在國家法律中不可排除或限制的任何保證或權利。</p>
+<h2>9. 責任限制</h2>
+<p>在法律允許的最大範圍內：</p>
+<p>對於因使用本應用引起或與之相關的任何間接、附帶、特殊、後果性或懲罰性損害，或利潤損失、數據丟失、商譽損失或替代服務成本，包括你的內容丟失，我們均不承擔責任。</p>
+<p>我們因與本應用相關的所有索賠而承擔的總責任，限於以下兩者中較高者：(a) 你在索賠前 12 個月內為本應用或其應用內購買實際支付的金額，或 (b) US$10。</p>
+<p>這些限制適用於任何責任理論，即使我們已被告知發生此類損害的可能性。</p>
+<p>這些限制不適用於法律不可限制的責任，包括因過失導致的死亡或人身傷害的責任、欺詐，或在禁止限制此類責任情況下的重大過失或故意不當行為。</p>
+<h2>10. 賠償</h2>
+<p>在法律允許的範圍內，你同意就因你濫用本應用或違反本條款（包括與你存儲內容相關的索賠）而引起的索賠、損害和費用（包括合理的律師費）對我們進行賠償並使我們免受損害。</p>
+<h2>11. 適用法律與爭議</h2>
+<p>本條款受中華人民共和國法律管轄，不適用其衝突法規則。</p>
+<p>如果你是中國境外的消費者居民，此法律選擇不會剝奪你所在國家法律強制性規定給予的保護，你可以在原本對你有管轄權的法院提起訴訟。</p>
+<p>在提起正式訴訟之前，請先透過應用程式內的意見回饋入口與我們聯繫——多數問題可直接解決。</p>
+<h2>12. 本條款的變更</h2>
+<p>我們可能會更新本條款。你安裝或更新本應用時生效的版本適用於此後你對本應用的使用。重大變更將反映在上方的&quot;最後更新&quot;日期中，並在適當情況下反映在應用的版本說明中。如果你不接受某項變更，請停止使用並刪除本應用。</p>
+<h2>13. 其他</h2>
+<p>如果任何條款被認定不可執行，其餘條款仍然有效。</p>
+<p>我們未能執行某項條款，不構成對該條款的放棄。</p>
+<p>本條款連同隱私政策（見下文），構成你就本應用與我們之間的完整協議。</p>
+<p>你不得轉讓本條款；我們可將其轉讓給本應用的繼承方。</p>
+<p>隱私政策：與本檔案一同發布，並從應用及其 App Store 頁面鏈接。它說明本應用及其第三方服務商處理哪些數據。</p>
+<h2>14. 聯繫我們</h2>
+<p>我們力爭在 7 天內回復。</p>
+</div>
+<div class="doc" data-lang="zh-HK" data-title="使用協議（最終用戶許可協議）" hidden>
+<div class="meta-block"><div class="meta">應用：SPV – 私密照片保險柜（iOS）</div><div class="meta">授權方：個人獨立開發者（下稱&quot;我們&quot;）</div><div class="meta">最後更新：2026 年 12 月 12 日</div></div><h1>使用協議（最終用戶許可協議）</h1>
+<h2>1. 協議</h2>
+<p>下載、安裝或使用 SPV（下稱&quot;本應用&quot;）即表示你同意本條款。如果你不同意，請勿使用本應用，並將其從你的裝置上刪除。</p>
+<p>本條款僅在你與我們之間成立，並非你與 Apple 之間。Apple 不對本應用或其內容負責。</p>
+<h2>2. Apple 的角色</h2>
+<p>你承認：</p>
+<p>1. 本條款在你與我們之間訂立，而非與 Apple 訂立。Apple 不是本條款的一方。</p>
+<p>2. Apple 沒有義務為本應用提供維護或支持。我們對此全權負責。</p>
+<p>3. 如果本應用不符合任何適用的保證，你可以通知 Apple，Apple 可能向你退還購買價款。在法律允許的最大範圍內，Apple 對本應用不承擔其他保證義務，因不符合保證而引起的任何其他索賠、損失、責任、損害、費用或開支均由我們承擔。</p>
+<p>4. 對你或第三方就本應用提出的任何索賠（包括產品責任索賠、本應用不符合法律或監管要求的索賠，以及消費者保護或類似法規下的索賠），由我們而非 Apple 負責處理。</p>
+<p>5. 對於本應用或你持有或使用本應用侵犯第三方知識產權的任何索賠，由我們而非 Apple 負責調查、辯護、和解和清償。</p>
+<p>6. 你聲明你不位於受美國政府禁運的國家，也不位於被指定為&quot;支持恐怖主義&quot;的國家，且你不在美國政府任何禁止或限制方名單上。</p>
+<p>7. Apple 及其子公司是本條款的第三方受益人，Apple 有權（並被視為已接受該權利）對你執行本條款。</p>
+<p>8. 你還必須遵守 Apple 媒體服務條款與條件以及 App Store 審核指南（適用於你使用本應用的情況）。</p>
+<h2>3. 許可</h2>
+<p>我們授予你一項不可轉讓、非獨佔、可撤銷的許可，允許你在你擁有或控制的 Apple 品牌裝置上，按照 App Store 使用規則安裝和使用本應用。</p>
+<p>本應用是獲得許可而非出售。我們及我們的許可方保留本條款未明確授予的所有權利，包括本應用、其設計、圖標和文本的所有知識產權。</p>
+<p>你不得：</p>
+<p>複製、再分發、轉許可、出租、租賃或出售本應用或對其的訪問權； 對本應用進行逆向工程、反編譯或反匯編，法律允許的範圍除外； 移除或更改任何專有聲明； 使用本應用構建競爭性產品，或提取其資源用於其他地方。</p>
+<h2>4. 免費功能、SPV PRO 與購買</h2>
+<p>本應用可免費使用核心功能並帶有廣告。SPV PRO 會移除廣告並解鎖更多功能。購買前，應用內會顯示確切的功能集。</p>
+<h2>4.1 訂閱商品（自動續訂）</h2>
+<p>SPV PRO 月付（商品 ID：com.zz.MyPrivateFile.subscription.1.month）：1 個月，參考價 US$3.99/月，每月自動續訂。</p>
+<p>SPV PRO 年付（商品 ID：com.zz.MyPrivateFile.subscription.1.year）：12 個月，參考價 US$19.99/年，含 3 天免費試用，每 12 個月自動續訂。</p>
+<p>應用內價格以你的本地貨幣顯示，可能因地區而異；購買時顯示的價格即為適用價格。</p>
+<p>付款：在購買確認時從你的 Apple 帳號扣除。</p>
+<p>自動續訂：每個訂閱會自動續期相同期限，並在當前周期結束前 24 小時內從你的 Apple 帳號扣除續費，除非你在周期結束前至少 24 小時關閉自動續訂。</p>
+<p>免費試用：年付方案為符合條件的新訂閱者提供 3 天免費試用。如果你未在試用結束前至少 24 小時取消，訂閱將自動開始並扣除年付費用。試用資格由 Apple 決定，通常每個 Apple 帳號僅限一次。購買訂閱後，免費試用期內未使用的部分將失效。</p>
+<p>管理和取消：可隨時在 iOS 設置 → 你的 Apple 帳號 → 訂閱（https://apps.apple.com/account/subscriptions），或在應用的購買頁面管理或取消。刪除本應用不會取消訂閱。</p>
+<p>取消時，未使用的周期部分不予退款，法律另有要求的除外。</p>
+<h2>4.2 永久商品（一次性購買）</h2>
+<p>SPV PRO 永久（商品 ID：MyprivateFile.InPurchase.PRO）是一次性、非消耗性購買，不是訂閱：不會自動續訂，也不會再次扣款。它可解鎖相同的 PRO 功能，與購買時使用的 Apple 帳號綁定，可通過&quot;恢復購買&quot;恢復。</p>
+<h2>4.3 付款、退款與價格變更</h2>
+<p>所有付款由 Apple 處理。我們永遠不會收到你的付款訊息。退款請求由 Apple 按其政策在 https://reportaproblem.apple.com 決定。我們可能會變更價格；變更適用於未來的計費周期，並按 Apple 規則在生效前向你顯示。</p>
+<h2>5. 你的內容與你應承擔的責任</h2>
+<p>你保留在應用中存儲的照片、影片、音訊、文檔及其他內容（下稱&quot;你的內容&quot;）的所有權利。我們不主張其所有權，且由於內容存儲在本地，我們根本無法訪問它。</p>
+<p>你需自行負責：</p>
+<p>備份。除非你導出或備份，你的內容僅存在於你的裝置上。刪除本應用、刪除其中項目、丟失裝置或裝置故障都可能導致永久丟失。請備份任何你無法承受丟失的內容。</p>
+<p>你的密碼。沒有帳號也沒有伺服器，因此我們無法重置、恢復或繞過你的密碼，也無法在忘記密碼時恢復內容。如果你配置了應用內恢復選項，請使用它們，並將你自己的記錄保存在安全的地方。</p>
+<p>裝置安全。任何能解鎖你裝置的人都可能訪問你的內容。請保護好你的裝置密碼和生物識別訊息。</p>
+<p>合法使用。你不得存儲或傳播在你的司法管轄區屬非法、侵犯他人權利或你無權持有的內容。你不得使用本應用騷擾、跟蹤或虐待任何人，也絕不得存儲任何對未成年人進行性剝削的材料。我們不會監控你的內容（也無法監控），但非法使用違反本條款，並可能構成犯罪。</p>
+<h2>6. 可接受的使用</h2>
+<p>你同意不：</p>
+<p>違反任何適用法律使用本應用； 幹擾本應用的正常運行，或試圖繞過其安全或付款機制； 使用本應用傳播惡意軟件或攻擊網絡或裝置（包括通過內置的本地傳輸伺服器，你只能在你被授權使用的網絡上使用它）； 將本應用冒充為你的產品，或以誤導方式使用其名稱或圖標。</p>
+<p>如果你嚴重違反本條款，我們可暫停或終止許可。由於本應用沒有帳號，&quot;終止&quot;意味着你必須停止使用並刪除它。</p>
+<h2>7. 更新、變更與可用性</h2>
+<p>我們可能發布更新以添加、更改或移除功能，並可能停止支持較舊的 iOS 版本。我們也可能停止提供本應用或某個訂閱方案；如果我們停止某個付費方案，我們會提前合理通知，且你不會被收取停止之後周期的費用。</p>
+<p>某些功能依賴第三方（Apple 服務、Google 廣告和分析、你選擇的存儲服務商）。我們對其可用性不負責。</p>
+<h2>8. 保證的免責聲明</h2>
+<p>在法律允許的最大範圍內，本應用按&quot;現狀&quot;和&quot;現有&quot;提供，不附帶任何明示、默示或法定的保證，包括適銷性、特定用途適用性、準確性和不侵權的默示保證。</p>
+<p>我們不保證本應用不會中斷或出錯、缺陷會被修復，或本應用能在每個 iOS 版本或裝置上運行。我們不保證你的內容永不丟失——見第 5 節。</p>
+<p>本條款中的任何內容均不排除或限制你所在國家法律中不可排除或限制的任何保證或權利。</p>
+<h2>9. 責任限制</h2>
+<p>在法律允許的最大範圍內：</p>
+<p>對於因使用本應用引起或與之相關的任何間接、附帶、特殊、後果性或懲罰性損害，或利潤損失、數據丟失、商譽損失或替代服務成本，包括你的內容丟失，我們均不承擔責任。</p>
+<p>我們因與本應用相關的所有索賠而承擔的總責任，限於以下兩者中較高者：(a) 你在索賠前 12 個月內為本應用或其應用內購買實際支付的金額，或 (b) US$10。</p>
+<p>這些限制適用於任何責任理論，即使我們已被告知發生此類損害的可能性。</p>
+<p>這些限制不適用於法律不可限制的責任，包括因過失導致的死亡或人身傷害的責任、欺詐，或在禁止限制此類責任情況下的重大過失或故意不當行為。</p>
+<h2>10. 賠償</h2>
+<p>在法律允許的範圍內，你同意就因你濫用本應用或違反本條款（包括與你存儲內容相關的索賠）而引起的索賠、損害和費用（包括合理的律師費）對我們進行賠償並使我們免受損害。</p>
+<h2>11. 適用法律與爭議</h2>
+<p>本條款受中華人民共和國法律管轄，不適用其衝突法規則。</p>
+<p>如果你是中國境外的消費者居民，此法律選擇不會剝奪你所在國家法律強制性規定給予的保護，你可以在原本對你有管轄權的法院提起訴訟。</p>
+<p>在提起正式訴訟之前，請先透過應用程式內的意見回饋入口與我們聯繫——多數問題可直接解決。</p>
+<h2>12. 本條款的變更</h2>
+<p>我們可能會更新本條款。你安裝或更新本應用時生效的版本適用於此後你對本應用的使用。重大變更將反映在上方的&quot;最後更新&quot;日期中，並在適當情況下反映在應用的版本說明中。如果你不接受某項變更，請停止使用並刪除本應用。</p>
+<h2>13. 其他</h2>
+<p>如果任何條款被認定不可執行，其餘條款仍然有效。</p>
+<p>我們未能執行某項條款，不構成對該條款的放棄。</p>
+<p>本條款連同隱私政策（見下文），構成你就本應用與我們之間的完整協議。</p>
+<p>你不得轉讓本條款；我們可將其轉讓給本應用的繼承方。</p>
+<p>隱私政策：與本檔案一同發布，並從應用及其 App Store 頁面鏈接。它說明本應用及其第三方服務商處理哪些數據。</p>
+<h2>14. 聯繫我們</h2>
+<p>我們力爭在 7 天內回復。</p>
+</div>
+<div class="doc" data-lang="ja" data-title="利用規約（エンドユーザーライセンス契約）" hidden>
+<div class="meta-block"><div class="meta">アプリ：SPV – プライベートフォト金庫（iOS）</div><div class="meta">ライセンス供与者：個人の独立開発者（以下「当方」）</div><div class="meta">最終更新：2026年12月12日</div></div><h1>利用規約（エンドユーザーライセンス契約）</h1>
+<h2>1. 契約</h2>
+<p>SPV（以下「本アプリ」）をダウンロード、インストール、または使用することで、あなたは本規約に同意したものとみなされます。同意しない場合は、本アプリを使用せず、デバイスから削除してください。</p>
+<p>本規約はあなたと当方の間でのみ成立し、あなたと Apple の間ではありません。Apple は本アプリまたはそのコンテンツについて責任を負いません。</p>
+<h2>2. Apple の役割</h2>
+<p>あなたは以下を承認するものとします：</p>
+<p>1. 本規約はあなたと当方の間で締結され、Apple との間ではありません。Apple は本規約の当事者ではありません。</p>
+<p>2. Apple は本アプリのメンテナンスやサポートを提供する義務を負いません。当方が単独で責任を負います。</p>
+<p>3. 本アプリが適用される保証に適合しない場合、あなたは Apple に通知でき、Apple は購入価格を返金する場合があります。法が許す最大限の範囲で、Apple は本アプリに関して他の保証義務を負わず、保証不適合に起因するその他の請求、損失、責任、損害、費用または支出は当方の責任となります。</p>
+<p>4. 本アプリに関するあなたまたは第三者の請求（製品責任の請求、法的または規制上の要件に本アプリが適合しないという請求、消費者保護または類似法に基づく請求を含む）への対応は、Apple ではなく当方が責任を負います。</p>
+<p>5. 本アプリ、またはあなたによるその保有・使用が第三者の知的財産権を侵害するという請求の調査、弁護、和解、履行は、Apple ではなく当方が責任を負います。</p>
+<p>6. あなたは、自分が米国政府の禁輸対象国または「テロ支援国」に指定された国に居住しておらず、米国政府の禁止または制限対象者リストに載っていないことを表明します。</p>
+<p>7. Apple およびその子会社は本規約の第三者受益者であり、Apple はあなたに対して本規約を執行する権利を有し（かつその権利を受け入れたものとみなされ）、これを行使できます。</p>
+<p>8. あなたは本アプリの使用に適用される範囲で、Apple メディアサービス利用規約および App Store 審査ガイドラインにも準拠しなければなりません。</p>
+<h2>3. ライセンス</h2>
+<p>当方は、App Store 利用規則に従い、あなたが所有または管理する Apple ブランドのデバイスに本アプリをインストールして使用する、譲渡不能・非独占・撤回可能なライセンスを付与します。</p>
+<p>本アプリは販売ではなくライセンス供与されるものです。当方およびライセンス供与者は、本規約で明示的に付与されていないすべての権利（本アプリ、そのデザイン、アイコン、テキストのすべての知的財産権を含む）を保持します。</p>
+<p>あなたは以下を行ってはなりません：</p>
+<p>本アプリまたはそのアクセス権を複製、再配布、再ライセンス、貸与、リース、販売すること； 法が許す範囲を除き、本アプリをリバースエンジニアリング、逆コンパイル、逆アセンブルすること； いかなる所有権表示も削除または変更すること； 本アプリを使用して競合製品を構築したり、そのアセットを他ところで使用するために抽出したりすること。</p>
+<h2>4. 無料機能、SPV PRO、購入</h2>
+<p>本アプリは、コア機能と広告付きで無料使用できます。SPV PRO は広告を削除し、追加機能を解放します。購入前に、アプリ内に正確な機能セットが表示されます。</p>
+<h2>4.1 サブスクリプション商品（自動更新）</h2>
+<p>SPV PRO 月額（商品 ID：com.zz.MyPrivateFile.subscription.1.month）：1か月、参考価格 US$3.99/月、毎月自動更新されます。</p>
+<p>SPV PRO 年額（商品 ID：com.zz.MyPrivateFile.subscription.1.year）：12か月、参考価格 US$19.99/年、3日間の無料トライアル付き、12か月ごとに自動更新されます。</p>
+<p>アプリ内の価格は現地通貨で表示され、地域により異なる場合があります。購入時に表示された価格が適用されます。</p>
+<p>支払い：購入確認時に Apple アカウントに請求されます。</p>
+<p>自動更新：各サブスクリプションは同じ期間で自動的に更新され、現在の期間終了の24時間前までに Apple アカウントに更新料金が請求されます。ただし、期間終了の少なくとも24時間前に自動更新をオフにした場合はこの限りではありません。</p>
+<p>無料トライアル：年額プランには、対象となる新規加入者に3日間の無料トライアルが含まれます。トライアル終了の少なくとも24時間前に解約しない場合、サブスクリプションが自動的に開始され、年額が請求されます。トライアルの資格は Apple が決定し、通常1つの Apple アカウントにつき1回です。サブスクリプションを購入すると、無料トライアル期間の未使用部分は失われます。</p>
+<p>管理と解約：iOS の設定 → Apple アカウント → サブスクリプション（https://apps.apple.com/account/subscriptions）、またはアプリの購入画面でいつでも管理・解約できます。アプリを削除してもサブスクリプションは解約されません。</p>
+<p>解約時に、未使用の期間分は返金されません（法で要求される場合を除く）。</p>
+<h2>4.2 永久商品（買い切り）</h2>
+<p>SPV PRO Lifetime（商品 ID：MyprivateFile.InPurchase.PRO）は一度きりの非消耗型購入であり、サブスクリプションではありません。自動更新はなく、再度請求されることもありません。同じ PRO 機能を解放し、購入に使用した Apple アカウントに紐づき、「購入を復元」で復元できます。</p>
+<h2>4.3 支払い、返金、価格変更</h2>
+<p>すべての支払いは Apple が処理します。当方は支払い情報を一切受け取りません。返金リクエストは Apple がそのポリシーに従い https://reportaproblem.apple.com で判断します。当方は価格を変更する場合があります。変更は将来の請求期間に適用され、Apple の規則に従い効力発生前にあなたに表示されます。</p>
+<h2>5. あなたのコンテンツと責任</h2>
+<p>あなたは、アプリに保存した写真、動画、音声、ドキュメントその他のコンテンツ（以下「あなたのコンテンツ」）のすべての権利を保持します。当方はその所有権を主張せず、コンテンツがローカルに保存されるため、当方は一切アクセスできません。</p>
+<p>あなたは以下について単独で責任を負います：</p>
+<p>バックアップ。エクスポートまたはバックアップしない限り、あなたのコンテンツはデバイス上にのみ存在します。アプリの削除、項目の削除、デバイスの紛失、デバイスの故障により、永久に失われる可能性があります。失いたくないものはバックアップしてください。</p>
+<p>パスコード。アカウントもサーバーもないため、当方はパスコードをリセット、復元、バイパスできず、パスコードを忘れた場合にコンテンツを復元することもできません。設定した場合はアプリ内の復元オプションを使用し、自分で記録を安全な場所に保管してください。</p>
+<p>デバイスのセキュリティ。デバイスをロック解除できる人は、あなたのコンテンツにアクセスできる可能性があります。デバイスのパスコードと生体認証を保護してください。</p>
+<p>合法的な使用。あなたは、管轄区域で違法なコンテンツ、他者の権利を侵害するコンテンツ、または所有する権利のないコンテンツを保存または配布してはなりません。アプリを使用していかなる人を嫌がらせ、ストーカー行為、虐待してはならず、未成年者を性的に搾取する素材を保存してはなりません。当方はあなたのコンテンツを監視しません（できません）が、違法な使用は本規約に違反し、犯罪にあたる場合があります。</p>
+<h2>6. 許容される使用</h2>
+<p>あなたは以下を行わないことに同意します：</p>
+<p>適用される法律に違反して本アプリを使用すること； 本アプリの通常の動作を妨害し、またはそのセキュリティ・支払いメカニズムを回避しようとすること； 本アプリを使用してマルウェアを配布し、またはネットワーク・デバイスを攻撃すること（内蔵のローカル転送サーバーを含む。これは使用が許可されたネットワークでのみ使用しなければなりません）； 本アプリを自社製品として提示し、またはその名称やアイコンを誤解を招く方法で使用すること。</p>
+<p>あなたが本規約に重大に違反した場合、当方はライセンスを停止または終了できます。本アプリにはアカウントがないため、「終了」とは使用を停止して削除することを意味します。</p>
+<h2>7. 更新、変更、可用性</h2>
+<p>当方は機能を追加、変更、削除する更新をリリースする場合があり、古い iOS バージョンのサポートを終了する場合があります。本アプリやサブスクリプションプランの提供を終了する場合もあり、有料プランを終了する場合は合理的な事前通知を行い、終了後の期間の請求は行いません。</p>
+<p>一部の機能はサードパーティ（Apple サービス、Google の広告・分析、選択したストレージ提供者）に依存します。当方はその可用性について責任を負いません。</p>
+<h2>8. 保証の免責</h2>
+<p>適用法が許す最大限の範囲で、本アプリは「現状のまま」「利用可能なまま」で提供され、明示、黙示、法定のいかなる保証（商品性、特定目的への適合性、正確性、非侵害の黙示保証を含む）も付きません。</p>
+<p>当方は本アプリが中断やエラーなく動作すること、欠陥が修正されること、すべての iOS バージョンやデバイスで動作することを保証しません。あなたのコンテンツが決して失われないことも保証しません（第5節参照）。</p>
+<p>本規約のいかなる内容も、居住国の法律で排除または制限できない保証や権利を排除または制限するものではありません。</p>
+<h2>9. 責任の制限</h2>
+<p>法が許す最大限の範囲で：</p>
+<p>当方は、本アプリの使用に起因または関連する間接、付随、特殊、結果的、懲罰的損害、または利益の損失、データの損失、信用の損失、代替サービスの費用（あなたのコンテンツの損失を含む）について責任を負いません。</p>
+<p>本アプリに関するすべての請求に対する当方の総責任は、(a) 請求前12か月間にあなたが本アプリまたはそのアプリ内購入に実際に支払った金額、または (b) US$10 のいずれか高い方に限定されます。</p>
+<p>これらの制限は、責任の理論にかかわらず、またかような損害の可能性を当方に通知していた場合でも適用されます。</p>
+<p>これらの制限は、法律で制限できない責任（過失による死亡または人身傷害の責任、詐欺、およびかような制限が禁止されている場合の重大な過失または故意の不正行為を含む）には適用されません。</p>
+<h2>10. 補償</h2>
+<p>法が許す範囲で、あなたは本アプリの乱用または本規約への違反（保存したコンテンツに関する請求を含む）に起因する請求、損害、費用（合理的な弁護士費用を含む）について、当方を補償し、免責するものとします。</p>
+<h2>11. 準拠法と紛争</h2>
+<p>本規約は中華人民共和国の法律に準拠し、その抵触法規則は適用されません。</p>
+<p>あなたが中国境外に居住する消費者の場合、この法の選択は、居住国の法律の強行規定による保護を奪うものではなく、あなたは本来あなたに対して管轄権を持つ裁判所で訴訟を提起できます。</p>
+<p>正式な手続きを開始する前に、まずアプリ内のお問い合わせからご連絡ください。多くの問題は直接解決できます。</p>
+<h2>12. 本規約の変更</h2>
+<p>当方は本規約を更新する場合があります。アプリをインストールまたは更新した時点で効力を持つバージョンが、それ以降の使用に適用されます。重大な変更は上方の「最終更新」日付、および適切な場合はアプリのリリースノートに反映されます。変更を受け入れない場合は、使用を停止してアプリを削除してください。</p>
+<h2>13. その他</h2>
+<p>いずれかの条項が執行不能と判断された場合、残りの条項は引き続き有効です。</p>
+<p>当方が条項を執行しなかったことは、その条項の放棄を意味しません。</p>
+<p>本規約はプライバシーポリシー（下記参照）とともに、本アプリに関してあなたと当方の間の完全な合意を構成します。</p>
+<p>あなたは本規約を譲渡できませんが、当方は本アプリの承継者に譲渡できます。</p>
+<p>プライバシーポリシー：本文書とともに公開され、アプリとその App Store ページからリンクされています。アプリとそのサードパーティサービス提供者がどのデータを扱うかを説明しています。</p>
+<h2>14. お問い合わせ</h2>
+<p>7日以内に返信するよう努めています。</p>
+</div>
+<div class="doc" data-lang="ko" data-title="이용 약관 (최종 사용자 라이선스 계약)" hidden>
+<div class="meta-block"><div class="meta">앱: SPV – 프라이빗 사진 금고 (iOS)</div><div class="meta">라이선스 제공자: 개인 독립 개발자 (이하 &quot;당사&quot;)</div><div class="meta">최종 업데이트: 2026년 12월 12일</div></div><h1>이용 약관 (최종 사용자 라이선스 계약)</h1>
+<h2>1. 계약</h2>
+<p>SPV(이하 &quot;본 앱&quot;)를 다운로드, 설치 또는 사용함으로써 사용자는 본 약관에 동의하게 됩니다. 동의하지 않으면 본 앱을 사용하지 말고 기기에서 삭제하십시오.</p>
+<p>본 약관은 사용자와 당사 사이에서만 성립하며, 사용자와 Apple 사이가 아닙니다. Apple은 본 앱 또는 그 콘텐츠에 대해 책임지지 않습니다.</p>
+<h2>2. Apple의 역할</h2>
+<p>사용자는 다음을 확인합니다:</p>
+<p>1. 본 약관은 사용자와 당사 사이에 체결되며 Apple과는 체결되지 않습니다. Apple은 본 약관의 당사자가 아닙니다.</p>
+<p>2. Apple은 본 앱에 대한 유지보수나 지원을 제공할 의무가 없습니다. 당사가 이에 대해 전적으로 책임집니다.</p>
+<p>3. 본 앱이 적용되는 보증에 부합하지 않는 경우 사용자는 Apple에 통지할 수 있으며 Apple은 구매가를 환불할 수 있습니다. 법률이 허용하는 최대 범위에서 Apple은 본 앱에 대해 다른 보증 의무를 지지 않으며, 보증 불일치로 인한 그 밖의 청구, 손실, 책임, 손해, 비용 또는 지출은 당사의 책임입니다.</p>
+<p>4. 본 앱에 관한 사용자 또는 제3자의 청구(제품 책임 청구, 법적 또는 규제 요건에 본 앱이 부합하지 않는다는 청구, 소비자 보호 또는 유사 법령에 따른 청구 포함)에 대한 대응은 Apple이 아닌 당사가 책임집니다.</p>
+<p>5. 본 앱 또는 사용자의 소지·사용이 제3자의 지식재산권을 침해한다는 청구의 조사, 방어, 화해 및 이행은 Apple이 아닌 당사가 책임집니다.</p>
+<p>6. 사용자는 자신이 미국 정부의 금수 대상국 또는 &quot;테러 지원국&quot;으로 지정된 국가에 있지 않으며, 미국 정부의 금지 또는 제한 대상자 목록에 없음을 진술합니다.</p>
+<p>7. Apple과 그 자회사는 본 약관의 제3자 수익자이며, Apple은 사용자에 대해 본 약관을 집행할 권리를 가지며(그 권리를 수락한 것으로 간주됨) 이를 행사할 수 있습니다.</p>
+<p>8. 사용자는 본 앱 사용에 적용되는 범위에서 Apple 미디어 서비스 이용 약관과 App Store 심사 가이드라인도 준수해야 합니다.</p>
+<h2>3. 라이선스</h2>
+<p>당사는 App Store 사용 규칙에 따라 사용자가 소유하거나 관리하는 Apple 브랜드 기기에 본 앱을 설치하고 사용할 수 있는 양도 불가, 비독점, 취소 가능한 라이선스를 부여합니다.</p>
+<p>본 앱은 판매가 아니라 라이선스가 부여됩니다. 당사와 라이선스 제공자는 본 약관에서 명시적으로 부여하지 않은 모든 권리(본 앱, 디자인, 아이콘 및 텍스트의 모든 지식재산권 포함)를 보유합니다.</p>
+<p>사용자는 다음 행위를 해서는 안 됩니다:</p>
+<p>본 앱 또는 그 접근권을 복제, 재배포, 재라이선스, 대여, 임대 또는 판매하는 행위;</p>
+<p>법이 허용하는 범위를 제외하고 본 앱을 리버스 엔지니어링, 역컴파일 또는 역어셈블하는 행위;</p>
+<p>모든 소유권 표시를 제거하거나 변경하는 행위;</p>
+<p>본 앱을 사용하여 경쟁 제품을 만들거나 그 자산을 다른 곳에서 사용하기 위해 추출하는 행위.</p>
+<h2>4. 무료 기능, SPV PRO 및 구매</h2>
+<p>본 앱은 핵심 기능과 광고를 포함하여 무료로 사용할 수 있습니다. SPV PRO는 광고를 제거하고 추가 기능을 잠금 해제합니다. 구매 전 앱에 정확한 기능 목록이 표시됩니다.</p>
+<h2>4.1 구독 상품(자동 갱신)</h2>
+<p>SPV PRO 월간(상품 ID: com.zz.MyPrivateFile.subscription.1.month): 1개월, 참고 가격 US$3.99/월, 매월 자동 갱신됩니다.</p>
+<p>SPV PRO 연간(상품 ID: com.zz.MyPrivateFile.subscription.1.year): 12개월, 참고 가격 US$19.99/년, 3일 무료 체험 포함, 12개월마다 자동 갱신됩니다.</p>
+<p>앱 내 가격은 현지 통화로 표시되며 지역에 따라 다를 수 있습니다. 구매 시 표시된 가격이 적용됩니다.</p>
+<p>결제: 구매 확인 시 Apple 계정에 청구됩니다.</p>
+<p>자동 갱신: 각 구독은 동일한 기간으로 자동 갱신되며, 현재 기간 종료 24시간 전까지 Apple 계정에 갱신 요금이 청구됩니다. 단, 기간 종료 최소 24시간 전에 자동 갱신을 끈 경우는 예외입니다.</p>
+<p>무료 체험: 연간 구독에는 자격이 있는 신규 구독자를 위한 3일 무료 체험이 포함됩니다. 체험 종료 최소 24시간 전에 취소하지 않으면 구독이 자동으로 시작되고 연간 요금이 청구됩니다. 체험 자격은 Apple이 결정하며 일반적으로 Apple 계정당 1회입니다. 구독을 구매하면 무료 체험 기간의 사용하지 않은 부분은 소멸됩니다.</p>
+<p>관리 및 취소: iOS 설정 → Apple 계정 → 구독(https://apps.apple.com/account/subscriptions) 또는 앱의 구매 화면에서 언제든지 관리하거나 취소할 수 있습니다. 앱을 삭제해도 구독이 취소되지 않습니다.</p>
+<p>취소 시 사용하지 않은 기간은 환불되지 않습니다(법률이 요구하는 경우 제외).</p>
+<h2>4.2 평생 상품(일회성 구매)</h2>
+<p>SPV PRO Lifetime(상품 ID: MyprivateFile.InPurchase.PRO)은 일회성 비소모성 구매이며 구독이 아닙니다. 자동 갱신되지 않고 다시 청구되지 않습니다. 동일한 PRO 기능을 잠금 해제하며, 구매에 사용한 Apple 계정에 연결되고 &quot;구매 복원&quot;으로 복원할 수 있습니다.</p>
+<h2>4.3 결제, 환불 및 가격 변경</h2>
+<p>모든 결제는 Apple이 처리합니다. 당사는 결제 정보를 절대 받지 않습니다. 환불 요청은 Apple이 자사 정책에 따라 https://reportaproblem.apple.com에서 결정합니다. 당사는 가격을 변경할 수 있습니다. 변경은 향후 청구 기간에 적용되며 Apple 규칙에 따라 시행 전에 표시됩니다.</p>
+<h2>5. 사용자의 콘텐츠와 책임</h2>
+<p>사용자는 앱에 저장한 사진, 동영상, 오디오, 문서 및 그 밖의 콘텐츠(이하 &quot;사용자 콘텐츠&quot;)에 대한 모든 권리를 보유합니다. 당사는 그 소유권을 주장하지 않으며, 콘텐츠가 로컬에 저장되므로 전혀 접근할 수 없습니다.</p>
+<p>사용자는 다음에 대해 단독으로 책임집니다:</p>
+<p>백업. 내보내거나 백업하지 않는 한 사용자 콘텐츠는 기기에만 존재합니다. 앱 삭제, 항목 삭제, 기기 분실 또는 기기 고장으로 영구 손실이 발생할 수 있습니다. 잃어서는 안 되는 것은 백업하십시오.</p>
+<p>비밀번호. 계정도 서버도 없으므로 당사는 비밀번호를 재설정, 복구 또는 우회할 수 없으며, 비밀번호를 잊은 경우 콘텐츠를 복구할 수 없습니다. 구성한 경우 앱 내 복구 옵션을 사용하고 직접 기록을 안전한 곳에 보관하십시오.</p>
+<p>기기 보안. 기기를 잠금 해제할 수 있는 사람은 누구나 사용자 콘텐츠에 접근할 수 있습니다. 기기 비밀번호와 생체 인식을 보호하십시오.</p>
+<p>적법한 사용. 사용자는 관할구역에서 불법인 콘텐츠, 타인의 권리를 침해하는 콘텐츠 또는 소지할 권리가 없는 콘텐츠를 저장하거나 배포해서는 안 됩니다. 앱을 사용하여 누구를 괴롭히거나 스토킹 또는 학대해서는 안 되며, 미성년자를 성적으로 착취하는 자료를 저장해서는 안 됩니다. 당사는 사용자 콘텐츠를 모니터링하지 않으며(할 수도 없으며), 불법 사용은 본 약관 위반이며 범죄에 해당할 수 있습니다.</p>
+<h2>6. 허용 가능한 사용</h2>
+<p>사용자는 다음행위를 하지 않기로 동의합니다:</p>
+<p>적용되는 법률을 위반하여 본 앱을 사용하는 행위;</p>
+<p>본 앱의 정상적인 작동을 방해하거나 보안 또는 결제 메커니즘을 우회하려는 행위;</p>
+<p>본 앱을 사용하여 악성코드를 배포하거나 네트워크 또는 기기를 공격하는 행위(내장된 로컬 전송 서버 포함. 이는 사용이 허가된 네트워크에서만 사용해야 함);</p>
+<p>본 앱을 자사 제품으로 소개하거나 그 이름 또는 아이콘을 오해를 유발하는 방식으로 사용하는 행위.</p>
+<p>사용자가 본 약관을 중대하게 위반하면 당사는 라이선스를 정지 또는 종료할 수 있습니다. 본 앱에는 계정이 없으므로 &quot;종료&quot;는 사용을 중지하고 삭제하는 것을 의미합니다.</p>
+<h2>7. 업데이트, 변경 및 가용성</h2>
+<p>당사는 기능을 추가, 변경 또는 제거하는 업데이트를 제공할 수 있으며 오래된 iOS 버전 지원을 중단할 수 있습니다. 본 앱이나 구독 플랜의 제공을 중단할 수도 있으며, 유료 플랜을 중단하는 경우 합리적인 사전 통지를 하고 중단 이후 기간에 대해 청구하지 않습니다.</p>
+<p>일부 기능은 타사(Apple 서비스, Google 광고 및 분석, 선택한 저장 서비스 제공자)에 의존합니다. 당사는 그 가용성에 대해 책임지지 않습니다.</p>
+<h2>8. 보증의 면책</h2>
+<p>적용 법률이 허용하는 최대 범위에서 본 앱은 &quot;있는 그대로&quot; 및 &quot;사용 가능한 상태로&quot; 제공되며, 명시적, 묵시적 또는 법정의 어떠한 보증(상품성, 특정 목적 적합성, 정확성 및 비침해의 묵시적 보증 포함)도 없습니다.</p>
+<p>당사는 본 앱이 중단이나 오류 없이 작동하거나, 결함이 수정되거나, 모든 iOS 버전 또는 기기에서 작동할 것을 보증하지 않습니다. 사용자의 콘텐츠가 절대 손실되지 않을 것도 보증하지 않습니다(제5절 참조).</p>
+<p>본 약관의 어떤 내용도 사용자가 거주하는 국가의 법률에 따라 배제 또는 제한할 수 없는 보증이나 권리를 배제 또는 제한하지 않습니다.</p>
+<h2>9. 책임의 제한</h2>
+<p>법률이 허용하는 최대 범위에서:</p>
+<p>당사는 본 앱 사용으로 인해 또는 이와 관련하여 발생하는 간접, 부수, 특별, 결과적 또는 징벌적 손해, 또는 이익 손실, 데이터 손실, 신용 손실 또는 대체 서비스 비용(사용자 콘텐츠 손실 포함)에 대해 책임지지 않습니다.</p>
+<p>본 앱에 관한 모든 청구에 대한 당사의 총 책임은 (a) 청구 전 12개월 동안 사용자가 본 앱 또는 그 인앱 구매에 실제로 지불한 금액 또는 (b) US$10 중 더 높은 금액으로 제한됩니다.</p>
+<p>이러한 제한은 책임의 이론과 관계없이며, 당사가 그러한 손해의 가능성을 통지받은 경우에도 적용됩니다.</p>
+<p>이러한 제한은 법률로 제한할 수 없는 책임(과실로 인한 사망 또는 신체 상해에 대한 책임, 사기, 그리고 그러한 제한이 금지된 경우의 중과실 또는 고의적 부정행위 포함)에는 적용되지 않습니다.</p>
+<h2>10. 배상</h2>
+<p>법률이 허용하는 범위에서 사용자는 본 앱의 오용 또는 본 약관 위반(저장한 콘텐츠에 관한 청구 포함)으로 발생하는 청구, 손해 및 비용(합리적인 변호사 비용 포함)에 대해 당사를 배상하고 면책하기로 동의합니다.</p>
+<h2>11. 준거법 및 분쟁</h2>
+<p>본 약관은 중화인민공화국 법률에 준거하며 그 충돌법 규칙은 적용하지 않습니다.</p>
+<p>사용자가 중국 외부에 거주하는 소비자인 경우 이 법률 선택은 거주국 법률의 강행 규정에 따른 보호를 박탈하지 않으며, 사용자는 원래 자신에 대해 관할권이 있는 법원에서 소송을 제기할 수 있습니다.</p>
+<p>공식 절차를 시작하기 전에 먼저 앱 내 문의 창구를 통해 문의해 주십시오. 대부분의 문제는 직접 해결할 수 있습니다.</p>
+<h2>12. 본 약관의 변경</h2>
+<p>당사는 본 약관을 업데이트할 수 있습니다. 앱을 설치하거나 업데이트할 때 시행되는 버전이 그 이후 사용에 적용됩니다. 중요한 변경은 위의 &quot;최종 업데이트&quot; 날짜와 적절한 경우 앱의 출시 노트에 반영됩니다. 변경을 수락하지 않으면 사용을 중지하고 앱을 삭제하십시오.</p>
+<h2>13. 기타</h2>
+<p>어떤 조항이 집행 불가능하다고 판단되더라도 나머지 조항은 계속 유효합니다.</p>
+<p>당사가 조항을 집행하지 않은 것은 그 조항의 포기를 의미하지 않습니다.</p>
+<p>본 약관은 개인정보 처리방침(아래 참조)과 함께 본 앱에 관해 사용자와 당사 간의 완전한 합의를 구성합니다.</p>
+<p>사용자는 본 약관을 양도할 수 없으나 당사는 본 앱의 승계자에게 양도할 수 있습니다.</p>
+<p>개인정보 처리방침: 본 문서와 함께 게시되며 앱과 그 App Store 페이지에서 링크됩니다. 앱과 그 타사 서비스 제공자가 어떤 데이터를 처리하는지 설명합니다.</p>
+<h2>14. 문의</h2>
+<p>7일 이내에 답변드리고자 합니다.</p>
+</div>
+<div class="doc" data-lang="fr" data-title="Conditions d&#x27;utilisation (Contrat de licence d&#x27;utilisateur final)" hidden>
+<div class="meta-block"><div class="meta">Application : SPV – Coffre photo privé (iOS)</div><div class="meta">Concédant : développeur individuel indépendant (« nous »)</div><div class="meta">Dernière mise à jour : 12 décembre 2026</div></div><h1>Conditions d&#x27;utilisation (Contrat de licence d&#x27;utilisateur final)</h1>
+<h2>1. Accord</h2>
+<p>En téléchargeant, installant ou utilisant SPV (l&#x27;« Application »), vous acceptez les présentes Conditions. Si vous n&#x27;êtes pas d&#x27;accord, n&#x27;utilisez pas l&#x27;Application et supprimez-la de votre appareil.</p>
+<p>Les présentes Conditions sont conclues entre vous et nous uniquement, et non entre vous et Apple. Apple n&#x27;est pas responsable de l&#x27;Application ni de son contenu.</p>
+<h2>2. Le rôle d&#x27;Apple</h2>
+<p>Vous reconnaissez que :</p>
+<p>1. Les présentes Conditions sont conclues entre vous et nous, et non avec Apple. Apple n&#x27;y est pas partie.</p>
+<p>2. Apple n&#x27;a aucune obligation d&#x27;assurer la maintenance ou le support de l&#x27;Application. Nous en sommes seuls responsables.</p>
+<p>3. Si l&#x27;Application ne respecte pas une garantie applicable, vous pouvez en informer Apple, qui peut vous rembourser le prix d&#x27;achat. Dans la mesure maximale permise par la loi, Apple n&#x27;a aucune autre obligation de garantie envers l&#x27;Application, et toute autre réclamation, perte, responsabilité, dommage, coût ou dépense attribuable à un défaut de conformité à une garantie relève de notre responsabilité.</p>
+<p>4. C&#x27;est nous, et non Apple, qui sommes responsables du traitement de toute réclamation de votre part ou d&#x27;un tiers concernant l&#x27;Application, y compris les réclamations de responsabilité produit, celles selon lesquelles l&#x27;Application ne respecte pas une exigence légale ou réglementaire, et celles fondées sur le droit de la consommation ou une législation similaire.</p>
+<p>5. C&#x27;est nous, et non Apple, qui sommes responsables de l&#x27;instruction, de la défense, du règlement et de l&#x27;exécution de toute réclamation selon laquelle l&#x27;Application ou votre possession ou utilisation de celle-ci enfreint les droits de propriété intellectuelle d&#x27;un tiers.</p>
+<p>6. Vous déclarez que vous ne vous trouvez pas dans un pays soumis à un embargo du gouvernement américain ou désigné comme « État soutenant le terrorisme », et que vous ne figurez sur aucune liste américaine de parties interdites ou restreintes.</p>
+<p>7. Apple et ses filiales sont des bénéficiaires tiers des présentes Conditions, et Apple a le droit (et est réputé avoir accepté ce droit) de les appliquer contre vous.</p>
+<p>8. Vous devez également respecter les Conditions des services médias Apple et les directives de révision de l&#x27;App Store, dans la mesure où elles s&#x27;appliquent à votre utilisation de l&#x27;Application.</p>
+<h2>3. Licence</h2>
+<p>Nous vous accordons une licence non transférable, non exclusive et révocable d&#x27;installation et d&#x27;utilisation de l&#x27;Application sur les appareils de marque Apple que vous possédez ou contrôlez, conformément aux règles d&#x27;utilisation de l&#x27;App Store.</p>
+<p>L&#x27;Application est sous licence, et non vendue. Nous et nos concédants conservons tous les droits non expressément accordés ici, y compris tous les droits de propriété intellectuelle sur l&#x27;Application, sa conception, ses icônes et ses textes.</p>
+<p>Vous ne pouvez pas :</p>
+<p>copier, redistribuer, sous-licencier, louer, donner en location ou vendre l&#x27;Application ou son accès ;</p>
+<p>faire de l&#x27;ingénierie inverse, décompiler ou désassembler l&#x27;Application, sauf dans la mesure permise par la loi ;</p>
+<p>supprimer ou modifier tout avis de propriété ;</p>
+<p>utiliser l&#x27;Application pour créer un produit concurrent ou en extraire des ressources pour les utiliser ailleurs.</p>
+<h2>4. Fonctions gratuites, SPV PRO et achats</h2>
+<p>L&#x27;Application peut être utilisée gratuitement avec les fonctions essentielles et avec des publicités. SPV PRO supprime les publicités et débloque des fonctions supplémentaires. L&#x27;ensemble exact des fonctions est affiché dans l&#x27;Application avant votre achat.</p>
+<h2>4.1 Produits d&#x27;abonnement (renouvellement automatique)</h2>
+<p>SPV PRO Mensuel (ID du produit : com.zz.MyPrivateFile.subscription.1.month) : 1 mois, prix de référence US$3,99 par mois, renouvellement automatique chaque mois.</p>
+<p>SPV PRO Annuel (ID du produit : com.zz.MyPrivateFile.subscription.1.year) : 12 mois, prix de référence US$19,99 par an, avec 3 jours d&#x27;essai gratuit, renouvellement automatique tous les 12 mois.</p>
+<p>Les prix dans l&#x27;Application sont affichés dans votre devise locale et peuvent différer selon la région ; le prix affiché au moment de l&#x27;achat est celui qui s&#x27;applique.</p>
+<p>Paiement : débité de votre compte Apple à la confirmation de l&#x27;achat.</p>
+<p>Renouvellement automatique : chaque abonnement se renouvelle automatiquement pour la même durée, et votre compte Apple est débité pour le renouvellement dans les 24 heures précédant la fin de la période en cours, sauf si le renouvellement automatique est désactivé au moins 24 heures avant la fin de la période.</p>
+<p>Essai gratuit : l&#x27;abonnement annuel inclut un essai gratuit de 3 jours pour les nouveaux abonnés éligibles. Si vous ne résiliez pas au moins 24 heures avant la fin de l&#x27;essai, l&#x27;abonnement démarre automatiquement et le prix annuel est débité. L&#x27;éligibilité est déterminée par Apple, généralement une fois par compte Apple. Toute portion non utilisée de la période d&#x27;essai gratuit est perdue lorsque vous souscrivez un abonnement.</p>
+<p>Gestion et résiliation : gérez ou résiliez à tout moment dans Réglages iOS → votre compte Apple → Abonnements (https://apps.apple.com/account/subscriptions), ou dans l&#x27;écran d&#x27;achat de l&#x27;Application. Supprimer l&#x27;Application ne résilie pas un abonnement.</p>
+<p>Les portions non utilisées d&#x27;une période ne sont pas remboursées lors d&#x27;une résiliation, sauf si la loi l&#x27;exige.</p>
+<h2>4.2 Produit à vie (achat unique)</h2>
+<p>SPV PRO Lifetime (ID du produit : MyprivateFile.InPurchase.PRO) est un achat unique non consommable, et non un abonnement : il ne se renouvelle pas et vous n&#x27;êtes pas débité à nouveau. Il débloque les mêmes fonctions PRO, est lié au compte Apple utilisé pour l&#x27;achat et peut être restauré avec « Restaurer les achats ».</p>
+<h2>4.3 Paiements, remboursements et changements de prix</h2>
+<p>Tous les paiements sont traités par Apple. Nous ne recevons jamais vos informations de paiement. Les demandes de remboursement sont décidées par Apple conformément à sa politique à l&#x27;adresse https://reportaproblem.apple.com. Nous pouvons modifier les prix ; les changements s&#x27;appliquent aux périodes de facturation futures et vous sont affichés avant leur entrée en vigueur, conformément aux règles d&#x27;Apple.</p>
+<h2>5. Votre contenu et vos responsabilités</h2>
+<p>Vous conservez tous les droits sur les photos, vidéos, audios, documents et autres contenus que vous stockez dans l&#x27;Application (« Votre contenu »). Nous n&#x27;en revendiquons aucune propriété et, puisque l&#x27;Application le stocke localement, nous n&#x27;y avons absolument pas accès.</p>
+<p>Vous êtes seul responsable de :</p>
+<p>Sauvegardes. Votre contenu n&#x27;existe que sur votre appareil, sauf si vous l&#x27;exportez ou le sauvegardez. Supprimer l&#x27;Application, supprimer des éléments, perdre votre appareil ou une panne d&#x27;appareil peut entraîner une perte définitive. Sauvegardez tout ce que vous ne pouvez pas vous permettre de perdre.</p>
+<p>Votre mot de passe. Il n&#x27;y a ni compte ni serveur : nous ne pouvons donc ni réinitialiser, ni récupérer, ni contourner votre mot de passe, et nous ne pouvons pas récupérer le contenu si le mot de passe est oublié. Utilisez les options de récupération intégrées si vous les avez configurées, et conservez votre propre enregistrement en lieu sûr.</p>
+<p>Sécurité de l&#x27;appareil. Toute personne capable de déverrouiller votre appareil peut accéder à Votre contenu. Protégez votre code d&#x27;accès et vos données biométriques.</p>
+<p>Utilisation licite. Vous ne devez pas stocker ou diffuser de contenu illégal dans votre juridiction, portant atteinte aux droits d&#x27;autrui ou que vous n&#x27;avez pas le droit de détenir. Vous ne devez pas utiliser l&#x27;Application pour harceler, suivre ou maltraiter quiconque, ni stocker du matériel exploitant sexuellement des mineurs. Nous ne surveillons pas Votre contenu (nous ne le pouvons pas), mais une utilisation illicite constitue une violation des présentes Conditions et peut être un délit.</p>
+<h2>6. Utilisation acceptable</h2>
+<p>Vous vous engagez à ne pas :</p>
+<p>utiliser l&#x27;Application en violation d&#x27;une loi applicable ;</p>
+<p>perturber le fonctionnement normal de l&#x27;Application ou tenter de contourner ses mécanismes de sécurité ou de paiement ;</p>
+<p>utiliser l&#x27;Application pour diffuser des logiciels malveillants ou attaquer des réseaux ou appareils (y compris via le serveur de transfert local intégré, que vous ne devez utiliser que sur des réseaux que vous êtes autorisé à utiliser) ;</p>
+<p>présenter l&#x27;Application comme votre propre produit, ou utiliser son nom ou son icône de manière trompeuse.</p>
+<p>Nous pouvons suspendre ou résilier la licence si vous violez sensiblement les présentes Conditions. L&#x27;Application n&#x27;ayant pas de compte, « résilier » signifie que vous devez cesser de l&#x27;utiliser et la supprimer.</p>
+<h2>7. Mises à jour, modifications et disponibilité</h2>
+<p>Nous pouvons publier des mises à jour qui ajoutent, modifient ou suppriment des fonctions, et cesser de prendre en charge d&#x27;anciennes versions d&#x27;iOS. Nous pouvons également discontinuer l&#x27;Application ou un forfait d&#x27;abonnement ; si nous discontinuons un forfait payant, nous vous en informerons raisonnablement à l&#x27;avance et aucun frais ne sera facturé pour les périodes postérieures à l&#x27;arrêt.</p>
+<p>Certaines fonctions dépendent de tiers (services Apple, publicité et analyse Google, fournisseur de stockage choisi). Nous ne sommes pas responsables de leur disponibilité.</p>
+<h2>8. Exclusion de garanties</h2>
+<p>Dans la mesure maximale permise par la loi applicable, l&#x27;Application est fournie « en l&#x27;état » et « telle que disponible », sans garantie d&#x27;aucune sorte, expresse, implicite ou légale, y compris les garanties implicites de qualité marchande, d&#x27;adéquation à un usage particulier, d&#x27;exactitude et de non-contrefaçon.</p>
+<p>Nous ne garantissons pas que l&#x27;Application fonctionnera sans interruption ni erreur, que les défauts seront corrigés, ou qu&#x27;elle fonctionnera avec chaque version d&#x27;iOS ou appareil. Nous ne garantissons pas que votre contenu ne sera jamais perdu — voir section 5.</p>
+<p>Rien dans les présentes Conditions n&#x27;exclut ou ne limite une garantie ou un droit qui ne peut être exclu ou limité par la loi de votre pays de résidence.</p>
+<h2>9. Limitation de responsabilité</h2>
+<p>Dans la mesure maximale permise par la loi :</p>
+<p>Nous ne sommes pas responsables des dommages indirects, accessoires, spéciaux, consécutifs ou punitifs, ni de la perte de profits, de données, de clientèle ou du coût de services de remplacement, découlant de votre utilisation de l&#x27;Application ou liés à celle-ci — y compris la perte de Votre contenu.</p>
+<p>Notre responsabilité totale pour toutes les réclamations liées à l&#x27;Application est limitée au plus élevé des montants suivants : (a) le montant que vous avez réellement payé pour l&#x27;Application ou ses achats intégrés au cours des 12 mois précédant la réclamation, ou (b) US$10.</p>
+<p>Ces limites s&#x27;appliquent quelle que soit la théorie de la responsabilité, et même si nous avons été informés de la possibilité d&#x27;un tel dommage.</p>
+<p>Ces limites ne s&#x27;appliquent pas à la responsabilité qui ne peut être limitée par la loi, y compris la responsabilité pour décès ou blessure corporelle causés par négligence, pour fraude, ou pour faute grave ou faute intentionnelle lorsque cette limitation est interdite.</p>
+<h2>10. Indemnisation</h2>
+<p>Dans la mesure permise par la loi, vous acceptez de nous indemniser et de nous tenir indemnes des réclamations, dommages et coûts (y compris les honoraires d&#x27;avocat raisonnables) découlant de votre mauvais usage de l&#x27;Application ou de votre violation des présentes Conditions, y compris les réclamations relatives au contenu que vous avez stocké.</p>
+<h2>11. Droit applicable et litiges</h2>
+<p>Les présentes Conditions sont régies par les lois de la République populaire de Chine, sans égard à ses règles de conflit de lois.</p>
+<p>Si vous êtes un consommateur résidant hors de Chine, ce choix de loi ne vous prive pas de la protection des dispositions impératives de la loi de votre pays de résidence, et vous pouvez introduire une action devant les tribunaux qui auraient autrement compétence sur vous.</p>
+<p>Avant toute procédure formelle, contactez-nous d&#x27;abord — la plupart des problèmes peuvent être résolus directement.</p>
+<h2>12. Modifications des présentes Conditions</h2>
+<p>Nous pouvons mettre à jour les présentes Conditions. La version en vigueur lors de l&#x27;installation ou de la mise à jour de l&#x27;Application s&#x27;applique à votre utilisation à partir de ce moment. Les modifications importantes sont reflétées dans la date « Dernière mise à jour » ci-dessus et, le cas échéant, dans les notes de version de l&#x27;Application. Si vous n&#x27;acceptez pas une modification, cessez d&#x27;utiliser l&#x27;Application et supprimez-la.</p>
+<h2>13. Divers</h2>
+<p>Si une disposition est jugée inapplicable, le reste demeure en vigueur.</p>
+<p>Notre omission d&#x27;appliquer une disposition ne constitue pas une renonciation à celle-ci.</p>
+<p>Les présentes Conditions, ainsi que la Politique de confidentialité (voir ci-dessous), constituent l&#x27;accord entier entre vous et nous concernant l&#x27;Application.</p>
+<p>Vous ne pouvez pas céder les présentes Conditions ; nous pouvons les céder à un successeur de l&#x27;Application.</p>
+<p>Politique de confidentialité : publiée avec le présent document et liée depuis l&#x27;Application et sa page App Store. Elle explique quelles données l&#x27;Application et ses fournisseurs de services tiers traitent.</p>
+<h2>14. Contact</h2>
+<p>Nous nous efforçons de répondre sous 7 jours.</p>
+</div>
+<div class="doc" data-lang="de" data-title="Nutzungsbedingungen (Endnutzer-Lizenzvertrag)" hidden>
+<div class="meta-block"><div class="meta">App: SPV – Privater Foto-Tresor (iOS)</div><div class="meta">Lizenzgeber: unabhängiger Einzelentwickler („wir&quot;)</div><div class="meta">Zuletzt aktualisiert: 12. Dezember 2026</div></div><h1>Nutzungsbedingungen (Endnutzer-Lizenzvertrag)</h1>
+<h2>1. Vereinbarung</h2>
+<p>Durch das Herunterladen, Installieren oder Verwenden von SPV (der „App&quot;) stimmen Sie diesen Bedingungen zu. Wenn Sie nicht zustimmen, verwenden Sie die App nicht und löschen Sie sie von Ihrem Gerät.</p>
+<p>Diese Bedingungen bestehen nur zwischen Ihnen und uns, nicht zwischen Ihnen und Apple. Apple ist nicht für die App oder ihre Inhalte verantwortlich.</p>
+<h2>2. Die Rolle von Apple</h2>
+<p>Sie erkennen an:</p>
+<p>1. Diese Bedingungen werden zwischen Ihnen und uns geschlossen, nicht mit Apple. Apple ist nicht Vertragspartei.</p>
+<p>2. Apple hat keine Pflicht zur Wartung oder Unterstützung der App. Wir sind dafür allein verantwortlich.</p>
+<p>3. Wenn die App einer anwendbaren Gewährleistung nicht entspricht, können Sie Apple benachrichtigen, und Apple kann Ihnen den Kaufpreis erstatten. Im gesetzlich maximal zulässigen Umfang hat Apple keine weitere Gewährleistungspflicht hinsichtlich der App; alle sonstigen Ansprüche, Verluste, Haftungen, Schäden, Kosten oder Ausgaben aufgrund eines Mangels liegen in unserer Verantwortung.</p>
+<p>4. Wir, nicht Apple, sind für die Bearbeitung aller Ansprüche Ihrer Seite oder eines Dritten in Bezug auf die App verantwortlich, einschließlich Produkthaftungsansprüchen, Ansprüchen, dass die App einer gesetzlichen oder regulatorischen Anforderung nicht entspricht, sowie Ansprüchen nach Verbraucherschutz- oder ähnlichen Gesetzen.</p>
+<p>5. Wir, nicht Apple, sind verantwortlich für die Untersuchung, Verteidigung, Beilegung und Erfüllung aller Ansprüche, dass die App oder Ihr Besitz oder Ihre Nutzung derselben die geistigen Eigentumsrechte eines Dritten verletzt.</p>
+<p>6. Sie erklären, dass Sie sich nicht in einem Land befinden, das einem US-Regierungsembargo unterliegt oder als „terrorismusunterstützend&quot; eingestuft ist, und dass Sie nicht auf einer Liste verbotener oder eingeschränkter Parteien der US-Regierung stehen.</p>
+<p>7. Apple und seine Tochtergesellschaften sind Begünstigte Dritter dieser Bedingungen, und Apple hat das Recht (und gilt als Annahme dieses Rechts), diese Bedingungen gegen Sie durchzusetzen.</p>
+<p>8. Sie müssen außerdem die Apple Media Services-Nutzungsbedingungen und die App-Store-Prüfrichtlinien einhalten, soweit sie auf Ihre Nutzung der App anwendbar sind.</p>
+<h2>3. Lizenz</h2>
+<p>Wir gewähren Ihnen eine nicht übertragbare, nicht exklusive, widerrufliche Lizenz zur Installation und Nutzung der App auf Apple-Markengeräten, die Sie besitzen oder kontrollieren, entsprechend den App-Store-Nutzungsregeln.</p>
+<p>Die App wird lizenziert, nicht verkauft. Wir und unsere Lizenzgeber behalten alle hier nicht ausdrücklich gewährten Rechte, einschließlich aller geistigen Eigentumsrechte an der App, ihrem Design, ihren Icons und Texten.</p>
+<p>Sie dürfen nicht:</p>
+<p>die App oder den Zugriff darauf kopieren, weiterverbreiten, unterlizenzieren, vermieten, verleihen oder verkaufen;</p>
+<p>die App reverse engineering betreiben, dekompilieren oder disassemblieren, außer im gesetzlich erlaubten Umfang;</p>
+<p>Hinweise auf Eigentumsrechte entfernen oder ändern;</p>
+<p>die App nutzen, um ein Wettbewerbsprodukt zu erstellen, oder ihre Assets zur Verwendung anderswo extrahieren.</p>
+<h2>4. Kostenlose Funktionen, SPV PRO und Käufe</h2>
+<p>Die App kann mit den Kernfunktionen und mit Werbung kostenlos genutzt werden. SPV PRO entfernt Werbung und schaltet zusätzliche Funktionen frei. Die genaue Funktionsliste wird vor dem Kauf in der App angezeigt.</p>
+<h2>4.1 Abonnementprodukte (automatische Verlängerung)</h2>
+<p>SPV PRO Monat (Produkt-ID: com.zz.MyPrivateFile.subscription.1.month): 1 Monat, Referenzpreis US$3,99 pro Monat, verlängert sich automatisch monatlich.</p>
+<p>SPV PRO Jahr (Produkt-ID: com.zz.MyPrivateFile.subscription.1.year): 12 Monate, Referenzpreis US$19,99 pro Jahr, mit 3 Tagen kostenloser Testphase, verlängert sich automatisch alle 12 Monate.</p>
+<p>Preise in der App werden in Ihrer lokalen Währung angezeigt und können je nach Region abweichen; der zum Zeitpunkt des Kaufs angezeigte Preis ist der gültige Preis.</p>
+<p>Zahlung: wird bei Kaufbestätigung Ihrem Apple-Konto belastet.</p>
+<p>Automatische Verlängerung: jedes Abonnement verlängert sich automatisch um dieselbe Laufzeit, und Ihrem Apple-Konto wird die Verlängerung innerhalb von 24 Stunden vor Ende des aktuellen Zeitraums belastet, sofern die automatische Verlängerung nicht mindestens 24 Stunden vor Ende des Zeitraums deaktiviert wird.</p>
+<p>Kostenlose Testphase: das Jahresabonnement beinhaltet für berechtigte neue Abonnenten eine 3-tägige kostenlose Testphase. Wenn Sie nicht mindestens 24 Stunden vor Ende der Testphase kündigen, beginnt das Abonnement automatisch und der Jahrespreis wird belastet. Die Berechtigung wird von Apple bestimmt, in der Regel einmal pro Apple-Konto. Nicht genutzte Teile einer kostenlosen Testphase verfallen, wenn Sie ein Abonnement kaufen.</p>
+<p>Verwaltung und Kündigung: verwalten oder kündigen Sie jederzeit unter iOS-Einstellungen → Ihr Apple-Konto → Abonnements (https://apps.apple.com/account/subscriptions) oder im Kaufbildschirm der App. Das Löschen der App kündigt kein Abonnement.</p>
+<p>Nicht genutzte Teile eines Zeitraums werden bei Kündigung nicht erstattet, es sei denn, das Gesetz verlangt es.</p>
+<h2>4.2 Lifetime-Produkt (Einmalkauf)</h2>
+<p>SPV PRO Lifetime (Produkt-ID: MyprivateFile.InPurchase.PRO) ist ein einmaliger, nicht verbrauchbarer Kauf und kein Abonnement: Es verlängert sich nicht und wird nicht erneut berechnet. Es schaltet dieselben PRO-Funktionen frei, ist an das für den Kauf verwendete Apple-Konto gebunden und kann mit „Käufe wiederherstellen&quot; wiederhergestellt werden.</p>
+<h2>4.3 Zahlungen, Erstattungen und Preisänderungen</h2>
+<p>Alle Zahlungen werden von Apple verarbeitet. Wir erhalten niemals Ihre Zahlungsdaten. Erstattungsanträge werden von Apple gemäß seiner Richtlinie unter https://reportaproblem.apple.com entschieden. Wir können Preise ändern; Änderungen gelten für künftige Abrechnungszeiträume und werden Ihnen vor Wirksamwerden angezeigt, wie von Apple vorgeschrieben.</p>
+<h2>5. Ihre Inhalte und Ihre Verantwortung</h2>
+<p>Sie behalten alle Rechte an den Fotos, Videos, Audiodateien, Dokumenten und sonstigen Inhalten, die Sie in der App speichern („Ihre Inhalte&quot;). Wir beanspruchen kein Eigentum daran und haben, da die App sie lokal speichert, keinerlei Zugriff darauf.</p>
+<p>Sie sind allein verantwortlich für:</p>
+<p>Sicherungen. Ihre Inhalte existieren nur auf Ihrem Gerät, es sei denn, Sie exportieren oder sichern sie. Das Löschen der App, das Löschen von Elementen, der Verlust des Geräts oder ein Geräteausfall können zu dauerhaftem Verlust führen. Sichern Sie alles, was Sie sich nicht leisten können zu verlieren.</p>
+<p>Ihr Passwort. Es gibt kein Konto und keinen Server, daher können wir Ihr Passwort nicht zurücksetzen, wiederherstellen oder umgehen und Inhalte bei vergessenem Passwort nicht wiederherstellen. Nutzen Sie die App-internen Wiederherstellungsoptionen, sofern Sie sie eingerichtet haben, und bewahren Sie eine eigene Aufzeichnung sicher auf.</p>
+<p>Gerätesicherheit. Jeder, der Ihr Gerät entsperren kann, kann möglicherweise auf Ihre Inhalte zugreifen. Schützen Sie Ihr Gerätepasswort und Ihre Biometrie.</p>
+<p>Rechtmäßige Nutzung. Sie dürfen keine Inhalte speichern oder verbreiten, die in Ihrer Jurisdiktion illegal sind, die Rechte anderer verletzen oder die Sie nicht besitzen dürfen. Sie dürfen die App nicht nutzen, um irgendeine Person zu belästigen, zu verfolgen oder zu missbrauchen, und dürfen niemals Material speichern, das Minderjährige sexuell ausbeutet. Wir überwachen Ihre Inhalte nicht (wir können es nicht), aber unrechtmäßige Nutzung verstößt gegen diese Bedingungen und kann eine Straftat darstellen.</p>
+<h2>6. Zulässige Nutzung</h2>
+<p>Sie verpflichten sich, Folgendes nicht zu tun:</p>
+<p>die App unter Verstoß gegen anwendbare Gesetze zu nutzen;</p>
+<p>den normalen Betrieb der App zu stören oder zu versuchen, ihre Sicherheits- oder Zahlungsmechanismen zu umgehen;</p>
+<p>die App zur Verbreitung von Schadsoftware oder zur Attackierung von Netzwerken oder Geräten zu nutzen (einschließlich über den integrierten lokalen Übertragungsserver, den Sie nur in Netzwerken nutzen dürfen, in denen Sie dazu berechtigt sind);</p>
+<p>die App als Ihr eigenes Produkt auszugeben oder ihren Namen oder ihr Icon in irreführender Weise zu verwenden.</p>
+<p>Wir können die Lizenz sperren oder beenden, wenn Sie diese Bedingungen wesentlich verletzen. Da die App kein Konto hat, bedeutet „Beendigung&quot;, dass Sie die Nutzung einstellen und sie löschen müssen.</p>
+<h2>7. Updates, Änderungen und Verfügbarkeit</h2>
+<p>Wir können Updates veröffentlichen, die Funktionen hinzufügen, ändern oder entfernen, und können die Unterstützung älterer iOS-Versionen einstellen. Wir können die App oder einen Abonnementplan einstellen; wenn wir einen kostenpflichtigen Plan einstellen, werden wir angemessenen Vorabhinweis geben und Ihnen werden für Zeiträume nach der Einstellung keine Kosten berechnet.</p>
+<p>Einige Funktionen hängen von Dritten ab (Apple-Dienste, Google-Werbung und -Analyse, Ihr gewählter Speicheranbieter). Für deren Verfügbarkeit sind wir nicht verantwortlich.</p>
+<h2>8. Gewährleistungsausschluss</h2>
+<p>Im gesetzlich maximal zulässigen Umfang wird die App „wie besehen&quot; und „wie verfügbar&quot; bereitgestellt, ohne Gewährleistungen jeglicher Art, ausdrücklich, implizit oder gesetzlich, einschließlich impliziter Gewährleistungen der Marktgängigkeit, der Eignung für einen bestimmten Zweck, der Richtigkeit und der Nichtverletzung.</p>
+<p>Wir gewährleisten nicht, dass die App unterbrechungs- oder fehlerfrei funktioniert, dass Mängel behoben werden oder dass sie mit jeder iOS-Version oder jedem Gerät funktioniert. Wir gewährleisten nicht, dass Ihre Inhalte nie verloren gehen — siehe Abschnitt 5.</p>
+<p>Nichts in diesen Bedingungen schließt oder beschränkt eine Gewährleistung oder ein Recht aus, das nach dem Recht Ihres Wohnsitzlandes nicht ausgeschlossen oder beschränkt werden kann.</p>
+<h2>9. Haftungsbeschränkung</h2>
+<p>Im gesetzlich maximal zulässigen Umfang:</p>
+<p>Wir haften nicht für indirekte, zufällige, besondere, Folge- oder Strafschäden noch für entgangenen Gewinn, Datenverlust, Verlust des Geschäftswerts oder die Kosten von Ersatzdiensten, die aus Ihrer Nutzung der App resultieren oder damit zusammenhängen — einschließlich des Verlusts Ihrer Inhalte.</p>
+<p>Unsere gesamte Haftung für alle Ansprüche in Bezug auf die App ist auf den höheren der folgenden Beträge begrenzt: (a) den Betrag, den Sie in den 12 Monaten vor dem Anspruch tatsächlich für die App oder ihre In-App-Käufe gezahlt haben, oder (b) US$10.</p>
+<p>Diese Beschränkungen gelten unabhängig von der Haftungstheorie und selbst wenn wir auf die Möglichkeit eines solchen Schadens hingewiesen wurden.</p>
+<p>Diese Beschränkungen gelten nicht für Haftungen, die gesetzlich nicht beschränkt werden können, einschließlich Haftung für Tod oder Körperverletzung durch Fahrlässigkeit, für Betrug oder für grobe Fahrlässigkeit oder vorsätzliches Fehlverhalten, sofern eine solche Beschränkung untersagt ist.</p>
+<h2>10. Schadloshaltung</h2>
+<p>Im gesetzlich zulässigen Umfang verpflichten Sie sich, uns von Ansprüchen, Schäden und Kosten (einschließlich angemessener Anwaltsgebühren) freizuhalten und schadlos zu halten, die aus Ihrem Missbrauch der App oder Ihrem Verstoß gegen diese Bedingungen resultieren, einschließlich Ansprüchen in Bezug auf gespeicherte Inhalte.</p>
+<h2>11. Geltendes Recht und Streitigkeiten</h2>
+<p>Diese Bedingungen unterliegen den Gesetzen der Volksrepublik China, ohne Anwendung ihrer Kollisionsregeln.</p>
+<p>Wenn Sie ein Verbraucher mit Wohnsitz außerhalb Chinas sind, entzieht Ihnen diese Rechtswahl nicht den Schutz zwingender Vorschriften des Rechts Ihres Wohnsitzlandes, und Sie können Klage bei den Gerichten erheben, die ansonsten für Sie zuständig wären.</p>
+<p>Bevor Sie ein formelles Verfahren einleiten, kontaktieren Sie uns bitte direkt — die meisten Probleme können direkt gelöst werden.</p>
+<h2>12. Änderungen dieser Bedingungen</h2>
+<p>Wir können diese Bedingungen aktualisieren. Die bei Installation oder Aktualisierung der App gültige Version gilt für Ihre Nutzung ab diesem Zeitpunkt. Wesentliche Änderungen werden im Datum „Zuletzt aktualisiert&quot; oben und, wo angemessen, in den Versionshinweisen der App wiedergegeben. Wenn Sie eine Änderung nicht akzeptieren, stellen Sie die Nutzung ein und löschen Sie die App.</p>
+<h2>13. Sonstiges</h2>
+<p>Wenn eine Bestimmung für nicht durchsetzbar befunden wird, bleiben die übrigen Bestimmungen in Kraft.</p>
+<p>Dass wir eine Bestimmung nicht durchsetzen, stellt keinen Verzicht auf sie dar.</p>
+<p>Diese Bedingungen zusammen mit der Datenschutzerklärung (siehe unten) stellen die gesamte Vereinbarung zwischen Ihnen und uns über die App dar.</p>
+<p>Sie dürfen diese Bedingungen nicht abtreten; wir dürfen sie an einen Nachfolger der App abtreten.</p>
+<p>Datenschutzerklärung: zusammen mit diesem Dokument veröffentlicht und in der App und ihrer App-Store-Seite verlinkt. Sie erklärt, welche Daten die App und ihre Drittdienstanbieter verarbeiten.</p>
+<h2>14. Kontakt</h2>
+<p>Wir bemühen uns, innerhalb von 7 Tagen zu antworten.</p>
+</div>
+<div class="doc" data-lang="it" data-title="Condizioni d&#x27;uso (Contratto di licenza con l&#x27;utente finale)" hidden>
+<div class="meta-block"><div class="meta">App: SPV – Cassaforte foto privata (iOS)</div><div class="meta">Licenziatario: sviluppatore indipendente («noi»)</div><div class="meta">Ultimo aggiornamento: 12 dicembre 2026</div></div><h1>Condizioni d&#x27;uso (Contratto di licenza con l&#x27;utente finale)</h1>
+<h2>1. Accordo</h2>
+<p>Scaricando, installando o usando SPV (l&#x27;«App»), accetti le presenti Condizioni. Se non accetti, non usare l&#x27;App e rimuovila dal tuo dispositivo.</p>
+<p>Le presenti Condizioni riguardano solo te e noi, non te e Apple. Apple non è responsabile dell&#x27;App né dei suoi contenuti.</p>
+<h2>2. Il ruolo di Apple</h2>
+<p>Riconosci che:</p>
+<p>1. Le presenti Condizioni sono stipulate tra te e noi, non con Apple. Apple non è parte di esse.</p>
+<p>2. Apple non ha alcun obbligo di fornire manutenzione o supporto per l&#x27;App. Ne siamo responsabili noi da soli.</p>
+<p>3. Se l&#x27;App non è conforme a una garanzia applicabile, puoi informare Apple, che può rimborsarti il prezzo d&#x27;acquisto. Nella misura massima consentita dalla legge, Apple non ha altre obbligazioni di garanzia riguardo all&#x27;App, e ogni altra rivendicazione, perdita, responsabilità, danno, costo o spesa attribuibile a una mancata conformità a una garanzia è di nostra responsabilità.</p>
+<p>4. Siamo noi, non Apple, a essere responsabili della gestione di qualsiasi rivendicazione da parte tua o di un terzo relativa all&#x27;App, incluse rivendicazioni di responsabilità da prodotto, rivendicazioni che l&#x27;App non rispetti un requisito legale o normativo, e rivendicazioni ai sensi del diritto dei consumatori o di leggi simili.</p>
+<p>5. Siamo noi, non Apple, a essere responsabili dell&#x27;indagine, della difesa, della transazione e dell&#x27;adempimento di qualsiasi rivendicazione che l&#x27;App o il tuo possesso o uso della stessa violi i diritti di proprietà intellettuale di un terzo.</p>
+<p>6. Dichiari di non trovarti in un Paese soggetto a un embargo del governo statunitense o designato come «Paese che sostiene il terrorismo», e di non essere in alcuna lista statunitense di parti vietate o soggette a restrizioni.</p>
+<p>7. Apple e le sue sussidiarie sono beneficiari terzi delle presenti Condizioni, e Apple ha il diritto (ed è ritenuta aver accettato tale diritto) di far valere le Condizioni nei tuoi confronti.</p>
+<p>8. Devi inoltre rispettare i Termini e condizioni dei servizi media Apple e le linee guida per la revisione dell&#x27;App Store, per quanto applicabili al tuo uso dell&#x27;App.</p>
+<h2>3. Licenza</h2>
+<p>Ti concediamo una licenza non trasferibile, non esclusiva e revocabile per installare e usare l&#x27;App su dispositivi a marchio Apple che possiedi o controlli, come consentito dalle regole d&#x27;uso dell&#x27;App Store.</p>
+<p>L&#x27;App è concessa in licenza, non venduta. Noi e i nostri licenziatari conserviamo tutti i diritti non espressamente concessi qui, inclusi tutti i diritti di proprietà intellettuale sull&#x27;App, sul suo design, sulle icone e sui testi.</p>
+<p>Non puoi:</p>
+<p>copiare, ridistribuire, dare in sublicenza, noleggiare,affittare o vendere l&#x27;App o il suo accesso;</p>
+<p>effettuare reverse engineering, decompilare o disassemblare l&#x27;App, salvo nella misura consentita dalla legge;</p>
+<p>rimuovere o alterare qualsiasi avviso di proprietà;</p>
+<p>usare l&#x27;App per costruire un prodotto concorrente o estrarre le sue risorse per usarle altrove.</p>
+<h2>4. Funzioni gratuite, SPV PRO e acquisti</h2>
+<p>L&#x27;App può essere usata gratuitamente con le funzioni essenziali e con pubblicità. SPV PRO rimuove gli annunci e sblocca funzioni aggiuntive. L&#x27;insieme esatto delle funzioni è mostrato nell&#x27;App prima dell&#x27;acquisto.</p>
+<h2>4.1 Prodotti in abbonamento (rinnovo automatico)</h2>
+<p>SPV PRO Mensile (ID prodotto: com.zz.MyPrivateFile.subscription.1.month): 1 mese, prezzo di riferimento US$3,99 al mese, rinnovo automatico mensile.</p>
+<p>SPV PRO Annuale (ID prodotto: com.zz.MyPrivateFile.subscription.1.year): 12 mesi, prezzo di riferimento US$19,99 all&#x27;anno, con 3 giorni di prova gratuita, rinnovo automatico ogni 12 mesi.</p>
+<p>I prezzi nell&#x27;App sono mostrati nella tua valuta locale e possono variare per regione; il prezzo mostrato al momento dell&#x27;acquisto è quello applicabile.</p>
+<p>Pagamento: addebitato sul tuo account Apple alla conferma dell&#x27;acquisto.</p>
+<p>Rinnovo automatico: ogni abbonamento si rinnova automaticamente per la stessa durata e il tuo account Apple viene addebitato per il rinnovo entro 24 ore prima della fine del periodo in corso, salvo disattivazione del rinnovo automatico almeno 24 ore prima della fine del periodo.</p>
+<p>Prova gratuita: l&#x27;abbonamento annuale include 3 giorni di prova gratuita per i nuovi abbonati idonei. Se non annulli almeno 24 ore prima della fine della prova, l&#x27;abbonamento si avvia automaticamente e viene addebitato il prezzo annuale. L&#x27;idoneità alla prova è determinata da Apple, in genere una volta per account Apple. Qualsiasi parte non utilizzata del periodo di prova gratuita viene perduta quando acquisti un abbonamento.</p>
+<p>Gestione e annullamento: gestisci o annulla in qualsiasi momento in Impostazioni iOS → il tuo account Apple → Abbonamenti (https://apps.apple.com/account/subscriptions), o nella schermata di acquisto dell&#x27;App. Eliminare l&#x27;App non annulla un abbonamento.</p>
+<p>Le porzioni non utilizzate di un periodo non vengono rimborsate all&#x27;annullamento, salvo quanto richiesto dalla legge.</p>
+<h2>4.2 Prodotto a vita (acquisto una tantum)</h2>
+<p>SPV PRO Lifetime (ID prodotto: MyprivateFile.InPurchase.PRO) è un acquisto una tantum, non consumabile, e non un abbonamento: non si rinnova e non viene addebitato di nuovo. Sblocca le stesse funzioni PRO, è legato all&#x27;account Apple usato per l&#x27;acquisto e può essere ripristinato con «Ripristina acquisti».</p>
+<h2>4.3 Pagamenti, rimborsi e variazioni di prezzo</h2>
+<p>Tutti i pagamenti sono gestiti da Apple. Non riceviamo mai i tuoi dati di pagamento. Le richieste di rimborso sono decise da Apple secondo la sua politica all&#x27;indirizzo https://reportaproblem.apple.com. Possiamo modificare i prezzi; le modifiche si applicano ai periodi di fatturazione futuri e ti vengono mostrate prima di entrare in vigore, come richiesto da Apple.</p>
+<h2>5. I tuoi contenuti e le tue responsabilità</h2>
+<p>Conservi tutti i diritti sulle foto, i video, gli audio, i documenti e altri contenuti che memorizzi nell&#x27;App («I tuoi contenuti»). Non ne rivendichiamo la proprietà e, poiché l&#x27;App li memorizza localmente, non abbiamo alcun accesso.</p>
+<p>Sei l&#x27;unico responsabile di:</p>
+<p>Backup. I tuoi contenuti esistono solo sul tuo dispositivo, salvo esportazione o backup. Eliminare l&#x27;App, cancellare elementi, perdere il dispositivo o un guasto del dispositivo può comportare una perdita permanente. Esegui il backup di tutto ciò che non puoi permetterti di perdere.</p>
+<p>La tua password. Non c&#x27;è né account né server, quindi non possiamo reimpostare, recuperare o aggirare la tua password, né recuperare i contenuti se la password viene dimenticata. Usa le opzioni di recupero integrate se le hai configurate e conserva una tua registrazione in un luogo sicuro.</p>
+<p>Sicurezza del dispositivo. Chiunque possa sbloccare il tuo dispositivo può accedere ai tuoi contenuti. Proteggi il codice del dispositivo e la biometria.</p>
+<p>Uso lecito. Non devi memorizzare o diffondere contenuti illegali nella tua giurisdizione, che violino i diritti altrui o che tu non abbia il diritto di detenere. Non devi usare l&#x27;App per molestare, pedinare o abusare di alcuna persona, né memorizzare mai materiale che sfrutti sessualmente minori. Non monitoriamo i tuoi contenuti (non possiamo farlo), ma un uso illecito costituisce una violazione delle presenti Condizioni e può essere un reato.</p>
+<h2>6. Uso accettabile</h2>
+<p>Accetti di non:</p>
+<p>usare l&#x27;App in violazione di qualsiasi legge applicabile;</p>
+<p>interferire con il normale funzionamento dell&#x27;App o tentare di aggirare i suoi meccanismi di sicurezza o di pagamento;</p>
+<p>usare l&#x27;App per distribuire malware o attaccare reti o dispositivi (incluso tramite il server di trasferimento locale integrato, che devi usare solo su reti in cui sei autorizzato a farlo);</p>
+<p>presentare l&#x27;App come tuo prodotto, o usare il suo nome o la sua icona in modo ingannevole.</p>
+<p>Possiamo sospendere o terminare la licenza se violi sostanzialmente le presenti Condizioni. Poiché l&#x27;App non ha account, «terminazione» significa che devi smettere di usarla ed eliminarla.</p>
+<h2>7. Aggiornamenti, modifiche e disponibilità</h2>
+<p>Possiamo rilasciare aggiornamenti che aggiungono, modificano o rimuovono funzioni e possiamo smettere di supportare versioni iOS più vecchie. Possiamo anche interrompere l&#x27;App o un piano di abbonamento; se interrompiamo un piano a pagamento, daremo un ragionevole preavviso e non ti verranno addebitati i periodi successivi all&#x27;interruzione.</p>
+<p>Alcune funzioni dipendono da terzi (servizi Apple, pubblicità e analisi Google, il provider di archiviazione scelto). Non siamo responsabili della loro disponibilità.</p>
+<h2>8. Esclusione di garanzie</h2>
+<p>Nella misura massima consentita dalla legge applicabile, l&#x27;App è fornita «così come è» e «come disponibile», senza garanzie di alcun tipo, espresse, implicite o legali, incluse le garanzie implicite di commerciabilità, idoneità a uno scopo particolare, accuratezza e non violazione.</p>
+<p>Non garantiamo che l&#x27;App funzioni senza interruzioni o errori, che i difetti vengano corretti o che funzioni con ogni versione iOS o dispositivo. Non garantiamo che i tuoi contenuti non vadano mai persi — vedi Sezione 5.</p>
+<p>Nulla nelle presenti Condizioni esclude o limita garanzie o diritti che non possono essere esclusi o limitati dalla legge del tuo Paese di residenza.</p>
+<h2>9. Limitazione di responsabilità</h2>
+<p>Nella misura massima consentita dalla legge:</p>
+<p>Non siamo responsabili di danni indiretti, incidentali, speciali, consecutivi o punitivi, né di perdita di profitti, dati, avviamento o del costo di servizi sostitutivi, derivanti da o relativi al tuo uso dell&#x27;App — inclusa la perdita dei tuoi contenuti.</p>
+<p>La nostra responsabilità complessiva per tutte le rivendicazioni relative all&#x27;App è limitata al maggiore tra: (a) l&#x27;importo che hai effettivamente pagato per l&#x27;App o i suoi acquisti in-app nei 12 mesi precedenti la rivendicazione, o (b) US$10.</p>
+<p>Queste limitazioni si applicano indipendentemente dalla teoria della responsabilità e anche se ci è stata segnalata la possibilità di tale danno.</p>
+<p>Queste limitazioni non si applicano alle responsabilità che non possono essere limitate per legge, inclusa la responsabilità per morte o lesioni personali causate da negligenza, per frode, o per grave negligenza o dolo ove tale limitazione sia vietata.</p>
+<h2>10. Manleva</h2>
+<p>Nella misura consentita dalla legge, accetti di manlevarci e tenerci indenni da rivendicazioni, danni e costi (incluse ragionevoli spese legali) derivanti dal tuo uso improprio dell&#x27;App o dalla tua violazione delle presenti Condizioni, incluse rivendicazioni relative ai contenuti memorizzati.</p>
+<h2>11. Legge applicabile e controversie</h2>
+<p>Le presenti Condizioni sono regolate dalle leggi della Repubblica popolare cinese, senza applicazione delle relative norme sul conflitto di leggi.</p>
+<p>Se sei un consumatore residente fuori dalla Cina, questa scelta della legge non ti priva della protezione delle disposizioni imperative della legge del tuo Paese di residenza, e puoi avviare un procedimento davanti ai tribunali che altrimenti avrebbero giurisdizione su di te.</p>
+<p>Prima di avviare un procedimento formale, contattaci prima direttamente — la maggior parte dei problemi può essere risolta direttamente.</p>
+<h2>12. Modifiche alle presenti Condizioni</h2>
+<p>Possiamo aggiornare le presenti Condizioni. La versione in vigore quando installi o aggiorni l&#x27;App si applica al tuo uso da quel momento. Le modifiche importanti sono riportate nella data «Ultimo aggiornamento» sopra e, ove opportuno, nelle note di rilascio dell&#x27;App. Se non accetti una modifica, smetti di usare l&#x27;App ed eliminarla.</p>
+<h2>13. Varie</h2>
+<p>Se una disposizione viene ritenuta inapplicabile, il resto rimane in vigore.</p>
+<p>La nostra mancata applicazione di una disposizione non costituisce rinuncia alla stessa.</p>
+<p>Le presenti Condizioni, insieme all&#x27;Informativa sulla privacy (vedi sotto), costituiscono l&#x27;intero accordo tra te e noi riguardo all&#x27;App.</p>
+<p>Non puoi cedere le presenti Condizioni; possiamo cederle a un successore dell&#x27;App.</p>
+<p>Informativa sulla privacy: pubblicata insieme al presente documento e collegata dall&#x27;App e dalla sua pagina App Store. Spiega quali dati l&#x27;App e i suoi fornitori di servizi terzi trattano.</p>
+<h2>14. Contatto</h2>
+<p>Cerchiamo di rispondere entro 7 giorni.</p>
+</div>
+<div class="doc" data-lang="ru" data-title="Условия использования (Лицензионное соглашение с конечным пользователем)" hidden>
+<div class="meta-block"><div class="meta">Приложение: SPV – Приватное хранилище фото (iOS)</div><div class="meta">Лицензиар: независимый разработчик-одиночка («мы»)</div><div class="meta">Последнее обновление: 12 декабря 2026 г.</div></div><h1>Условия использования (Лицензионное соглашение с конечным пользователем)</h1>
+<h2>1. Соглашение</h2>
+<p>Загружая, устанавливая или используя SPV («Приложение»), вы соглашаетесь с настоящими Условиями. Если вы не согласны, не используйте Приложение и удалите его с устройства.</p>
+<p>Настоящие Условия заключаются только между вами и нами, а не между вами и Apple. Apple не несёт ответственности за Приложение или его содержимое.</p>
+<h2>2. Роль Apple</h2>
+<p>Вы подтверждаете:</p>
+<p>1. Настоящие Условия заключаются между вами и нами, а не с Apple. Apple не является их стороной.</p>
+<p>2. Apple не обязан предоставлять обслуживание или поддержку Приложения. Мы несём за это полную ответственность.</p>
+<p>3. Если Приложение не соответствует какой-либо применимой гарантии, вы можете уведомить Apple, и Apple может вернуть вам стоимость покупки. В максимальной степени, разрешённой законом, Apple не имеет других гарантийных обязательств в отношении Приложения, и любые иные претензии, убытки, ответственность, ущерб, расходы или издержки, связанные с несоответствием гарантии, являются нашей ответственностью.</p>
+<p>4. Мы, а не Apple, несём ответственность за рассмотрение любых претензий со стороны вас или третьих лиц в отношении Приложения, включая претензии об ответственности за продукцию, претензии о несоответствии Приложения юридическому или нормативному требованию, а также претензии по защите прав потребителей или аналогичному законодательству.</p>
+<p>5. Мы, а не Apple, несём ответственность за расследование, защиту, урегулирование и исполнение любой претензии о том, что Приложение или ваше владение или использование нарушает интеллектуальные права третьих лиц.</p>
+<p>6. Вы заявляете, что не находитесь в стране, подверженной эмбарго правительства США, или в стране, обозначенной как «поддерживающая терроризм», и что вы не внесены в какие-либо списки запрещённых или ограниченных лиц правительства США.</p>
+<p>7. Apple и её дочерние компании являются третьими лицами — бенефициарами настоящих Условий, и Apple имеет право (и считается принявшим это право) применять настоящие Условия против вас.</p>
+<p>8. Вы также должны соблюдать Условия и положения медиасервисов Apple и Руководство по проверке App Store в мере, применимой к вашему использованию Приложения.</p>
+<h2>3. Лицензия</h2>
+<p>Мы предоставляем вам непередаваемую, неисключительную, отзываемую лицензию на установку и использование Приложения на устройствах марки Apple, которыми вы владеете или управляете, в соответствии с Правилами использования App Store.</p>
+<p>Приложение предоставляется по лицензии, а не продаётся. Мы и наши лицензиары сохраняем все права, прямо не предоставленные здесь, включая все интеллектуальные права на Приложение, его дизайн, иконки и тексты.</p>
+<p>Вы не можете:</p>
+<p>копировать, распространять, передавать по сублицензии, сдавать в аренду, внаём или продавать Приложение или доступ к нему;</p>
+<p>выполнять обратное проектирование, декомпилировать или дизассемблировать Приложение, за исключением случаев, разрешённых законом;</p>
+<p>удалять или изменять любые уведомления о правах собственности;</p>
+<p>использовать Приложение для создания конкурентного продукта или извлекать его ресурсы для использования в других местах.</p>
+<h2>4. Бесплатные функции, SPV PRO и покупки</h2>
+<p>Приложение можно использовать бесплатно с основными функциями и с рекламой. SPV PRO удаляет рекламу и открывает дополнительные функции. Точный набор функций показывается в Приложении до покупки.</p>
+<h2>4.1 Продукты по подписке (автопродление)</h2>
+<p>SPV PRO Месяц (ID продукта: com.zz.MyPrivateFile.subscription.1.month): 1 месяц, справочная цена US$3,99 в месяц, продлевается автоматически каждый месяц.</p>
+<p>SPV PRO Год (ID продукта: com.zz.MyPrivateFile.subscription.1.year): 12 месяцев, справочная цена US$19,99 в год, с 3-дневной бесплатной пробой, продлевается автоматически каждые 12 месяцев.</p>
+<p>Цены в Приложении показываются в вашей местной валюте и могут отличаться в зависимости от региона; действует цена, показанная в момент покупки.</p>
+<p>Оплата: списывается с вашей учётной записи Apple при подтверждении покупки.</p>
+<p>Автопродление: каждая подписка продлевается автоматически на тот же срок, и с вашей учётной записи Apple списывается плата за продление в течение 24 часов до окончания текущего периода, если автопродление не отключено как минимум за 24 часа до окончания периода.</p>
+<p>Бесплатная проба: годовая подписка включает 3-дневную бесплатную пробу для подходящих новых подписчиков. Если вы не отмените её хотя бы за 24 часа до окончания пробы, подписка начнётся автоматически и будет списана годовая цена. Право на пробу определяется Apple, как правило, один раз на учётную запись Apple. Неиспользованная часть бесплатной пробы сгорает при покупке подписки.</p>
+<p>Управление и отмена: управляйте или отменяйте в любое время в Настройках iOS → ваша учётная запись Apple → Подписки (https://apps.apple.com/account/subscriptions) или на экране покупки в Приложении. Удаление Приложения не отменяет подписку.</p>
+<p>Неиспользованные части периода не возвращаются при отмене, за исключением случаев, требуемых законом.</p>
+<h2>4.2 Пожизненный продукт (разовая покупка)</h2>
+<p>SPV PRO Lifetime (ID продукта: MyprivateFile.InPurchase.PRO) — разовая нерасходуемая покупка, а не подписка: она не продлевается и повторно не списывается. Открывает те же функции PRO, привязана к учётной записи Apple, использованной для покупки, и может быть восстановлена через «Восстановить покупки».</p>
+<h2>4.3 Платежи, возвраты и изменение цен</h2>
+<p>Все платежи обрабатываются Apple. Мы никогда не получаем ваши платёжные данные. Запросы на возврат рассматриваются Apple в соответствии с её политикой по адресу https://reportaproblem.apple.com. Мы можем менять цены; изменения применяются к будущим периодам оплаты и показываются вам до вступления в силу, как требует Apple.</p>
+<h2>5. Ваш контент и ваша ответственность</h2>
+<p>Вы сохраняете все права на фото, видео, аудио, документы и иной контент, который вы храните в Приложении («Ваш контент»). Мы не заявляем на него прав и, поскольку Приложение хранит его локально, не имеем к нему никакого доступа.</p>
+<p>Вы несёте единоличную ответственность за:</p>
+<p>Резервные копии. Ваш контент существует только на вашем устройстве, если вы не экспортируете или не скопируете его. Удаление Приложения, удаление элементов, потеря устройства или сбой устройства могут привести к безвозвратной потере. Копируйте всё, что вы не можете позволить себе потерять.</p>
+<p>Ваш пароль. Поскольку нет ни учётной записи, ни сервера, мы не можем сбросить, восстановить или обойти ваш пароль и не можем восстановить контент, если пароль забыт. Используйте встроенные средства восстановления, если вы их настроили, и храните собственную запись в безопасном месте.</p>
+<p>Безопасность устройства. Любой, кто может разблокировать ваше устройство, может получить доступ к Вашему контенту. Защищайте пароль устройства и биометрию.</p>
+<p>Законное использование. Вы не должны хранить или распространять контент, который является незаконным в вашей юрисдикции, нарушает права других лиц или который вы не имеете права хранить. Вы не должны использовать Приложение для преследования, слежки или жестокого обращения с кем-либо, и никогда не должны хранить материалы, эксплуатирующие несовершеннолетних в сексуальном отношении. Мы не контролируем Ваш контент (и не можем), но незаконное использование является нарушением настоящих Условий и может быть уголовным преступлением.</p>
+<h2>6. Допустимое использование</h2>
+<p>Вы соглашаетесь не:</p>
+<p>использовать Приложение в нарушение любого применимого закона;</p>
+<p>мешать нормальной работе Приложения или пытаться обойти его механизмы безопасности или оплаты;</p>
+<p>использовать Приложение для распространения вредоносного ПО или атак на сети и устройства (включая встроенный локальный сервер передачи, который вы должны использовать только в сетях, где вы уполномочены это делать);</p>
+<p>выдавать Приложение за свой собственный продукт или использовать его название или иконку вводящим в заблуждение образом.</p>
+<p>Мы можем приостановить или прекратить лицензию, если вы существенно нарушите настоящие Условия. Поскольку Приложение не имеет учётных записей, «прекращение» означает, что вы должны перестать им пользоваться и удалить его.</p>
+<h2>7. Обновления, изменения и доступность</h2>
+<p>Мы можем выпускать обновления, добавляющие, изменяющие или удаляющие функции, и можем прекратить поддержку старых версий iOS. Мы также можем прекратить Приложение или план подписки; если мы прекращаем платный план, мы заранее уведомим вас, и за периоды после прекращения оплата не взимается.</p>
+<p>Некоторые функции зависят от третьих лиц (сервисы Apple, реклама и аналитика Google, выбранный вами поставщик хранилища). Мы не несём ответственности за их доступность.</p>
+<h2>8. Отказ от гарантий</h2>
+<p>В максимальной степени, разрешённой применимым законом, Приложение предоставляется «как есть» и «как доступно», без каких-либо гарантий, явных, подразумеваемых или установленных законом, включая подразумеваемые гарантии товарной пригодности, пригодности для конкретной цели, точности и ненарушении прав.</p>
+<p>Мы не гарантируем, что Приложение будет работать без перерывов и ошибок, что дефекты будут исправлены или что оно будет работать с каждой версией iOS или устройством. Мы не гарантируем, что ваш контент никогда не будет утерян — см. раздел 5.</p>
+<p>Ничто в настоящих Условиях не исключает и не ограничивает гарантию или право, которые не могут быть исключены или ограничены законом страны вашего проживания.</p>
+<h2>9. Ограничение ответственности</h2>
+<p>В максимальной степени, разрешённой законом:</p>
+<p>Мы не несём ответственности за любые косвенные, случайные, особые, последующие или штрафные убытки, а также за упущенную выгоду, потерю данных, потерю деловой репутации или стоимость замещающих услуг, возникающие из-за использования вами Приложения или связанные с ним — включая потерю Вашего контента.</p>
+<p>Наша совокупная ответственность по всем претензиям в отношении Приложения ограничена большей из сумм: (a) суммы, которую вы фактически заплатили за Приложение или его встроенные покупки за 12 месяцев до претензии, или (b) US$10.</p>
+<p>Эти ограничения применяются независимо от теории ответственности и даже если мы были предупреждены о возможности такого ущерба.</p>
+<p>Эти ограничения не применяются к ответственности, которая не может быть ограничена законом, включая ответственность за смерть или телесные повреждения по неосторожности, за мошенничество, а также за грубую неосторожность или умышленное правонарушение, где такое ограничение запрещено.</p>
+<h2>10. Возмещение убытков</h2>
+<p>В мере, разрешённой законом, вы соглашаетесь возмещать нам убытки и держать нас невиновными по претензиям, ущербу и расходам (включая разумные гонорары адвокатов), возникающим из вашего неправомерного использования Приложения или нарушения настоящих Условий, включая претензии в отношении сохранённого вами контента.</p>
+<h2>11. Применимое право и споры</h2>
+<p>Настоящие Условия регулируются законодательством Китайской Народной Республики без применения её норм о конфликте законов.</p>
+<p>Если вы являетесь потребителем, проживающим за пределами Китая, этот выбор права не лишает вас защиты императивных норм права вашей страны проживания, и вы можете обратиться в суды, которые в противном случае имели бы над вами юрисдикцию.</p>
+<p>Перед началом официального разбирательства, пожалуйста, сначала свяжитесь с нами напрямую — большинство вопросов можно решить напрямую.</p>
+<h2>12. Изменения настоящих Условий</h2>
+<p>Мы можем обновлять настоящие Условия. Версия, действующая на момент установки или обновления Приложения, применяется к вашему использованию с этого момента. Существенные изменения отражаются в дате «Последнее обновление» выше и, где уместно, в примечаниях к выпуску Приложения. Если вы не принимаете изменение, прекратите использование и удалите Приложение.</p>
+<h2>13. Прочее</h2>
+<p>Если какое-либо положение признано неисполнимым, остальные остаются в силе.</p>
+<p>Наше неисполнение положения не является отказом от него.</p>
+<p>Настоящие Условия вместе с Политикой конфиденциальности (см. ниже) составляют полное соглашение между вами и нами в отношении Приложения.</p>
+<p>Вы не можете передавать настоящие Условия; мы можем передать их правопреемнику Приложения.</p>
+<p>Политика конфиденциальности: опубликована вместе с настоящим документом и связана с Приложением и его страницей в App Store. Она объясняет, какие данные обрабатывают Приложение и его сторонние поставщики услуг.</p>
+<h2>14. Контакт</h2>
+<p>Мы стремимся ответить в течение 7 дней.</p>
+</div>
+<div class="doc" data-lang="pl" data-title="Warunki korzystania (Umowa licencyjna użytkownika końcowego)" hidden>
+<div class="meta-block"><div class="meta">Aplikacja: SPV – Prywatny sejf zdjęć (iOS)</div><div class="meta">Licencjodawca: niezależny deweloper indywidualny («my», «nas», «nasz»)</div><div class="meta">Ostatnia aktualizacja: 12 grudnia 2026 r.</div></div><h1>Warunki korzystania (Umowa licencyjna użytkownika końcowego)</h1>
+<h2>1. Umowa</h2>
+<p>Pobierając, instalując lub używając SPV («Aplikację»), akceptujesz niniejsze Warunki. Jeśli nie akceptujesz Warunków, nie korzystaj z Aplikacji i usuń ją ze swojego urządzenia.</p>
+<p>Niniejsze Warunki obowiązują wyłącznie między Tobą a nami. Nie są one zawierane między Tobą a Apple. Apple nie odpowiada za Aplikację ani za jej treść.</p>
+<h2>2. Rola Apple</h2>
+<p>Potwierdzasz, że:</p>
+<p>1. Niniejsze Warunki są zawierane między Tobą a nami, a nie z Apple. Apple nie jest ich stroną.</p>
+<p>2. Apple nie ma obowiązku zapewniać konserwacji ani wsparcia technicznego dla Aplikacji. Wyłącznie my odpowiadamy za te kwestie.</p>
+<p>3. Jeśli Aplikacja nie spełnia wymogów obowiązującej gwarancji, możesz powiadomić Apple, a Apple może zwrócić Ci cenę zakupu Aplikacji. W maksymalnym zakresie dozwolonym przez prawo Apple nie ma żadnych innych obowiązków gwarancyjnych w odniesieniu do Aplikacji, a wszelkie inne roszczenia, straty, zobowiązania, szkody, koszty lub wydatki wynikające z niezgodności z gwarancją są naszą odpowiedzialnością.</p>
+<p>4. To my, a nie Apple, odpowiadamy za rozpatrywanie wszelkich roszczeń zgłaszanych przez Ciebie lub osobę trzecią w związku z Aplikacją, w tym roszczeń z tytułu odpowiedzialności za produkt, roszczeń, że Aplikacja nie spełnia wymogu prawnego lub regulacyjnego, oraz roszczeń na podstawie przepisów o ochronie konsumentów lub podobnego ustawodawstwa.</p>
+<p>5. To my, a nie Apple, odpowiadamy za badanie, obronę, ugodowe rozwiązywanie i zaspokajanie wszelkich roszczeń, że Aplikacja lub Twoje posiadanie lub korzystanie z niej narusza prawa własności intelektualnej osoby trzeciej.</p>
+<p>6. Oświadczasz, że nie przebywasz w kraju objętym embargiem rządu Stanów Zjednoczonych ani w kraju uznanym za «wspierający terroryzm» oraz że nie figurujesz na żadnej liście rządu Stanów Zjednoczonych osób lub podmiotów zakazanych lub objętych ograniczeniami.</p>
+<p>7. Apple i jej spółki zależne są beneficjentami strony trzeciej niniejszych Warunków, a Apple ma prawo (i uznaje się, że zaakceptowała to prawo) dochodzić ich wykonania przeciwko Tobie.</p>
+<p>8. Musisz również przestrzegać Warunków i Postanowień Apple Media Services oraz Wytycznych recenzji App Store, w zakresie mającym zastosowanie do korzystania przez Ciebie z Aplikacji.</p>
+<h2>3. Licencja</h2>
+<p>Udzielamy Ci niezbywalnej, niewyłącznej i odwołalnej licencji na instalowanie i korzystanie z Aplikacji na urządzeniach marki Apple, które posiadasz lub kontrolujesz, zgodnie z Zasadami korzystania z App Store.</p>
+<p>Aplikacja jest licencjonowana, a nie sprzedawana. My oraz nasi licencjodawcy zastrzegamy sobie wszystkie prawa nieudzielone wyraźnie w niniejszych Warunkach, w tym wszystkie prawa własności intelektualnej do Aplikacji, jej projektu, ikon i tekstów.</p>
+<p>Nie możesz:</p>
+<p>kopiować, rozpowszechniać, udzielać sublicencji, wynajmować, dzierżawić ani sprzedawać Aplikacji ani dostępu do niej;</p>
+<p>poddawać Aplikację inżynierii wstecznej, dekompilować ani rozkładać, chyba że w zakresie dozwolonym przez prawo;</p>
+<p>usuwać ani zmieniać jakichkolwiek zastrzeżeń własnościowych;</p>
+<p>używać Aplikacji do tworzenia konkurencyjnego produktu ani wyodrębniać jej zasobów w celu wykorzystania ich gdzie indziej.</p>
+<h2>4. Bezpłatne funkcje, SPV PRO i zakupy</h2>
+<p>Z Aplikacji można korzystać bezpłatnie, z podstawowymi funkcjami i reklamami. SPV PRO usuwa reklamy i odblokowuje dodatkowe funkcje. Dokładny zestaw funkcji jest wyświetlany w Aplikacji przed dokonaniem zakupu.</p>
+<h2>4.1 Produkty subskrypcyjne (automatyczne odnawianie)</h2>
+<p>SPV PRO Miesięcznie (ID produktu: com.zz.MyPrivateFile.subscription.1.month): 1 miesiąc, cena referencyjna US$3.99 miesięcznie, automatyczne odnawianie co miesiąc.</p>
+<p>SPV PRO Rocznie (ID produktu: com.zz.MyPrivateFile.subscription.1.year): 12 miesięcy, cena referencyjna US$19.99 rocznie, z 3-dniowym okresem próbnym, automatyczne odnawianie co 12 miesięcy.</p>
+<p>Ceny w Aplikacji są wyświetlane w Twojej lokalnej walucie i mogą się różnić w zależności od regionu; ceną obowiązującą jest cena wyświetlona w momencie zakupu.</p>
+<p>Płatność: pobierana z Twojego konta Apple po potwierdzeniu zakupu.</p>
+<p>Automatyczne odnawianie: każda subskrypcja odnawia się automatycznie na ten sam okres, a opłata za odnowienie jest pobierana z Twojego konta Apple w ciągu 24 godzin przed końcem bieżącego okresu, chyba że automatyczne odnawianie zostanie wyłączone co najmniej 24 godziny przed końcem okresu.</p>
+<p>Okres próbny: subskrypcja roczna obejmuje 3-dniowy bezpłatny okres próbny dla nowych użytkowników spełniających warunki. Jeśli nie anulujesz co najmniej 24 godziny przed końcem okresu próbnego, subskrypcja rozpoczyna się automatycznie i pobierana jest opłata roczna. O kwalifikacji decyduje Apple, zazwyczaj raz na konto Apple. Niewykorzystana część bezpłatnego okresu próbnego przepada w momencie zakupu subskrypcji.</p>
+<p>Zarządzanie i anulowanie: zarządzaj lub anuluj w dowolnym momencie w Ustawieniach iOS → Twoje konto Apple → Subskrypcje (https://apps.apple.com/account/subscriptions) albo na ekranie zakupu w Aplikacji. Usunięcie Aplikacji nie anuluje subskrypcji.</p>
+<p>Niewykorzystane części okresu nie są zwracane po anulowaniu, chyba że wymaga tego prawo.</p>
+<h2>4.2 Produkt dożywotni (zakup jednorazowy)</h2>
+<p>SPV PRO Lifetime (ID produktu: MyprivateFile.InPurchase.PRO) to jednorazowy, niekonsumowalny zakup, a nie subskrypcja: nie odnawia się i nie jest ponownie pobierany. Odblokowuje te same funkcje PRO, jest powiązany z kontem Apple użytym do zakupu i można go przywrócić za pomocą funkcji «Przywróć zakupy».</p>
+<h2>4.3 Płatności, zwroty i zmiany cen</h2>
+<p>Wszystkie płatności są obsługiwane przez Apple. Nigdy nie otrzymujemy danych Twojej karty. O wnioskach o zwrot decyduje Apple pod adresem https://reportaproblem.apple.com, zgodnie ze swoją polityką. Możemy zmieniać ceny; zmiany mają zastosowanie do przyszłych okresów rozliczeniowych i są wyświetlane Ci przed wejściem w życie, zgodnie z zasadami Apple.</p>
+<h2>5. Twoje treści i Twoje obowiązki</h2>
+<p>Zachowujesz wszystkie prawa do zdjęć, filmów, nagrań audio, dokumentów i innych treści zapisanych w Aplikacji («Twoje treści»). Nie rościmy sobie do nich żadnych praw własności i, ponieważ Aplikacja przechowuje je lokalnie, nie mamy do nich absolutnie żadnego dostępu.</p>
+<p>Wyłącznie Ty odpowiadasz za:</p>
+<p>Kopie zapasowe. Twoje treści istnieją wyłącznie na Twoim urządzeniu, chyba że je wyeksportujesz lub utworzysz ich kopię. Usunięcie Aplikacji, usunięcie elementów w niej, utrata urządzenia lub awaria urządzenia mogą spowodować trwałą utratę danych. Zrób kopię wszystkiego, czego nie możesz stracić.</p>
+<p>Twoje hasło. Nie ma konta ani serwera, więc nie możemy zresetować, odzyskać ani ominąć Twojego hasła i nie możemy odzyskać treści, jeśli hasło zostanie zapomniane. Użyj dostępnych w Aplikacji opcji odzyskiwania, jeśli je skonfigurowałeś, i przechowuj własny zapis w bezpiecznym miejscu.</p>
+<p>Bezpieczeństwo urządzenia. Każda osoba, która potrafi odblokować Twoje urządzenie, może uzyskać dostęp do Twoich treści. Chroń hasło urządzenia i dane biometryczne.</p>
+<p>Zgodne z prawem korzystanie. Nie możesz przechowywać ani rozpowszechniać treści, które są nielegalne w Twojej jurysdykcji, które naruszają prawa innych osób lub do których posiadania nie masz prawa. Nie możesz używać Aplikacji do nękania, prześladowania ani nadużywania kogokolwiek i nigdy nie możesz przechowywać materiałów wykorzystujących seksualnie małoletnich. Nie monitorujemy Twoich treści (nie możemy tego robić), ale niezgodne z prawem korzystanie stanowi naruszenie niniejszych Warunków i może być przestępstwem.</p>
+<h2>6. Dopuszczalne korzystanie</h2>
+<p>Zobowiązujesz się nie:</p>
+<p>korzystać z Aplikacji z naruszeniem jakiegokolwiek obowiązującego prawa;</p>
+<p>zakłócać prawidłowe działanie Aplikacji ani próbować ominąć jej mechanizmów bezpieczeństwa lub płatności;</p>
+<p>używać Aplikacji do rozpowszechniania złośliwego oprogramowania ani do atakowania sieci lub urządzeń (w tym za pośrednictwem wbudowanego lokalnego serwera przesyłania, z którego możesz korzystać wyłącznie w sieciach, do których masz autoryzowany dostęp);</p>
+<p>przedstawiać Aplikację jako swój własny produkt ani używać jej nazwy lub ikony w sposób wprowadzający w błąd.</p>
+<p>Możemy zawiesić lub zakończyć licencję, jeśli istotnie naruszysz niniejsze Warunki. Ponieważ Aplikacja nie ma konta, «zakończenie» oznacza, że musisz przestać z niej korzystać i ją usunąć.</p>
+<h2>7. Aktualizacje, zmiany i dostępność</h2>
+<p>Możemy wydawać aktualizacje, które dodają, zmieniają lub usuwają funkcje, oraz zaprzestać wspierania starszych wersji iOS. Możemy również zakończyć udostępnianie Aplikacji lub planu subskrypcyjnego; jeśli zakończymy udostępnianie płatnego planu, przekażemy rozsądne powiadomienie i nie zostaniesz obciążony opłatą za okresy po jego zakończeniu.</p>
+<p>Niektóre funkcje zależą od podmiotów trzecich (usługi Apple, reklamy i analityka Google, wybrany przez Ciebie dostawca pamięci). Nie odpowiadamy za ich dostępność.</p>
+<h2>8. Wykluczenie gwarancji</h2>
+<p>W maksymalnym zakresie dozwolonym przez obowiązujące prawo Aplikacja jest udostępniana «taką, jaka jest» i «w miarę dostępności», bez jakichkolwiek gwarancji, wyraźnych, dorozumianych ani ustawowych, w tym dorozumianych gwarancji przydatności handlowej, przydatności do określonego celu, dokładności i nie naruszania praw osób trzecich.</p>
+<p>Nie gwarantujemy, że Aplikacja będzie działać bez przerw lub błędów, że wady zostaną usunięte ani że Aplikacja będzie działać z każdą wersją iOS lub każdym urządzeniem. Nie gwarantujemy, że Twoje treści nigdy nie zostaną utracone — patrz sekcja 5.</p>
+<p>Żadne postanowienie niniejszych Warunków nie wyklucza ani nie ogranicza żadnej gwarancji ani prawa, którego nie można wykluczyć ani ograniczyć na podstawie prawa kraju Twojego zamieszkania.</p>
+<h2>9. Ograniczenie odpowiedzialności</h2>
+<p>W maksymalnym zakresie dozwolonym przez prawo:</p>
+<p>Nie odpowiadamy za żadne szkody pośrednie, przypadkowe, szczególne, wtórne ani karne, ani za utracone zyski, utratę danych, utratę dobrej reputacji ani koszty usług zastępczych, powstałe w związku z korzystaniem przez Ciebie z Aplikacji lub z nim związane — w tym za utratę Twoich treści.</p>
+<p>Nasza łączna odpowiedzialność za wszystkie roszczenia związane z Aplikacją jest ograniczona do wyższej z dwóch kwot: (a) kwoty faktycznie zapłaconej przez Ciebie za Aplikację lub zakupy w aplikacji w ciągu 12 miesięcy przed roszczeniem albo (b) US$10.</p>
+<p>Te ograniczenia obowiązują niezależnie od podstawy odpowiedzialności, nawet jeśli zostaliśmy poinformowani o możliwości takiej szkody.</p>
+<p>Te ograniczenia nie mają zastosowania do odpowiedzialności, której nie można ograniczyć na mocy prawa, w tym odpowiedzialności za śmierć lub uszkodzenie ciała spowodowane zaniedbaniem, za oszustwo oraz za rażące zaniedbanie lub umyślne naruszenie obowiązków w przypadkach, w których takie ograniczenie jest zabronione.</p>
+<h2>10. Odszkodowanie</h2>
+<p>W zakresie dozwolonym przez prawo zobowiązujesz się zrekompensować nam i zwolnić nas z odpowiedzialności za roszczenia, szkody i koszty (w tym rozsądne koszty prawne) powstałe w wyniku niewłaściwego korzystania przez Ciebie z Aplikacji lub naruszenia przez Ciebie niniejszych Warunków, w tym roszczeń związanych z zapisanymi przez Ciebie treściami.</p>
+<h2>11. Prawo właściwe i spory</h2>
+<p>Niniejsze Warunki są regulowane prawem Chińskiej Republiki Ludowej, z wyłączeniem jej zasad kolizyjnoprawnych.</p>
+<p>Jeśli jesteś konsumentem zamieszkałym poza Chinami, ten wybór prawa nie pozbawia Cię ochrony wynikającej z bezwzględnie obowiązujących przepisów prawa kraju Twojego zamieszkania i możesz wszcząć postępowanie przed sądami, które w przeciwnym razie miałyby właściwość wobec Ciebie.</p>
+<p>Przed wszczęciem formalnego postępowania skontaktuj się z nami najpierw — większość kwestii można rozwiązać bezpośrednio.</p>
+<h2>12. Zmiany niniejszych Warunków</h2>
+<p>Możemy aktualizować niniejsze Warunki. Wersja obowiązująca w momencie instalacji lub aktualizacji Aplikacji ma zastosowanie do korzystania przez Ciebie od tego momentu. Istotne zmiany zostaną odzwierciedlone w podanej powyżej dacie «Ostatnia aktualizacja» oraz, w stosownych przypadkach, w informacjach o wydaniu Aplikacji. Jeśli nie akceptujesz zmiany, przestań korzystać z Aplikacji i usuń ją.</p>
+<h2>13. Postanowienia końcowe</h2>
+<p>Jeśli którekolwiek postanowienie okaże się niewykonalne, pozostałe pozostają w mocy.</p>
+<p>Brak dochodzenia przez nas wykonania postanowienia nie stanowi zrzeczenia się go.</p>
+<p>Niniejsze Warunki wraz z Polityką prywatności (patrz poniżej) stanowią całą umowę między Tobą a nami dotyczącą Aplikacji.</p>
+<p>Nie możesz przenieść niniejszych Warunków; my możemy przenieść je na następcę Aplikacji.</p>
+<p>Polityka prywatności: publikowana wraz z niniejszym dokumentem i połączona z Aplikacją oraz jej stroną w App Store. Wyjaśnia, jakie dane przetwarzają Aplikacja i jej dostawcy usług stron trzecich.</p>
+<h2>14. Kontakt</h2>
+<p>Staramy się odpowiadać w ciągu 7 dni.</p>
+</div>
+<div class="doc" data-lang="nl" data-title="Gebruiksvoorwaarden (Eindgebruikerslicentieovereenkomst)" hidden>
+<div class="meta-block"><div class="meta">App: SPV – Privé Fotokluis (iOS)</div><div class="meta">Licentieverlener: een onafhankelijke individuele ontwikkelaar (&quot;wij&quot;, &quot;ons&quot;, &quot;onze&quot;)</div><div class="meta">Laatst bijgewerkt: 12 december 2026</div></div><h1>Gebruiksvoorwaarden (Eindgebruikerslicentieovereenkomst)</h1>
+<h2>1. Overeenkomst</h2>
+<p>Door SPV (de &#x27;app&#x27;) te downloaden, te installeren of te gebruiken, gaat u akkoord met deze voorwaarden. Als u het niet eens bent, gebruik de app dan niet en verwijder hem van uw apparaat.</p>
+<p>Deze voorwaarden worden uitsluitend tussen u en ons gesloten. Ze worden niet tussen u en Apple gesloten. Apple is niet verantwoordelijk voor de app of de inhoud ervan.</p>
+<h2>2. De rol van Apple</h2>
+<p>U erkent het volgende:</p>
+<p>1. Deze voorwaarden worden tussen u en ons gesloten, en niet met Apple. Apple is geen partij bij deze voorwaarden.</p>
+<p>2. Apple is niet verplicht onderhoud of ondersteuning voor de app te leveren. Wij zijn daarvoor uitsluitend verantwoordelijk.</p>
+<p>3. Als de app niet voldoet aan een toepasselijke garantie, kunt u Apple hiervan op de hoogte stellen en kan Apple u de aankoopprijs van de app terugbetalen. Voor zover de wet dit toestaat, heeft Apple verder geen garantieverplichtingen met betrekking tot de app, en zijn alle overige vorderingen, verliezen, aansprakelijkheden, schade, kosten of uitgaven die aan een tekortkoming in een garantie zijn toe te schrijven, onze verantwoordelijkheid.</p>
+<p>4. Wij, en niet Apple, zijn verantwoordelijk voor het behandelen van alle vorderingen van u of een derde met betrekking tot de app, met inbegrip van productaansprakelijkheidsvorderingen, vorderingen dat de app niet aan een wettelijke of bestuursrechtelijke eis voldoet, en vorderingen op grond van consumentenbescherming of soortgelijke wetgeving.</p>
+<p>5. Wij, en niet Apple, zijn verantwoordelijk voor het onderzoeken, verdedigen, schikken en voldoen van elke vordering dat de app of uw bezit of gebruik ervan intellectuele-eigendomsrechten van een derde schendt.</p>
+<p>6. U verklaart dat u zich niet bevindt in een land waarop een embargo van de Amerikaanse regering van toepassing is, of dat als &#x27;terrorisme ondersteunend&#x27; is aangewezen, en dat u niet voorkomt op enige lijst van verboden of beperkte partijen van de Amerikaanse regering.</p>
+<p>7. Apple en haar dochterondernemingen zijn begunstigden van derden bij deze voorwaarden, en Apple heeft het recht (en wordt geacht dat recht te hebben aanvaard) om deze voorwaarden jegens u af te dwingen.</p>
+<p>8. U moet ook voldoen aan de Apple Media Services Terms and Conditions en de App Store Review Guidelines, voor zover die op uw gebruik van de app van toepassing zijn.</p>
+<h2>3. Licentie</h2>
+<p>Wij verlenen u een niet-overdraagbare, niet-exclusieve, herroepbare licentie om de app op apparaten van het merk Apple die u bezit of beheert te installeren en te gebruiken, zoals toegestaan door de gebruiksregels van de App Store.</p>
+<p>De app wordt in licentie gegeven, niet verkocht. Wij en onze licentiegevers behouden alle rechten die hier niet uitdrukkelijk zijn verleend, met inbegrip van alle intellectuele-eigendomsrechten op de app, het ontwerp, de pictogrammen en de teksten.</p>
+<p>U mag niet:</p>
+<p>de app kopiëren, opnieuw verspreiden, onderlicentie geven, verhuren, leasen of verkopen, of toegang daartoe verlenen;</p>
+<p>de app reverse-engineeren, decompiëren of demonteren, behalve voor zover de wet dit toestaat;</p>
+<p>alle eigendomsaanduidingen verwijderen of wijzigen;</p>
+<p>de app gebruiken om een concurrerend product te bouwen, of de elementen ervan elders te gebruiken.</p>
+<h2>4. Gratis functies, SPV PRO en aankopen</h2>
+<p>De app kan gratis worden gebruikt met de kernfuncties en met advertenties. SPV PRO verwijdert advertenties en ontgrendelt aanvullende functies. De precieze set functies wordt in de app vóór de aankoop getoond.</p>
+<h2>4.1 Abonnementsproducten (automatisch verlengend)</h2>
+<p>SPV PRO Maand (product-ID: com.zz.MyPrivateFile.subscription.1.month): 1 maand, richtprijs US$3.99 per maand, wordt maandelijks automatisch verlengd.</p>
+<p>SPV PRO Jaar (product-ID: com.zz.MyPrivateFile.subscription.1.year): 12 maanden, richtprijs US$19.99 per jaar, met een gratis proefperiode van 3 dagen, wordt elke 12 maanden automatisch verlengd.</p>
+<p>Prijzen in de app worden in uw lokale valuta weergegeven en kunnen per regio verschillen; de prijs die op het moment van aankoop wordt getoond, is de geldende prijs.</p>
+<p>Betaling: wordt bij bevestiging van de aankoop in rekening gebracht op uw Apple-account.</p>
+<p>Automatische verlenging: elk abonnement wordt automatisch verlengd voor dezelfde duur en de verlenging wordt binnen 24 uur vóór het einde van de huidige periode op uw Apple-account in rekening gebracht, tenzij automatische verlenging ten minste 24 uur vóór het einde van de periode is uitgeschakeld.</p>
+<p>Gratis proefperiode: het jaarabonnement omvat een gratis proefperiode van 3 dagen voor in aanmerking komende nieuwe abonnees. Als u niet ten minste 24 uur vóór het einde van de proefperiode annuleert, begint het abonnement automatisch en wordt de jaarprijs in rekening gebracht. Of u in aanmerking komt, wordt door Apple bepaald, doorgaans eenmaal per Apple-account. Ongebruikte delen van een gratis proefperiode vervallen wanneer u een abonnement koopt.</p>
+<p>Beheren en annuleren: beheer of annuleer op elk moment in iOS-instellingen → uw Apple-account → Abonnementen (https://apps.apple.com/account/subscriptions), of op het aankoopscherm van de app. Als u de app verwijdert, wordt een abonnement niet geannuleerd.</p>
+<p>Ongebruikte delen van een periode worden bij annulering niet terugbetaald, tenzij de wet dat vereist.</p>
+<h2>4.2 Levenslang product (eenmalige aankoop)</h2>
+<p>SPV PRO Lifetime (product-ID: MyprivateFile.InPurchase.PRO) is een eenmalige, niet-verbruikbare aankoop en geen abonnement: het wordt niet verlengd en er wordt niet opnieuw afgeschreven. Het ontgrendelt dezelfde PRO-functies, is gekoppeld aan het Apple-account waarmee de aankoop is gedaan en kan worden hersteld met &#x27;Aankopen herstellen&#x27;.</p>
+<h2>4.3 Betalingen, terugbetalingen en prijswijzigingen</h2>
+<p>Alle betalingen worden door Apple verwerkt. Wij ontvangen nooit uw betaalgegevens. Verzoeken om terugbetaling worden door Apple beslist via https://reportaproblem.apple.com, overeenkomstig Apple&#x27;s beleid. Wij kunnen prijzen wijzigen; wijzigingen gelden voor toekomstige factureringsperioden en worden vóór ingang aan u getoond, zoals Apple&#x27;s regels voorschrijven.</p>
+<h2>5. Uw inhoud en uw verantwoordelijkheden</h2>
+<p>U behoudt alle rechten op de foto&#x27;s, video&#x27;s, audio, documenten en andere inhoud die u in de app opslaat (&#x27;Uw inhoud&#x27;). Wij maken geen aanspraak op eigendom ervan en omdat de app deze lokaal opslaat, hebben wij er helemaal geen toegang toe.</p>
+<p>U bent alleen verantwoordelijk voor:</p>
+<p>Back-ups. Uw inhoud bestaat alleen op uw apparaat tenzij u deze exporteert of een back-up maakt. Het verwijderen van de app, het verwijderen van items daarin, het kwijtraken van uw apparaat of een apparaatstoring kan tot permanent verlies leiden. Maak een back-up van alles wat u niet kunt missen.</p>
+<p>Uw toegangscode. Er is geen account en geen server, dus wij kunnen uw toegangscode niet opnieuw instellen, herstellen of omzeilen, en wij kunnen inhoud niet terughalen als de toegangscode is vergeten. Gebruik de herstelopties in de app als u die hebt ingesteld, en bewaar uw eigen aantekening ergens veilig.</p>
+<p>Apparaatbeveiliging. Iedereen die uw apparaat kan ontgrendelen, kan mogelijk bij Uw inhoud komen. Bescherm de toegangscode en biometrie van uw apparaat.</p>
+<p>Rechtmatig gebruik. U mag geen inhoud opslaan of verspreiden die in uw rechtsgebied onwettig is, die de rechten van anderen schendt of die u niet mag bezitten. U mag de app niet gebruiken om iemand te lastigvallen, te stalken of te misbruiken, en u mag nooit materiaal opslaan dat minderjarigen seksueel uitbuit. Wij controleren Uw inhoud niet (dat kunnen we niet), maar onwettig gebruik is een schending van deze voorwaarden en kan een strafbaar feit zijn.</p>
+<h2>6. Toegestaan gebruik</h2>
+<p>U gaat ermee akkoord niet te:</p>
+<p>de app in strijd met enige toepasselijke wet te gebruiken;</p>
+<p>de normale werking van de app te verstoren of te proberen de beveiliging of betaalmechanismen te omzeilen;</p>
+<p>de app te gebruiken om malware te verspreiden of netwerken of apparaten aan te vallen (ook via de ingebouwde lokale overdrachtsserver, die u alleen mag gebruiken op netwerken waarvoor u gemachtigd bent);</p>
+<p>de app als uw eigen product te presenteren of de naam of het pictogram ervan op misleidende wijze te gebruiken.</p>
+<p>Wij kunnen de licentie schorsen of beëindigen als u deze voorwaarden wezenlijk schendt. Omdat de app geen account heeft, betekent &#x27;beëindiging&#x27; dat u het gebruik moet staken en de app moet verwijderen.</p>
+<h2>7. Updates, wijzigingen en beschikbaarheid</h2>
+<p>Wij kunnen updates uitbrengen die functies toevoegen, wijzigen of verwijderen, en kunnen stoppen met ondersteuning van oudere iOS-versies. Wij kunnen de app of een abonnementsplan ook beëindigen; als wij een betaald plan beëindigen, zullen wij een redelijke aankondiging doen en zullen er geen kosten in rekening worden gebracht voor perioden na de beëindiging.</p>
+<p>Sommige functies zijn afhankelijk van derden (diensten van Apple, advertenties en analyse van Google, de door u gekozen opslagprovider). Wij zijn niet verantwoordelijk voor hun beschikbaarheid.</p>
+<h2>8. Afwijzing van garanties</h2>
+<p>Voor zover het toepasselijke recht dit toestaat, wordt de app &#x27;zoals hij is&#x27; en &#x27;zoals beschikbaar&#x27; geleverd, zonder enige garantie, uitdrukkelijk, stilzwijgend of wettelijk, met inbegrip van stilzwijgende garanties van verkoopbaarheid, geschiktheid voor een bepaald doel, nauwkeurigheid en niet-inbreuk.</p>
+<p>Wij garanderen niet dat de app ononderbroken of foutloos zal werken, dat gebreken zullen worden verholpen, of dat de app met elke iOS-versie of elk apparaat zal werken. Wij garanderen niet dat uw inhoud nooit verloren zal gaan — zie sectie 5.</p>
+<p>Niets in deze voorwaarden sluit enige garantie of recht uit of beperkt deze, voor zover die naar het recht van uw woonland niet kan worden uitgesloten of beperkt.</p>
+<h2>9. Beperking van aansprakelijkheid</h2>
+<p>Voor zover de wet dit toestaat:</p>
+<p>Wij zijn niet aansprakelijk voor enige indirecte, incidentele, bijzondere, gevolg- of strafschade, noch voor gederfde winst, verloren gegevens, verlies van goede naam of de kosten van vervangende diensten, voortvloeiend uit of verband houdend met uw gebruik van de app — met inbegrip van verlies van Uw inhoud.</p>
+<p>Onze totale gezamenlijke aansprakelijkheid voor alle vorderingen met betrekking tot de app is beperkt tot het grootste van (a) het bedrag dat u in de 12 maanden vóór de vordering daadwerkelijk voor de app of de in-app-aankopen hebt betaald, of (b) US$10.</p>
+<p>Deze beperkingen gelden ongeacht de aansprakelijkheidsgrond, zelfs als wij op de mogelijkheid van dergelijke schade zijn gewezen.</p>
+<p>Deze beperkingen gelden niet voor aansprakelijkheid die wettelijk niet kan worden beperkt, met inbegrip van aansprakelijkheid voor overlijden of lichamelijk letsel door nalatigheid, voor fraude, of voor grove nalatigheid of opzettelijk wangedrag waar een dergelijke beperking is verboden.</p>
+<h2>10. Vrijwaring</h2>
+<p>Voor zover de wet dit toestaat, gaat u ermee akkoord ons te vrijwaren en schadeloos te stellen voor vorderingen, schade en kosten (met inbegrip van redelijke juridische kosten) die voortvloeien uit uw misbruik van de app of uw schending van deze voorwaarden, met inbegrip van vorderingen met betrekking tot inhoud die u hebt opgeslagen.</p>
+<h2>11. Toepasselijk recht en geschillen</h2>
+<p>Deze voorwaarden worden beheerst door het recht van de Volksrepubliek China, zonder toepassing van de regels inzake wetsconflicten.</p>
+<p>Als u een consument bent die buiten China woont, ontneemt deze rechtskeuze u niet de bescherming van dwingende bepalingen van het recht van uw woonland, en kunt u een procedure aanspannen bij de rechtbanken die anders rechtsmacht over u zouden hebben.</p>
+<p>Voordat u een formele procedure start, neemt u alstublieft eerst rechtstreeks contact met ons op — de meeste kwesties kunnen rechtstreeks worden opgelost.</p>
+<h2>12. Wijzigingen in deze voorwaarden</h2>
+<p>Wij kunnen deze voorwaarden bijwerken. De versie die geldt wanneer u de app installeert of bijwerkt, is vanaf dat moment op uw gebruik van toepassing. Belangrijke wijzigingen worden weergegeven in de hierboven vermelde datum &#x27;Laatst bijgewerkt&#x27; en, waar passend, in de versieaantekeningen van de app. Als u een wijziging niet aanvaardt, stopt u met het gebruik van de app en verwijdert u deze.</p>
+<h2>13. Diverse bepalingen</h2>
+<p>Als enige bepaling niet uitvoerbaar wordt geacht, blijft de rest van kracht.</p>
+<p>Het niet handhaven van een bepaling door ons geldt niet als afstand van dat recht.</p>
+<p>Deze voorwaarden, samen met het Privacybeleid (zie hieronder), vormen de volledige overeenkomst tussen u en ons met betrekking tot de app.</p>
+<p>U mag deze voorwaarden niet overdragen; wij mogen ze overdragen aan een opvolger van de app.</p>
+<p>Privacybeleid: samen met dit document gepubliceerd en gelinkt vanuit de app en de App Store-pagina. Het legt uit welke gegevens de app en de dienstverleners van derden verwerken.</p>
+<h2>14. Contact</h2>
+<p>Wij streven ernaar binnen 7 dagen te reageren.</p>
+</div>
+<div class="doc" data-lang="sv" data-title="Användningsvillkor (licensavtal för slutanvändare)" hidden>
+<div class="meta-block"><div class="meta">App: SPV – Privat fotovalv (iOS)</div><div class="meta">Licensgivare: en oberoende enskild utvecklare (”vi”, ”oss”, ”vår”)</div><div class="meta">Senast uppdaterad: 12 december 2026</div></div><h1>Användningsvillkor (licensavtal för slutanvändare)</h1>
+<h2>1. Avtal</h2>
+<p>Genom att ladda ner, installera eller använda SPV (”appen”) godtar du dessa villkor. Om du inte godtar dem ska du inte använda appen och ska radera den från din enhet.</p>
+<p>Dessa villkor gäller endast mellan dig och oss, inte mellan dig och Apple. Apple ansvarar inte för appen eller dess innehåll.</p>
+<h2>2. Apples roll</h2>
+<p>Du erkänner att:</p>
+<p>1. Dessa villkor ingås mellan dig och oss, inte med Apple. Apple är inte part i dem.</p>
+<p>2. Apple har ingen skyldighet att tillhandahålla underhåll eller support för appen. Vi ansvarar ensamma för det.</p>
+<p>3. Om appen inte uppfyller någon tillämplig garanti kan du meddela Apple, och Apple kan återbetala köppriset för appen till dig. I den mån lagen medger det har Apple ingen annan garantiskyldighet avseende appen, och alla andra anspråk, förluster, skulder, skador, kostnader eller utgifter som beror på att en garanti inte uppfyllts är vårt ansvar.</p>
+<p>4. Vi, inte Apple, ansvarar för att hantera alla anspråk från dig eller en tredje part som rör appen, inklusive produktsäkerhetsanspråk, anspråk om att appen inte uppfyller ett lagligt eller regulatoriskt krav samt anspråk enligt konsumentskydds- eller liknande lagstiftning.</p>
+<p>5. Vi, inte Apple, ansvarar för att utreda, försvara, förlikas i och uppfylla alla anspråk om att appen eller ditt innehav eller bruk av den kränker en tredje parts immateriella rättigheter.</p>
+<p>6. Du försäkrar att du inte befinner dig i ett land som omfattas av ett embargo från USA:s regering eller som betecknas som ”stödjer terrorism”, och att du inte finns med på någon förteckning över förbjudna eller begränsade parter från USA:s regering.</p>
+<p>7. Apple och dess dotterbolag är tredjepartsförmånstagare till dessa villkor, och Apple har rätt (och anses ha accepterat rätten) att verkställa dessa villkor mot dig.</p>
+<p>8. Du måste också följa villkoren för Apple Media Services och App Stores granskningsriktlinjer, i den mån de gäller din användning av appen.</p>
+<h2>3. Licens</h2>
+<p>Vi beviljar dig en icke-överförbar, icke-exklusiv, återkallelig licens att installera och använda appen på Apple-märkta enheter som du äger eller kontrollerar, i enlighet med App Stores användningsregler.</p>
+<p>Appen licensieras, den säljs inte. Vi och våra licensgivare behåller alla rättigheter som inte uttryckligen beviljas här, inklusive alla immateriella rättigheter till appen, dess utformning, ikoner och texter.</p>
+<p>Du får inte:</p>
+<p>kopiera, återdistribuera, underlicensiera, hyra ut, leasa eller sälja appen eller åtkomsten till den;</p>
+<p>återkonstruera, dekompilera eller disassemblera appen, förutom i den mån lagen tillåter det;</p>
+<p>ta bort eller ändra några äganderättsmeddelanden;</p>
+<p>använda appen för att bygga en konkurrerande produkt eller extrahera dess tillgångar för användning någon annanstans.</p>
+<h2>4. Kostnadsfria funktioner, SPV PRO och köp</h2>
+<p>Appen kan användas kostnadsfritt med kärnfunktioner och med reklam. SPV PRO tar bort reklam och låser upp ytterligare funktioner. Den exakta funktionsuppsättningen visas i appen före köpet.</p>
+<h2>4.1 Prenumerationsprodukter (automatisk förnyelse)</h2>
+<p>SPV PRO Månad (produkt-ID: com.zz.MyPrivateFile.subscription.1.month): 1 månad, referenspris US$3.99 per månad, förnyas automatiskt varje månad.</p>
+<p>SPV PRO År (produkt-ID: com.zz.MyPrivateFile.subscription.1.year): 12 månader, referenspris US$19.99 per år, med 3 dagars kostnadsfri provperiod, förnyas automatiskt var 12:e månad.</p>
+<p>Priserna i appen visas i din lokala valuta och kan skilja sig åt mellan regioner; det pris som visas vid köptillfället är det pris som gäller.</p>
+<p>Betalning: dras från ditt Apple-konto vid köpbekräftelsen.</p>
+<p>Automatisk förnyelse: varje abonnemang förnyas automatiskt för samma löptid och förnyelsen dras från ditt Apple-konto inom 24 timmar före slutet av den aktuella perioden, såvida inte den automatiska förnyelsen stängs av minst 24 timmar innan perioden slutar.</p>
+<p>Kostnadsfri provperiod: årsabonnemanget innehåller en kostnadsfri provperiod på 3 dagar för berättigade nya abonnenter. Om du inte avslutar minst 24 timmar innan provperioden slutar startar abonnemanget automatiskt och årspriset dras. Behörigheten avgörs av Apple, normalt en gång per Apple-konto. Oanvänd del av en kostnadsfri provperiod går förlorad när du köper ett abonnemang.</p>
+<p>Hantera och avsluta: hantera eller avsluta när som helst i iOS-inställningar → ditt Apple-konto → Abonnemang (https://apps.apple.com/account/subscriptions) eller på appens köpsida. Att radera appen avslutar inte ett abonnemang.</p>
+<p>Oanvända delar av en period återbetalas inte när du avslutar, förutom där lagen kräver det.</p>
+<h2>4.2 Livstidsprodukt (engångsköp)</h2>
+<p>SPV PRO Lifetime (produkt-ID: MyprivateFile.InPurchase.PRO) är ett engångsköp som inte förbrukas och inte ett abonnemang: det förnyas inte och du debiteras inte igen. Det låser upp samma PRO-funktioner, är kopplat till det Apple-konto som användes för köpet och kan återställas med ”Återställ köp”.</p>
+<h2>4.3 Betalningar, återbetalningar och prisändringar</h2>
+<p>Alla betalningar behandlas av Apple. Vi får aldrig dina betalningsuppgifter. Ansökningar om återbetalning avgörs av Apple på https://reportaproblem.apple.com i enlighet med Apples policy. Vi kan ändra priser; ändringarna gäller kommande faktureringsperioder och visas för dig innan de träder i kraft, enligt Apples regler.</p>
+<h2>5. Ditt innehåll och ditt ansvar</h2>
+<p>Du behåller alla rättigheter till de foton, videor, ljud, dokument och annat innehåll som du lagrar i appen (”ditt innehåll”). Vi gör inga anspråk på äganderätten och eftersom appen lagrar det lokalt har vi över huvud taget ingen åtkomst till det.</p>
+<p>Du ansvarar ensam för:</p>
+<p>Säkerhetskopior. Ditt innehåll finns bara på din enhet om du inte exporterar det eller gör en säkerhetskopia. Att radera appen, radera objekt i den, tappa bort enheten eller att enheten går sönder kan leda till permanent förlust. Säkerhetskopiera allt som du inte har råd att förlora.</p>
+<p>Din lösenkod. Det finns inget konto och ingen server, så vi kan inte återställa, återfå eller kringgå din lösenkod, och vi kan inte återställa innehåll om lösenkoden glöms bort. Använd appens återställningsalternativ om du har konfigurerat dem och förvara en egen anteckning någonstans säkert.</p>
+<p>Enhetssäkerhet. Den som kan låsa upp din enhet kan kanske komma åt ditt innehåll. Skydda din enhets lösenkod och dina biometriska data.</p>
+<p>Laglig användning. Du får inte lagra eller sprida innehåll som är olagligt i din jurisdiktion, som kränker andras rättigheter eller som du inte har rätt att inneha. Du får inte använda appen för att trakassera, förfölja eller misshandla någon person, och du får aldrig lagra material som sexuellt utnyttjar minderåriga. Vi övervakar inte ditt innehåll (det kan vi inte), men olaglig användning utgör ett brott mot dessa villkor och kan vara en brottslig handling.</p>
+<h2>6. Godtagbar användning</h2>
+<p>Du förbinder dig att inte:</p>
+<p>använda appen i strid med tillämplig lag;</p>
+<p>störa appens normala drift eller försöka kringgå dess säkerhets- eller betalningsmekanismer;</p>
+<p>använda appen för att sprida skadlig programvara eller för att angripa nätverk eller enheter (inbegripet via den inbyggda lokala överföringstjänsten, som du endast får använda i nätverk där du har behörighet att göra det);</p>
+<p>presentera appen som din egen produkt eller använda dess namn eller ikon på ett vilseledande sätt.</p>
+<p>Vi kan pausa eller avsluta licensen om du väsentligt bryter mot dessa villkor. Eftersom appen saknar konto innebär ”avslutande” att du måste sluta använda den och radera den.</p>
+<h2>7. Uppdateringar, ändringar och tillgänglighet</h2>
+<p>Vi kan släppa uppdateringar som lägger till, ändrar eller tar bort funktioner och kan upphöra med stöd för äldre iOS-versioner. Vi kan också lägga ner appen eller en abonnemangsplan; om vi lägger ner en betald plan ger vi rimlig varsel och du debiteras inte för perioder efter nedläggningen.</p>
+<p>Vissa funktioner är beroende av tredje parter (Apples tjänster, Googles reklam- och analysverktyg och den lagringstjänst du valt). Vi ansvarar inte för deras tillgänglighet.</p>
+<h2>8. Ansvarsfriskrivning</h2>
+<p>I den mån tillämplig lag medger det tillhandahålls appen ”i befintligt skick” och ”såsom tillgänglig”, utan några garantier av något slag, vare sig uttryckliga, underförstådda eller lagstadgade, inklusive underförstådda garantier för säljbarhet, lämplighet för ett visst ändamål, riktighet och icke-intrång.</p>
+<p>Vi garanterar inte att appen fungerar utan avbrott eller fel, att brister åtgärdas eller att appen fungerar med varje iOS-version eller enhet. Vi garanterar inte heller att ditt innehåll aldrig går förlorat — se avsnitt 5.</p>
+<p>Inget i dessa villkor utesluter eller begränsar någon garanti eller rättighet som inte kan uteslutas eller begränsas enligt lagen i ditt bosättningsland.</p>
+<h2>9. Begränsning av ansvar</h2>
+<p>I den mån lagen medger det:</p>
+<p>Vi ansvarar inte för några indirekta, tillfälliga, särskilda, följd- eller straffskador, och inte heller för utebliven vinst, förlorade data, förlust av goodwill eller kostnaden för ersättningstjänster, som uppstår till följd av eller i samband med din användning av appen — inbegripet förlust av ditt innehåll.</p>
+<p>Vårt sammanlagda ansvar för alla anspråk som rör appen är begränsat till det högre av (a) det belopp du faktiskt betalade för appen eller för köp i appen under de 12 månaderna före anspråket och (b) US$10.</p>
+<p>Dessa begränsningar gäller oavsett vilken rättslig grund som åberopas och även om vi har informerats om möjligheten till sådan skada.</p>
+<p>Dessa begränsningar gäller inte ansvar som inte kan begränsas enligt lag, inklusive ansvar för dödsfall eller personskada orsakad av vårdslöshet, för bedrägeri eller för grov vårdslöshet eller avsiktligt felaktigt handlande där en sådan begränsning är förbjuden.</p>
+<h2>10. Skadeersättning</h2>
+<p>I den mån lagen tillåter det förbinder du dig att hålla oss skadeslösa för anspråk, skador och kostnader (inklusive rimliga advokatarvoden) som uppstår till följd av att du missbrukar appen eller bryter mot dessa villkor, inbegripet anspråk som rör innehåll som du lagrat.</p>
+<h2>11. Tillämplig lag och tvister</h2>
+<p>Dessa villkor styrs av Folkrepubliken Kinas lagar, utan tillämpning av dess lagkonfliktregler.</p>
+<p>Om du är en konsument som bor utanför Kina berövar detta lagval dig inte skyddet av tvingande bestämmelser i lagen i ditt bosättningsland, och du kan väcka talan vid de domstolar som annars skulle vara behöriga för dig.</p>
+<p>Innan du inleder ett formellt förfarande, kontakta oss först gärna direkt — de flesta frågor kan lösas direkt.</p>
+<h2>12. Ändringar av dessa villkor</h2>
+<p>Vi kan uppdatera dessa villkor. Den version som gäller när du installerar eller uppdaterar appen tillämpas på din användning från och med den tidpunkten.</p>
+<p>Väsentliga ändringar framgår av datumet ”Senast uppdaterad” ovan och, där det är lämpligt, i appens versionsanteckningar. Om du inte godtar en ändring ska du sluta använda appen och radera den.</p>
+<h2>13. Övrigt</h2>
+<p>Om någon bestämmelse anses ogenomförbar förblir övriga bestämmelser i kraft.</p>
+<p>Att vi inte verkställer en bestämmelse utgör inte ett avstående från den.</p>
+<p>Dessa villkor tillsammans med integritetspolicyn (se nedan) utgör hela avtalet mellan dig och oss avseende appen.</p>
+<p>Du får inte överlåta dessa villkor; vi får överlåta dem till en efterträdare till appen.</p>
+<p>Integritetspolicy: publicerad tillsammans med detta dokument och länkad från appen och dess App Store-sida. Den förklarar vilka data som appen och dess tredjepartsleverantörer hanterar.</p>
+<h2>14. Kontakt</h2>
+<p>Vi strävar efter att svara inom 7 dagar.</p>
+</div>
+<div class="doc" data-lang="da" data-title="Brugsvilkår (slutbrugerlicensaftale)" hidden>
+<div class="meta-block"><div class="meta">App: SPV – Private Photo Vault (iOS)</div><div class="meta">Licensgiver: en uafhængig privatudvikler (»vi«, »os«, »vores«)</div><div class="meta">Sidst opdateret: 12. december 2026</div></div><h1>Brugsvilkår (slutbrugerlicensaftale)</h1>
+<h2>1. Aftale</h2>
+<p>Ved at downloade, installere eller bruge SPV (»appen«) accepterer du disse vilkår. Hvis du ikke accepterer dem, må du ikke bruge appen og skal slette den fra din enhed.</p>
+<p>Disse vilkår gælder kun mellem dig og os. De gælder ikke mellem dig og Apple. Apple er ikke ansvarlig for appen eller dens indhold.</p>
+<h2>2. Apples rolle</h2>
+<p>Du anerkender følgende:</p>
+<p>1. Disse vilkår indgås mellem dig og os, ikke med Apple. Apple er ikke part i dem.</p>
+<p>2. Apple har ingen forpligtelse til at yde vedligeholdelse eller support for appen. Vi er alene ansvarlige herfor.</p>
+<p>3. Hvis appen ikke opfylder en gældende garanti, kan du underrette Apple, og Apple kan refundere købsprisen for appen til dig. I det omfang, loven tillader det, har Apple ingen andre garantiforpligtelser vedrørende appen, og alle andre krav, tab, ansvar, skader, omkostninger eller udgifter, der kan tilskrives manglende overensstemmelse med en garanti, er vores ansvar.</p>
+<p>4. Vi, ikke Apple, er ansvarlige for at behandle alle krav fra dig eller tredjepart vedrørende appen, herunder krav om produktansvar, krav om at appen ikke opfylder et juridisk eller forskriftsmæssigt krav, og krav efter forbrugerbeskyttelseslovgivning eller lignende lovgivning.</p>
+<p>5. Vi, ikke Apple, er ansvarlige for at undersøge, forsvare, bilægge og afvikle ethvert krav om, at appen eller din besiddelse eller brug af den krænker en tredjeparts intellektuelle ejendomsrettigheder.</p>
+<p>6. Du erklærer, at du ikke befinder dig i et land, der er omfattet af en embargo fra den amerikanske regering, eller som er udpeget som et »terroriststøttende« land, og at du ikke står på nogen liste over forbudte eller begrænsede parter fra den amerikanske regering.</p>
+<p>7. Apple og dets datterselskaber er tredjepartsbegunstigede i henhold til disse vilkår, og Apple har retten (og anses for at have accepteret retten) til at håndhæve disse vilkår over for dig.</p>
+<p>8. Du skal også overholde Apples vilkår og betingelser for medietjenester og App Store-retningslinjerne for gennemgang, i det omfang de gælder for din brug af appen.</p>
+<h2>3. Licens</h2>
+<p>Vi meddeler dig en ikke-overdragelig, ikke-eksklusiv, tilbagekaldelig licens til at installere og bruge appen på Apple-mærkede enheder, du ejer eller kontrollerer, som tilladt i henhold til App Stores brugsregler.</p>
+<p>Appen licenseres, den sælges ikke. Vi og vores licensgivere forbeholder os alle rettigheder, der ikke udtrykkeligt er meddelt her, herunder alle intellektuelle ejendomsrettigheder til appen, dens design, ikoner og tekst.</p>
+<p>Du må ikke:</p>
+<p>kopiere, distribuere, underlicensere, udleje, lease eller sælge appen eller adgang til den;</p>
+<p>reverse-engineere, dekompilere eller demontere appen, undtagen i det omfang loven tillader det;</p>
+<p>fjerne eller ændre ejendomsretlige mærkninger;</p>
+<p>bruge appen til at udvikle et konkurrerende produkt eller udtrække dens aktiver til brug andetsteds.</p>
+<h2>4. Gratis funktioner, SPV PRO og køb</h2>
+<p>Appen kan bruges gratis med kernefunktioner og med reklamer. SPV PRO fjerner reklamer og låser op for yderligere funktioner. Det præcise sæt af funktioner vises i appen, før du køber.</p>
+<h2>4.1 Abonnementsprodukter (automatisk fornyelse)</h2>
+<p>SPV PRO Måned (produkt-ID: com.zz.MyPrivateFile.subscription.1.month): 1 måned, referencepris US$3.99 pr. måned, fornyes automatisk hver måned.</p>
+<p>SPV PRO År (produkt-ID: com.zz.MyPrivateFile.subscription.1.year): 12 måneder, referencepris US$19.99 pr. år, med 3 dages gratis prøveperiode, fornyes automatisk hver 12. måned.</p>
+<p>Priserne i appen vises i din lokale valuta og kan variere fra region til region; den pris, der vises i købsøjeblikket, er den gældende pris.</p>
+<p>Betaling: trækkes på din Apple-konto ved bekræftelse af købet.</p>
+<p>Automatisk fornyelse: hvert abonnement fornyes automatisk for samme løbetid, og fornyelsen trækkes på din Apple-konto inden for 24 timer før slutningen af den aktuelle periode, medmindre automatisk fornyelse slås fra mindst 24 timer før periodens udløb.</p>
+<p>Gratis prøveperiode: årsabonnementet omfatter en gratis prøveperiode på 3 dage for kvalificerede nye abonnenter. Hvis du ikke opsiger mindst 24 timer før prøveperiodens udløb, starter abonnementet automatisk, og den årlige pris opkræves. Apple afgør, hvem der er berettiget til en prøveperiode, typisk én gang pr. Apple-konto. Ubrugte dele af en gratis prøveperiode bortfalder, når du køber et abonnement.</p>
+<p>Administration og opsigelse: administrer eller opsig når som helst i iOS-indstillinger → din Apple-konto → Abonnementer (https://apps.apple.com/account/subscriptions), eller i appens købsskærm. Sletning af appen opsiger ikke et abonnement.</p>
+<p>Ubrugte dele af en periode refunderes ikke ved opsigelse, medmindre loven kræver det.</p>
+<h2>4.2 Livstidsprodukt (engangskøb)</h2>
+<p>SPV PRO Lifetime (produkt-ID: MyprivateFile.InPurchase.PRO) er et engangskøb, der ikke kan forbruges, og ikke et abonnement: Det fornyes ikke, og der opkræves ikke igen. Det låser op for de samme PRO-funktioner, er knyttet til den Apple-konto, der blev brugt til købet, og kan gendannes med »Gendan køb«.</p>
+<h2>4.3 Betalinger, refusioner og prisændringer</h2>
+<p>Alle betalinger behandles af Apple. Vi modtager aldrig dine betalingsoplysninger. Anmodninger om refusion afgøres af Apple på https://reportaproblem.apple.com i henhold til Apples politik. Vi kan ændre priserne; ændringer gælder for fremtidige betalingsperioder og vises for dig, før de træder i kraft, som krævet i Apples regler.</p>
+<h2>5. Dit indhold og dit ansvar</h2>
+<p>Du beholder alle rettigheder til de fotos, videoer, lydfiler, dokumenter og andet indhold, du gemmer i appen (»dit indhold«). Vi gør ikke krav på ejendomsretten hertil, og fordi appen gemmer det lokalt, har vi slet ingen adgang til det.</p>
+<p>Du er alene ansvarlig for:</p>
+<p>Sikkerhedskopier. Dit indhold findes kun på din enhed, medmindre du eksporterer eller opretter en sikkerhedskopi. Sletning af appen, sletning af elementer i den, tab af enheden eller en enhedsfejl kan medføre permanent tab. Tag sikkerhedskopi af alt, du ikke har råd til at miste.</p>
+<p>Din adgangskode. Der er ingen konto og ingen server, så vi kan ikke nulstille, gendanne eller omgå din adgangskode, og vi kan ikke gendanne indhold, hvis adgangskoden glemmes. Brug gendannelsesmulighederne i appen, hvis du har konfigureret dem, og opbevar selv en note et sikkert sted.</p>
+<p>Enhedssikkerhed. Alle, der kan låse din enhed op, kan muligvis få adgang til dit indhold. Beskyt din enheds adgangskode og biometriske data.</p>
+<p>Lovlig brug. Du må ikke gemme eller distribuere indhold, der er ulovligt i din jurisdiktion, der krænker andres rettigheder, eller som du ikke har ret til at besidde. Du må ikke bruge appen til at chikanere, forfølge eller mishandle nogen, og du må aldrig gemme materiale, der seksuelt udnytter mindreårige. Vi overvåger ikke dit indhold (det kan vi ikke), men ulovlig brug er et brud på disse vilkår og kan være en strafbar handling.</p>
+<h2>6. Acceptabel brug</h2>
+<p>Du accepterer ikke at:</p>
+<p>bruge appen i strid med gældende lov;</p>
+<p>forstyrre appens normale drift eller forsøge at omgå dens sikkerheds- eller betalingsmekanismer;</p>
+<p>bruge appen til at distribuere skadelig software eller angribe netværk eller enheder (herunder via den indbyggede lokale overførselsserver, som du kun må bruge på netværk, du er autoriseret til at bruge);</p>
+<p>udgive appen for at være dit eget produkt eller bruge dens navn eller ikon på en vildledende måde.</p>
+<p>Vi kan suspendere eller ophæve licensen, hvis du væsentligt overtræder disse vilkår. Fordi appen ikke har en konto, betyder »ophævelse«, at du skal ophøre med at bruge den og slette den.</p>
+<h2>7. Opdateringer, ændringer og tilgængelighed</h2>
+<p>Vi kan udgive opdateringer, der tilføjer, ændrer eller fjerner funktioner, og kan ophøre med at understøtte ældre iOS-versioner. Vi kan også indstille appen eller et abonnement; hvis vi indstiller en betalt plan, giver vi rimeligt varsel, og du opkræves ikke for perioder efter indstillelsen.</p>
+<p>Nogle funktioner afhænger af tredjeparter (Apples tjenester, Googles reklamer og analyse samt den lagringsudbyder, du har valgt). Vi er ikke ansvarlige for deres tilgængelighed.</p>
+<h2>8. Ansvarsfraskrivelse for garantier</h2>
+<p>I det maksimale omfang, gældende lov tillader det, leveres appen »som den er« og »som den er tilgængelig«, uden garantier af nogen art, hvad enten de er udtrykkelige, stiltiende eller lovbestemte, herunder stiltiende garantier for egnethed til salg, egnethed til et bestemt formål, nøjagtighed og ikke-krænkelse.</p>
+<p>Vi garanterer ikke, at appen vil være uafbrudt eller fejlfri, at fejl vil blive rettet, eller at appen vil fungere med alle iOS-versioner eller enheder. Vi garanterer ikke, at dit indhold aldrig vil gå tabt — se afsnit 5.</p>
+<p>Intet i disse vilkår udelukker eller begrænser nogen garanti eller rettighed, der ikke kan udelukkes eller begrænses efter loven i dit bopælsland.</p>
+<h2>9. Begrænsning af ansvar</h2>
+<p>I det maksimale omfang, loven tillader det:</p>
+<p>Vi er ikke ansvarlige for indirekte, tilfældige, særlige, følge- eller strafferetlige skader, ej heller for tabt fortjeneste, tabte data, tab af omdømme eller udgiften til erstatningstjenester, der opstår som følge af eller i forbindelse med din brug af appen — herunder tab af dit indhold.</p>
+<p>Vores samlede ansvar for alle krav vedrørende appen er begrænset til det højeste af (a) det beløb, du faktisk betalte for appen eller dens køb i appen i de 12 måneder forud for kravet, eller (b) US$10.</p>
+<p>Disse begrænsninger gælder uanset ansvarsgrundlaget, og selv om vi blev gjort opmærksom på muligheden for sådan skade.</p>
+<p>Disse begrænsninger gælder ikke for ansvar, der ikke kan begrænses ved lov, herunder ansvar for død eller personskade forårsaget af uagtsomhed, for svig eller for grov uagtsomhed eller forsætlig mishandling, hvor sådan begrænsning er forbudt.</p>
+<h2>10. Skadesløsholdelse</h2>
+<p>I det omfang loven tillader det, accepterer du at skadesløsholde os for krav, skader og omkostninger (herunder rimelige advokatudgifter) som følge af din misbrug af appen eller din overtrædelse af disse vilkår, herunder krav vedrørende indhold, du har gemt.</p>
+<h2>11. Gældende ret og tvister</h2>
+<p>Disse vilkår er underlagt Folkerepublikken Kinas love, uden hensyn til landets lovkonfliktregler.</p>
+<p>Hvis du er en forbruger med bopæl uden for Kina, berøver dette retsvalg dig ikke beskyttelsen af ufravigelige bestemmelser i loven i dit bopælsland, og du kan anlægge sag ved de domstole, der ellers ville have kompetence over for dig.</p>
+<p>Før du indleder formelle retsforhandlinger, bedes du først kontakte os direkte — de fleste problemer kan løses direkte.</p>
+<h2>12. Ændringer i disse vilkår</h2>
+<p>Vi kan opdatere disse vilkår. Den version, der er gældende, når du installerer eller opdaterer appen, gælder for din brug fra det tidspunkt.</p>
+<p>Væsentlige ændringer vil blive afspejlet i datoen »Sidst opdateret« ovenfor og, hvor det er relevant, i appens udgivelsesnoter. Hvis du ikke accepterer en ændring, skal du ophøre med at bruge appen og slette den.</p>
+<h2>13. Diverse</h2>
+<p>Hvis en bestemmelse findes uanvendelig, forbliver resten i kraft.</p>
+<p>Vores manglende håndhævelse af en bestemmelse er ikke et afkald på den.</p>
+<p>Disse vilkår sammen med databeskyttelsespolitikken (se nedenfor) udgør den samlede aftale mellem dig og os vedrørende appen.</p>
+<p>Du må ikke overdrage disse vilkår; vi kan overdrage dem til en efterfølger af appen.</p>
+<p>Databeskyttelsespolitik: offentliggjort sammen med dette dokument og linket fra appen og dens App Store-side. Den forklarer, hvilke data appen og dens tredjepartsudbydere håndterer.</p>
+<h2>14. Kontakt</h2>
+<p>Vi bestræber os på at svare inden for 7 dage.</p>
+</div>
+<div class="doc" data-lang="fi" data-title="Käyttöehdot (käyttäjälisenssisopimus)" hidden>
+<div class="meta-block"><div class="meta">Sovellus: SPV – Yksityinen valokuvakassakaappi (iOS)</div><div class="meta">Lisensoija: itsenäinen yksityinen kehittäjä (“me”, “meitä”, “meidän”)</div><div class="meta">Päivitetty viimeksi: 12. joulukuuta 2026</div></div><h1>Käyttöehdot (käyttäjälisenssisopimus)</h1>
+<h2>1. Sopimus</h2>
+<p>Lataamalla, asentamalla tai käyttämällä SPV:tä (”sovellus”) hyväksyt nämä ehdot. Jos et hyväksy niitä, älä käytä sovellusta ja poista se laitteeltasi.</p>
+<p>Nämä ehdot ovat vain sinun ja meidän väliset. Ne eivät ole sinun ja Applen väliset. Apple ei ole vastuussa sovelluksesta eikä sen sisällöstä.</p>
+<h2>2. Applen rooli</h2>
+<p>Toteat seuraavaa:</p>
+<p>1. Nämä ehdot solmitaan sinun ja meidän välillä, ei Applen kanssa. Apple ei ole niiden osapuoli.</p>
+<p>2. Applella ei ole velvollisuutta tarjota sovellukselle huoltoa tai tukea. Me olemme siitä yksin vastuussa.</p>
+<p>3. Jos sovellus ei vastaa sovellettavaa takuuta, voit ilmoittaa siitä Applelle, ja Apple voi palauttaa sinulle sovelluksen ostohinnan. Lakien sallimassa laajuudessa Applella ei ole muita takuuvelvoitteita sovelluksen osalta, ja kaikista muista vaateista, tappioista, vastuista, vahingoista, kustannuksista tai menoista, jotka johtuvat takuun vastaisuudesta, olemme me vastuussa.</p>
+<p>4. Me, emme Apple, olemme vastuussa kaikkiin sinun tai kolmannen osapuolen sovellusta koskeviin vaateisiin vastaamisesta, mukaan lukien tuotevastuivaateet, vaateet siitä, että sovellus ei täytä oikeudellista tai sääntelyvaatimusta, sekä kuluttajansuoja- tai vastaavan lainsäädännön mukaiset vaateet.</p>
+<p>5. Me, emme Apple, olemme vastuussa sellaisen vaateen tutkimisesta, puolustamisesta, sovittelusta ja täyttämisestä, jonka mukaan sovellus tai sen hallussapito tai käyttö loukkaa kolmannen osapuolen immateriaalioikeuksia.</p>
+<p>6. Vakuutat, ettet sijaitse Yhdysvaltain hallituksen saartamassa maassa tai maassa, joka on nimetty ”terrorismia tukevaksi”, etkä ole millään Yhdysvaltain hallituksen kiellettyjen tai rajoitettujen osapuolten listalla.</p>
+<p>7. Apple ja sen tytäryhtiöt ovat näiden ehtojen kolmansia osapuolia hyödyttäviä edunsaajia, ja Applella on oikeus (ja sen katsotaan hyväksyneen oikeuden) panna nämä ehdot täytäntöön sinua vastaan.</p>
+<p>8. Sinun tulee myös noudattaa Apple Media Services -käyttöehtoja ja App Store -arvostelusuuntaviivoja, siltä osin kuin ne koskevat sovelluksen käyttöäsi.</p>
+<h2>3. Käyttöoikeus</h2>
+<p>Myönnämme sinulle ei-siirrettävän, ei-yksinomaisen, peruutettavissa olevan käyttöoikeuden asentaa ja käyttää sovellusta Apple-tuotemerkin laitteilla, joita omistat tai hallitset, App Storen käyttösääntöjen sallimalla tavalla.</p>
+<p>Sovellus on lisensoitu, ei myyty. Me ja lisensoijamme pidämme kaikki oikeudet, joita ei ole nimenomaisesti myönnetty tässä, mukaan lukien kaikki sovelluksen, sen suunnittelun, kuvakkeiden ja tekstien immateriaalioikeudet.</p>
+<p>Et saa:</p>
+<p>kopioida, jakaa uudelleen, alilisensoida, vuokrata, lainata tai myydä sovellusta tai pääsyä siihen;</p>
+<p>tehdä takaisinmallinnusta sovelluksesta, dekompiloida tai purkaa se osiin, paitsi siltä osin kuin laki sallii;</p>
+<p>poistaa tai muuttaa mitään omistajuusilmoituksia;</p>
+<p>käyttää sovellusta kilpailevan tuotteen rakentamiseen tai poimia sen resursseja käytettäväksi muualla.</p>
+<h2>4. Ilmaiset ominaisuudet, SPV PRO ja ostot</h2>
+<p>Sovellusta voi käyttää ilmaiseksi perusominaisuuksilla ja mainoksilla. SPV PRO poistaa mainokset ja avaa lisäominaisuuksia. Tarkka ominaisuusjoukko näytetään sovelluksessa ennen ostoa.</p>
+<h2>4.1 Tilaustuotteet (automaattinen uusiutuminen)</h2>
+<p>SPV PRO Kuukausi (tuotetunnus: com.zz.MyPrivateFile.subscription.1.month): 1 kuukausi, viitehinta US$3.99 kuukaudessa, uusiutuu automaattisesti kuukausittain.</p>
+<p>SPV PRO Vuosi (tuotetunnus: com.zz.MyPrivateFile.subscription.1.year): 12 kuukautta, viitehinta US$19.99 vuodessa, 3 päivän ilmainen kokeilujakso, uusiutuu automaattisesti 12 kuukauden välein.</p>
+<p>Sovelluksen hinnat näytetään paikallisessa valuutassasi ja voivat vaihdella alueittain; oston hetkellä näytetty hinta on se, jota sovelletaan.</p>
+<p>Maksu: veloitetaan Apple-tililtäsi oston vahvistuksen yhteydessä.</p>
+<p>Automaattinen uusiutuminen: jokainen tilaus uusiutuu automaattisesti samalle kaudelle, ja uusiutumismaksu veloitetaan Apple-tililtäsi 24 tunnin kuluessa ennen nykyisen jakson päättymistä, ellei automaattista uusiutumista ole käännetty pois päältä vähintään 24 tuntia ennen jakson päättymistä.</p>
+<p>Ilmainen kokeilujakso: vuositilaukseen sisältyy 3 päivän ilmainen kokeilujakso kelpoisille uusille tilaajille. Jos et peruuta vähintään 24 tuntia ennen kokeilujakson päättymistä, tilaus alkaa automaattisesti ja vuosihinta veloitetaan. Kelpoisuus määräytyy Applen toimesta, tyypillisesti kerran Apple-tiliä kohti. Ilmaisen kokeilujakson käyttämätön osa raukeaa, kun ostat tilauksen.</p>
+<p>Hallitseminen ja peruuttaminen: hallitse tai peru milloin tahansa iOS-asetuksissa → Apple-tilisi → Tilaukset (https://apps.apple.com/account/subscriptions) tai sovelluksen ostonäytöllä. Sovelluksen poistaminen ei peru tilausta.</p>
+<p>Käyttämättä jääneitä jakson osia ei hyvitetä peruutettaessa, paitsi jos laki sitä edellyttää.</p>
+<h2>4.2 Elinikäinen tuote (kertaluonteinen osto)</h2>
+<p>SPV PRO Lifetime (tuotetunnus: MyprivateFile.InPurchase.PRO) on kertaluonteinen, ei-kulutettavissa oleva osto, ei tilaus: se ei uusiudu eikä siitä veloiteta uudelleen. Se avaa samat PRO-ominaisuudet, on sidottu ostoon käytettyyn Apple-tiliin ja voidaan palauttaa ”Palauta ostot” -toiminnolla.</p>
+<h2>4.3 Maksut, palautukset ja hintamuutokset</h2>
+<p>Kaikki maksut käsittelee Apple. Emme koskaan saa maksutietojasi. Palautuspyynnöistä päättää Apple osoitteessa https://reportaproblem.apple.com Applen käytännön mukaisesti. Voimme muuttaa hintoja; muutokset koskevat tulevia laskutusjaksoja ja ne näytetään sinulle ennen voimaantuloa Applen sääntöjen edellyttämällä tavalla.</p>
+<h2>5. Sisältösi ja vastuusi</h2>
+<p>Säilytät kaikki oikeudet sovellukseen tallentamiisi valokuviin, videoihin, ääneen, asiakirjoihin ja muuhun sisältöön (”Sisältösi”). Emme väitä omistavamme sitä, ja koska sovellus tallentaa sen paikallisesti, meillä ei ole siihen lainkaan pääsyä.</p>
+<p>Olet yksin vastuussa seuraavista:</p>
+<p>Varmuuskopiot. Sisältösi on vain laitteellasi, ellet vie tai varmuuskopioi sitä. Sovelluksen poistaminen, kohteiden poistaminen siitä, laitteen katoaminen tai laitevika voivat johtaa pysyvään tietojen menetykseen. Varmuuskopioi kaikki, mitä et voi menettää.</p>
+<p>Salasanasi. Tiliä ei ole eikä palvelinta, joten emme voi nollata, palauttaa tai ohittaa salasanaasi, emmekä palauttaa sisältöä, jos salasana unohtuu. Käytä sovelluksen palautusvaihtoehtoja, jos olet ne määrittänyt, ja säilytä oma muistiinpano turvallisessa paikassa.</p>
+<p>Laitteen turvallisuus. Jokainen, joka voi avata laitteesi lukituksen, voi päästä käsiksi Sisältöösi. Suojaa laitteen salasanasi ja biometriset tunnisteet.</p>
+<p>Laillinen käyttö. Et saa tallentaa tai levittää sisältöä, joka on laitonta lainkäyttöalueellasi, joka loukkaa muiden oikeuksia tai jota sinulla ei ole oikeutta omistaa. Et saa käyttää sovellusta kiusaamiseen, vainoamiseen tai väärinkäyttöön, etkä koskaan saa tallentaa alaikäisiä seksuaalisesti hyväksikäyttävää materiaalia. Emme valvo Sisältösi (emme voi), mutta laiton käyttö on näiden ehtojen rikkomista ja voi olla rikollinen teko.</p>
+<h2>6. Hyväksyttävä käyttö</h2>
+<p>Sitoudut siihen, ettet:</p>
+<p>käytä sovellusta vastoin sovellettavaa lakia;</p>
+<p>häiritse sovelluksen normaalia toimintaa tai yritä ohittaa sen turvallisuus- tai maksujärjestelmiä;</p>
+<p>käytä sovellusta haittaohjelmien levittämiseen tai hyökkäykseen verkkoja tai laitteita vastaan (mukaan lukien sisäänrakennettu paikallinen siirtopalvelin, jota sinun tulee käyttää vain verkoissa, joihin sinulla on lupa);</p>
+<p>esitä sovellusta omana tuotteenaan tai käytä sen nimeä tai kuvaketta harhaanjohtavasti.</p>
+<p>Voimme keskeyttää tai päättää käyttöoikeuden, jos rikot näitä ehtoja olennaisesti. Koska sovelluksessa ei ole tiliä, ”päättäminen” tarkoittaa, että sinun tulee lopettaa sen käyttö ja poistaa se.</p>
+<h2>7. Päivitykset, muutokset ja saatavuus</h2>
+<p>Voimme julkaista päivityksiä, jotka lisäävät, muuttavat tai poistavat ominaisuuksia, ja voimme lopettaa vanhempien iOS-versioiden tuen. Voimme myös lopettaa sovelluksen tai tilaussuunnitelman; jos lopetamme maksullisen suunnitelman, annamme kohtuullisen ennakkoilmoituksen, eikä sinulta veloiteta lopettamisen jälkeisistä jaksoista.</p>
+<p>Jotkin ominaisuudet riippuvat kolmansista osapuolista (Applen palvelut, Googlen mainonta ja analytiikka, valitsemasi tallennustarjoaja). Emme ole vastuussa niiden saatavuudesta.</p>
+<h2>8. Takuuvastuun poissulkeminen</h2>
+<p>Sovellettavan lain sallimassa laajuudessa sovellus toimitetaan ”sellaisenaan” ja ”sellaisena kuin se on saatavilla”, ilman minkäänlaisia takuita, nimenomaisia, implisiittisiä tai lakisääteisiä, mukaan lukien implisiittiset kaupallisuuden, tiettyyn tarkoitukseen soveltuvuuden, tarkkuuden ja oikeuksien loukkaamattomuuden takuut.</p>
+<p>Emme takaa, että sovellus toimii keskeytyksettä tai virheettömästi, että viat korjataan tai että sovellus toimii jokaisen iOS-version tai laitteen kanssa. Emme takaa, ettet koskaan menetä sisältösi — katso kohta 5.</p>
+<p>Mikään näissä ehdoissa ei sulje pois eikä rajoita sellaista takuuta tai oikeutta, jota ei voida sulkea pois eikä rajoittaa asuinmaasi lain nojalla.</p>
+<h2>9. Vastuurajoitus</h2>
+<p>Lain sallimassa laajuudessa:</p>
+<p>Emme ole vastuussa mistään välillisistä, satunnaisista, erityisistä, seurauksellisista tai rangaistuksenluonteisista vahingoista emmekä menetetyistä voitoista, tiedoista, maineesta tai korvaavien palveluiden kustannuksista, jotka johtuvat sovelluksen käytöstäsi tai liittyvät siihen — mukaan lukien Sisältösi menetys.</p>
+<p>Kokonaisvastuumme kaikista sovellusta koskevista vaateista rajoittuu suurempaan seuraavista: (a) summa, jonka todella maksoit sovelluksesta tai sen sovelluksen sisäisistä ostoista 12 kuukauden aikana ennen vaadetta, tai (b) US$10.</p>
+<p>Näitä rajoituksia sovelletaan riippumatta vastuun perusteesta, vaikka olisimme saaneet tiedon tällaisen vahingon mahdollisuudesta.</p>
+<p>Näitä rajoituksia ei sovelleta vastuuseen, jota ei voida rajoittaa lailla, mukaan lukien vastuu kuolemasta tai henkilövahingosta, joka johtuu huolimattomuudesta, petoksesta tai törkeästä huolimattomuudesta tai tahallisesta väärinkäytöksestä, jos rajoittaminen on kielletty.</p>
+<h2>10. Korvausvelvollisuus</h2>
+<p>Lain sallimassa laajuudessa sitoudut korvaamaan meille ja pitämään meidät harmittomina vaateista, vahingoista ja kustannuksista (mukaan lukien kohtuulliset oikeudenkäyntikulut), jotka johtuvat sovelluksen väärinkäytöstäsi tai näiden ehtojen rikkomisestasi, mukaan lukien tallentamaasi sisältöön liittyvät vaateet.</p>
+<h2>11. Sovellettava laki ja riidat</h2>
+<p>Näihin ehtoihin sovelletaan Kiinan kansantasavallan lakeja ottaen huomioon niiden lainvalintasäännöt. Jos olet Kiinan ulkopuolella asuva kuluttaja, tämä lainvalinta ei vie sinulta asuinmaasi lain pakottavien säännösten antamaa suojaa, ja voit panna asian vireille tuomioistuimessa, joka muutoin olisi toimivaltainen sinuun nähden.</p>
+<p>Ennen virallisen menettelyn aloittamista ota ensin yhteyttä meihin suoraan — useimmat asiat voidaan ratkaista suoraan.</p>
+<h2>12. Näiden ehtojen muutokset</h2>
+<p>Voimme päivittää näitä ehtoja. Version, joka on voimassa sovelluksen asennus- tai päivityshetkellä, sovelletaan käyttöösi siitä hetkestä lähtien. Olennaiset muutokset näkyvät yllä olevassa ”Päivitetty viimeksi” -päivämäärässä ja soveltuvin osin sovelluksen julkaisutiedoissa. Jos et hyväksy muutosta, lopeta sovelluksen käyttö ja poista se.</p>
+<h2>13. Sekalaista</h2>
+<p>Jos jokin määräys todetaan täytäntöönpanokelvottomaksi, muut määräykset pysyvät voimassa.</p>
+<p>Se, ettemme pane määräystä täytäntöön, ei tarkoita siitä luopumista.</p>
+<p>Nämä ehdot yhdessä tietosuojakäytännön (ks. alla) kanssa muodostavat kokonaissopimuksen sinun ja meidän välillämme sovelluksen osalta.</p>
+<p>Et voi siirtää näitä ehtoja; voimme siirtää ne sovelluksen seuraajalle.</p>
+<p>Tietosuojakäytäntö: julkaistu tämän asiakirjan yhteydessä ja linkitetty sovelluksesta ja sen App Store -sivulta. Siinä selitetään, mitä tietoja sovellus ja sen kolmannen osapuolen palveluntarjoajat käsittelevät.</p>
+<h2>14. Yhteystiedot</h2>
+<p>Pyrimme vastaamaan 7 päivän kuluessa.</p>
+</div>
 <footer>SPV – Private Photo Vault · Contact: a26225737@gmail.com</footer>
 </div>
+<script>
+(function(){
+  var KEY='spv_lang';
+  var sel=document.getElementById('langSel');
+  var docs=[].slice.call(document.querySelectorAll('.doc'));
+  var supported=docs.map(function(d){return d.getAttribute('data-lang')});
+  function apply(lang){
+    if(supported.indexOf(lang)<0) lang='en';
+    docs.forEach(function(d){ d.hidden = d.getAttribute('data-lang')!==lang; });
+    document.documentElement.lang = lang==='zh-Hans' ? 'zh-CN' : (lang==='zh-Hant' ? 'zh-TW' : lang);
+    var cur=docs.filter(function(d){return !d.hidden})[0];
+    if(cur && cur.getAttribute('data-title')) document.title = cur.getAttribute('data-title')+' · SPV';
+    if(sel.value!==lang) sel.value=lang;
+  }
+  var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
+  apply(saved||'en');
+  sel.addEventListener('change',function(){
+    apply(sel.value);
+    try{ localStorage.setItem(KEY, sel.value); }catch(e){}
+  });
+})();
+</script>
 </body>
 </html>

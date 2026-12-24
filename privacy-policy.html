@@ -42,13 +42,27 @@ em{color:var(--ink3)}
 .note{margin-top:44px;padding:16px 18px;border-left:3px solid var(--brand);background:var(--soft);
 border-radius:0 6px 6px 0;font-size:14px;color:var(--ink2)}
 footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink3)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0 16px;margin-bottom:30px;border-bottom:1px solid var(--line)}
+.topbar .brand{border:0;margin:0;text-decoration:none}
+.lang-sel{appearance:none;-webkit-appearance:none;font-family:inherit;font-weight:600;font-size:13px;line-height:1.2;color:var(--ink2);
+background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%236E7689' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center/10px 7px;
+border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;cursor:pointer;max-width:56vw}
+.lang-sel:hover,.lang-sel:focus{border-color:var(--brand);outline:none}
+.doc[hidden]{display:none}
+.meta-block{margin:0 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.meta-block .meta{margin-bottom:2px}
 @media (max-width:560px){body{font-size:15px}h1{font-size:25px}h2{font-size:18px}table{font-size:13px}}
 @media print{body{background:#fff;font-size:13px;line-height:1.6}header{padding:0 0 14px;margin-bottom:18px}.wrap{max-width:none;padding:0 0 8px}h1{font-size:24px}h2{font-size:16px;margin:20px 0 8px;page-break-after:avoid}h3{font-size:14px;page-break-after:avoid}table,tr,li,.note{page-break-inside:avoid}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header><div class="brand"><span class="dot"></span>SPV · Legal</div>
+<div class="topbar">
+<div class="brand"><span class="dot"></span>SPV · Legal</div>
+<select id="langSel" class="lang-sel" aria-label="Language"><option value="en" selected>English</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="zh-HK">繁體中文（香港）</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="ru">Русский</option><option value="pl">Polski</option><option value="nl">Nederlands</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="fi">Suomi</option></select>
+</div>
+<div class="doc" data-lang="en" data-title="Privacy Policy">
+<header>
 <h1>Privacy Policy</h1>
 </header>
 <div class="meta"><strong>App:</strong> SPV – Private Photo Vault (iOS)<br><strong>Developer:</strong> an independent individual developer ("we", "us", "our")<br><strong>Contact:</strong> a26225737@gmail.com<br><strong>Last updated:</strong> December 12, 2026<br><strong>Effective date:</strong> December 12, 2026</div>
@@ -181,7 +195,1234 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);font-si
 <p>We will respond within 7 days. If you are in the EEA/UK and are not satisfied with our response, you may complain to your local data protection authority.</p>
 <hr>
 <p class="note">This policy is written to be read, not to hide behind. If anything here is unclear, ask us.</p>
+</div>
+<div class="doc" data-lang="zh-Hans" data-title="隐私政策" hidden>
+<div class="meta-block"><div class="meta">应用：SPV – 私密照片保险柜（iOS）</div><div class="meta">开发者：个人独立开发者（下称&quot;我们&quot;）</div><div class="meta">最后更新：2026 年 12 月 12 日</div><div class="meta">生效日期：2026 年 12 月 12 日</div></div><h1>隐私政策</h1>
+<h2>1. 简述</h2>
+<p>本应用没有账号，也无需注册。我们不会为你的内容运行任何服务器。</p>
+<p>你的照片、视频、录音和文件都保存在你的设备上。我们永远不会接收它们，也无法访问它们。</p>
+<p>我们不会出售你的个人信息。</p>
+<p>本应用使用 Google Firebase Analytics（使用统计）和 Google AdMob（免费版中的广告）。这些服务可能会收集设备和使用数据，详见第 5 节。</p>
+<p>购买由 Apple 处理。我们看不到你的银行卡信息。</p>
+<p>备份只会在你主动发起时进行，且发送到你自行控制的存储服务（见第 7 节）。</p>
+<h2>2. 我们是谁</h2>
+<p>SPV 由个人开发者（而非公司）开发和发布。因此，不存在公司服务器、用户数据库或存储保险柜内容的后端。</p>
+<p>如有任何隐私相关问题、请求或投诉，请通过应用内的反馈入口联系我们。我们力争在 7 天内回复。</p>
+<p>本政策适用于 SPV iOS 应用及 App Store 产品页面，不适用于你选择连接的任何第三方服务（见第 7 节），这些服务各有其自身的政策。</p>
+<h2>3. 保存在你设备上的信息</h2>
+<p>以下内容仅在你的设备上的应用私有存储中创建和保存：</p>
+<p>你导入、拍摄或录制的照片、视频、音频文件和文档。</p>
+<p>你移入第二空间的文件（由第二个密码开启的独立空间）。</p>
+<p>多次解锁失败后自动拍摄的闯入者照片。</p>
+<p>你的密码、锁定方式和应用设置（主题、图标选择、排序顺序）。</p>
+<p>有关解锁尝试的本地日志，用于向你显示闯入记录。</p>
+<p>以上任何内容我们都不会接收。保险柜内容不会上传给我们，没有远程副本，我们也无法读取、恢复或解密它们。如果你删除本应用，这些数据将随之删除，我们无法恢复。</p>
+<h2>4. 我们请求的权限及原因</h2>
+<p>iOS 会在某项功能首次需要时请求权限。你可以拒绝其中任何一项，仍能使用应用的其余功能。</p>
+<p>权限　应用为何请求　拒绝后会发生什么 相册　将照片和视频导入保险柜，并让你选择文件夹封面和音频功能　你仍可使用相机和音频功能 相机　将照片/视频直接拍摄进保险柜，并拍摄闯入者照片　应用内相机和闯入者抓拍不可用 麦克风　在应用内录制语音备忘录和音频　应用内录音不可用 本地网络　运行临时传输页面，使同一 Wi-Fi 下的电脑可向应用发送文件　Wi-Fi 传输不可用 Face ID / Touch ID　无需输入密码即可解锁保险柜　你仍可用密码解锁 通知　显示你已开启的闯入警报　无闯入警报 App 跟踪透明度　询问应用是否可使用你的广告标识符投放个性化广告　你仍会看到广告，但为非个性化广告 Face ID 和 Touch ID 的匹配由 iOS 完成。应用只收到是/否的结果，永远不会看到你的生物识别数据。</p>
+<p>在一种特定情况下，应用可能会请求位置访问权限：iOS 会在某些相机流程中附带位置权限提示。本应用不会收集、存储或传输你的位置。你可以放心选择&quot;不允许&quot;，所有功能仍可正常使用。</p>
+<h2>5. 第三方服务收集的数据</h2>
+<p>免费版由广告和汇总使用统计支持。这些服务由 Google 运营，是从本应用接收数据的唯一第三方。</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>用途：了解哪些功能被使用、诊断崩溃并改进应用。</p>
+<p>涉及的数据：应用版本和构建号、设备型号、操作系统版本、语言和地区、应用会话事件（例如：打开应用、导入文件、显示购买页面）、假名化的应用实例标识符，以及粗略的设备信号。</p>
+<p>不涉及：保险柜内容、你的文件、你的密码或你的姓名。</p>
+<p>政策：https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>用途：向尚未购买 SPV PRO 的用户展示广告。</p>
+<p>涉及的数据：设备标识符（包括广告标识符 / IDFA，仅在你允许跟踪时）、IP 地址（Google 用于估算地区）、广告交互事件和应用级诊断数据。</p>
+<p>个性化：如果你拒绝 App 跟踪透明度提示，广告将在不含广告标识符的情况下投放。你可以随时在 iOS 设置 → 隐私与安全性 → 跟踪中更改。你也可以在 Google 帐号的 https://myadcenter.google.com 限制广告个性化。</p>
+<p>政策：https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple 按其自身隐私政策处理 App Store 下载、付款、订阅和崩溃报告。Apple 也可能向你展示应用的产品页面和评分。参见 https://www.apple.com/legal/privacy/。</p>
+<h2>5.4 我们不做的事</h2>
+<p>我们不使用任何其他分析、归因、热力图、A/B 测试或数据经纪 SDK。我们不会向广告商出售、出租或分享个人信息，也不会为单个用户建立画像。</p>
+<h2>6. 购买与订阅</h2>
+<p>订阅和一次性购买完全由 Apple 通过应用内购买处理。我们只收到：</p>
+<p>购买或订阅处于有效状态的确认信息， 产品标识符（例如月度、年度或永久方案）， 来自 Apple 的汇总、非识别性收入报告。</p>
+<p>我们永远不会收到你的姓名、电子邮件、账单地址或卡号。在 iOS 设置 → 你的 Apple 帐号 → 订阅中管理或取消订阅。退款由 Apple 在 https://reportaproblem.apple.com 处理。</p>
+<h2>7. 你自己发起的备份与传输</h2>
+<p>你的保险柜不会备份给我们。当你选择备份或传输时，数据会发送到你配置的目标位置，而不是我们：</p>
+<p>WebDAV 服务器（例如 NAS、自建服务器或提供 WebDAV 的云盘）——文件会发送到你输入的地址和帐号。凭据保存在你设备上的 iOS 钥匙串中。</p>
+<p>阿里云盘——如果你连接自己的阿里云盘帐号，你选择的文件会发送到该帐号。</p>
+<p>iCloud / 设备备份——如果你设备上启用了 iCloud 备份且包含本应用数据，Apple 会在你的 Apple 帐号下保存一份加密副本。你可以在 iOS 设置 → 你的 Apple 帐号 → iCloud → 管理帐号储存空间中将其排除。</p>
+<p>本地 Wi-Fi 或 FTP 传输——传输页面打开期间，同一网络上的电脑可以读取和写入本应用。连接仅限你的本地网络，关闭页面后即停止。</p>
+<p>每个目标位置都受其自身隐私政策约束。你有责任选择你信任的目标位置。</p>
+<h2>8. 数据保留多久</h2>
+<p>保险柜内容和设置：直到你在应用内删除它们或删除本应用。我们不持有任何副本。</p>
+<p>分析数据：由 Google 按我们 Firebase 项目的保留设置保存（目前事件数据为 14 个月）。</p>
+<p>广告数据：由 Google 按其广告政策保存。</p>
+<p>购买记录：由 Apple 作为记录商家保存。</p>
+<h2>9. 安全</h2>
+<p>保险柜内容存储在应用的沙盒中，iOS 会将其与其他应用隔离，并通过 iOS 数据保护和你的设备密码加以保护。</p>
+<p>应用的访问由你的密码控制，并可选择使用 Face ID 或 Touch ID。</p>
+<p>我们不运营任何存储你内容的服务器，因此不存在可被攻破的服务器端副本。</p>
+<p>某些功能增加第二层保护：一个带独立密码的独立空间，以及解锁失败时拍摄的闯入者照片。</p>
+<p>没有任何存储方式是绝对安全的。如果有人知道你的设备密码，或持有一台已解锁的设备，他们可能访问你的内容。请保管好你的密码，保持 iOS 更新，并开启设备密码和较短的自动锁定。</p>
+<h2>10. 你的隐私权利</h2>
+<p>取决于你所在的地区，你可能拥有访问、更正、删除、转移或限制处理你的个人数据、反对处理以及撤回同意（例如个性化广告）的权利。</p>
+<p>由于保险柜内容从不离开你的设备，大多数请求可直接在应用内完成：</p>
+<p>访问 / 转移：使用应用的导出和备份功能。</p>
+<p>删除：在应用内删除项目，或删除本应用以清除其存储的一切。</p>
+<p>广告选择：在 iOS 设置中更改跟踪权限，或使用 https://myadcenter.google.com。</p>
+<p>分析：如需请求删除与应用实例关联的分析数据，请给我们发邮件，我们会在技术可行的范围内将请求转交 Google。</p>
+<p>欧洲经济区/英国（GDPR）：我们基于合法利益进行分析并提供非个性化广告，基于你的同意提供个性化广告及任何将数据发送出设备的可选功能。你可以向当地监管机构投诉。</p>
+<p>加利福尼亚（CCPA/CPRA）：我们不会出于跨情境行为广告之目的出售或分享个人信息（按加州法律的定义），除非你在同意下启用了个性化广告。我们不会将敏感个人信息用于提供应用之外的用途，也不会因你行使权利而歧视你。</p>
+<p>其他地区：在法律要求的范围内，我们尊重任何司法管辖区居民的同等请求。</p>
+<h2>11. 儿童隐私</h2>
+<p>SPV 不面向 13 岁以下儿童（欧洲经济区/英国为 16 岁以下）。我们不会故意收集儿童的个人信息。本应用没有帐号系统，因此我们无法识别用户年龄。如果你认为某个儿童以某种方式使用了本应用，导致数据发送给我们的分析或广告服务商，请联系我们，我们将采取合理措施，包括请求这些服务商删除。</p>
+<h2>12. 跨境传输</h2>
+<p>我们不会将你的保险柜内容传输到任何地方。Firebase 和 AdMob 收集的数据由 Google 在包括美国在内的多个国家的服务器上处理，遵循 Google 自身的保障措施（在需要时包括标准合同条款）。</p>
+<h2>13. 第三方链接</h2>
+<p>本应用及其 App Store 页面可能链接到第三方网站（例如云存储服务商的帮助页面）。我们不对这些网站的隐私做法负责。</p>
+<h2>14. 本政策的变更</h2>
+<p>如果我们改变应用处理数据的方式，我们会更新本页面并更改顶部日期。重大变更将在应用的版本说明中注明。更新后继续使用本应用即表示你接受更新后的政策。</p>
+<h2>15. 联系我们</h2>
+<p>有关隐私的问题、请求或投诉：</p>
+<p>我们将在 7 天内回复。如果你在欧洲经济区/英国且对我们的回复不满意，你可以向当地数据保护机构投诉。</p>
+<p>本政策力求通俗易懂，而非晦涩难懂。如有任何不清楚之处，请询问我们。</p>
+</div>
+<div class="doc" data-lang="zh-Hant" data-title="隱私政策" hidden>
+<div class="meta-block"><div class="meta">應用：SPV – 私密照片保險柜（iOS）</div><div class="meta">開發者：個人獨立開發者（下稱&quot;我們&quot;）</div><div class="meta">最後更新：2026 年 12 月 12 日</div><div class="meta">生效日期：2026 年 12 月 12 日</div></div><h1>隱私政策</h1>
+<h2>1. 簡述</h2>
+<p>本應用沒有帳號，也無需註冊。我們不會為你的內容運行任何伺服器。</p>
+<p>你的照片、影片、錄音和檔案都保存在你的裝置上。我們永遠不會接收它們，也無法訪問它們。</p>
+<p>我們不會出售你的個人訊息。</p>
+<p>本應用使用 Google Firebase Analytics（使用統計）和 Google AdMob（免費版中的廣告）。這些服務可能會收集裝置和使用數據，詳見第 5 節。</p>
+<p>購買由 Apple 處理。我們看不到你的銀行卡訊息。</p>
+<p>備份只會在你主動發起時進行，且發送到你自行控制的存儲服務（見第 7 節）。</p>
+<h2>2. 我們是誰</h2>
+<p>SPV 由個人開發者（而非公司）開發和發布。因此，不存在公司伺服器、用戶數據庫或存儲保險柜內容的後端。</p>
+<p>如有任何隱私相關問題、請求或投訴，請透過應用程式內的意見回饋入口與我們聯繫。我們力爭在 7 天內回復。</p>
+<p>本政策適用於 SPV iOS 應用及 App Store 產品頁面，不適用於你選擇連線的任何第三方服務（見第 7 節），這些服務各有其自身的政策。</p>
+<h2>3. 保存在你裝置上的訊息</h2>
+<p>以下內容僅在你的裝置上的應用私有存儲中創建和保存：</p>
+<p>你導入、拍攝或錄製的照片、影片、音訊檔案和文檔。</p>
+<p>你移入第二空間的檔案（由第二個密碼開啓的獨立空間）。</p>
+<p>多次解鎖失敗後自動拍攝的闖入者照片。</p>
+<p>你的密碼、鎖定方式和應用設置（主題、圖標選擇、排序順序）。</p>
+<p>有關解鎖嘗試的本地日誌，用於向你顯示闖入記錄。</p>
+<p>以上任何內容我們都不會接收。保險柜內容不會上傳給我們，沒有遠程副本，我們也無法讀取、恢復或解密它們。如果你刪除本應用，這些數據將隨之刪除，我們無法恢復。</p>
+<h2>4. 我們請求的權限及原因</h2>
+<p>iOS 會在某項功能首次需要時請求權限。你可以拒絕其中任何一項，仍能使用應用的其餘功能。</p>
+<p>權限　應用為何請求　拒絕後會發生什麼 相冊　將照片和影片導入保險柜，並讓你選擇檔案夾封面和音訊功能　你仍可使用相機和音訊功能 相機　將照片/影片直接拍攝進保險柜，並拍攝闖入者照片　應用內相機和闖入者抓拍不可用 麥克風　在應用內錄製語音備忘錄和音訊　應用內錄音不可用 本地網絡　運行臨時傳輸頁面，使同一 Wi-Fi 下的電腦可向應用發送檔案　Wi-Fi 傳輸不可用 Face ID / Touch ID　無需輸入密碼即可解鎖保險柜　你仍可用密碼解鎖 通知　顯示你已開啓的闖入警報　無闖入警報 App 跟蹤透明度　詢問應用是否可使用你的廣告標識符投放個性化廣告　你仍會看到廣告，但為非個性化廣告 Face ID 和 Touch ID 的匹配由 iOS 完成。應用只收到是/否的結果，永遠不會看到你的生物識別數據。</p>
+<p>在一種特定情況下，應用可能會請求位置訪問權限：iOS 會在某些相機流程中附帶位置權限提示。本應用不會收集、存儲或傳輸你的位置。你可以放心選擇&quot;不允許&quot;，所有功能仍可正常使用。</p>
+<h2>5. 第三方服務收集的數據</h2>
+<p>免費版由廣告和匯總使用統計支持。這些服務由 Google 運營，是從本應用接收數據的唯一第三方。</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>用途：了解哪些功能被使用、診斷崩潰並改進應用。</p>
+<p>涉及的數據：應用版本和構建號、裝置型號、操作系統版本、語言和地區、應用會話事件（例如：打開應用、導入檔案、顯示購買頁面）、假名化的應用實例標識符，以及粗略的裝置信號。</p>
+<p>不涉及：保險柜內容、你的檔案、你的密碼或你的姓名。</p>
+<p>政策：https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>用途：向尚未購買 SPV PRO 的用戶展示廣告。</p>
+<p>涉及的數據：裝置標識符（包括廣告標識符 / IDFA，僅在你允許跟蹤時）、IP 地址（Google 用於估算地區）、廣告交互事件和應用級診斷數據。</p>
+<p>個性化：如果你拒絕 App 跟蹤透明度提示，廣告將在不含廣告標識符的情況下投放。你可以隨時在 iOS 設置 → 隱私與安全性 → 跟蹤中更改。你也可以在 Google 帳號的 https://myadcenter.google.com 限制廣告個性化。</p>
+<p>政策：https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple 按其自身隱私政策處理 App Store 下載、付款、訂閱和崩潰報告。Apple 也可能向你展示應用的產品頁面和評分。參見 https://www.apple.com/legal/privacy/。</p>
+<h2>5.4 我們不做的事</h2>
+<p>我們不使用任何其他分析、歸因、熱力圖、A/B 測試或數據經紀 SDK。我們不會向廣告商出售、出租或分享個人訊息，也不會為單個用戶建立畫像。</p>
+<h2>6. 購買與訂閱</h2>
+<p>訂閱和一次性購買完全由 Apple 通過應用內購買處理。我們只收到：</p>
+<p>購買或訂閱處於有效狀態的確認訊息， 產品標識符（例如月度、年度或永久方案）， 來自 Apple 的匯總、非識別性收入報告。</p>
+<p>我們永遠不會收到你的姓名、電子郵件、賬單地址或卡號。在 iOS 設置 → 你的 Apple 帳號 → 訂閱中管理或取消訂閱。退款由 Apple 在 https://reportaproblem.apple.com 處理。</p>
+<h2>7. 你自己發起的備份與傳輸</h2>
+<p>你的保險柜不會備份給我們。當你選擇備份或傳輸時，數據會發送到你配置的目標位置，而不是我們：</p>
+<p>WebDAV 伺服器（例如 NAS、自建伺服器或提供 WebDAV 的雲盤）——檔案會發送到你輸入的地址和帳號。憑據保存在你裝置上的 iOS 鑰匙串中。</p>
+<p>阿里雲盤——如果你連線自己的阿里雲盤帳號，你選擇的檔案會發送到該帳號。</p>
+<p>iCloud / 裝置備份——如果你裝置上啓用了 iCloud 備份且包含本應用數據，Apple 會在你的 Apple 帳號下保存一份加密副本。你可以在 iOS 設置 → 你的 Apple 帳號 → iCloud → 管理帳號儲存空間中將其排除。</p>
+<p>本地 Wi-Fi 或 FTP 傳輸——傳輸頁面打開期間，同一網絡上的電腦可以讀取和寫入本應用。連線僅限你的本地網絡，關閉頁面後即停止。</p>
+<p>每個目標位置都受其自身隱私政策約束。你有責任選擇你信任的目標位置。</p>
+<h2>8. 數據保留多久</h2>
+<p>保險柜內容和設置：直到你在應用內刪除它們或刪除本應用。我們不持有任何副本。</p>
+<p>分析數據：由 Google 按我們 Firebase 項目的保留設置保存（目前事件數據為 14 個月）。</p>
+<p>廣告數據：由 Google 按其廣告政策保存。</p>
+<p>購買記錄：由 Apple 作為記錄商家保存。</p>
+<h2>9. 安全</h2>
+<p>保險柜內容存儲在應用的沙盒中，iOS 會將其與其他應用隔離，並通過 iOS 數據保護和你的裝置密碼加以保護。</p>
+<p>應用的訪問由你的密碼控制，並可選擇使用 Face ID 或 Touch ID。</p>
+<p>我們不運營任何存儲你內容的伺服器，因此不存在可被攻破的伺服器端副本。</p>
+<p>某些功能增加第二層保護：一個帶獨立密碼的獨立空間，以及解鎖失敗時拍攝的闖入者照片。</p>
+<p>沒有任何存儲方式是絕對安全的。如果有人知道你的裝置密碼，或持有一臺已解鎖的裝置，他們可能訪問你的內容。請保管好你的密碼，保持 iOS 更新，並開啓裝置密碼和較短的自動鎖定。</p>
+<h2>10. 你的隱私權利</h2>
+<p>取決於你所在的地區，你可能擁有訪問、更正、刪除、轉移或限制處理你的個人數據、反對處理以及撤回同意（例如個性化廣告）的權利。</p>
+<p>由於保險柜內容從不離開你的裝置，大多數請求可直接在應用內完成：</p>
+<p>訪問 / 轉移：使用應用的導出和備份功能。</p>
+<p>刪除：在應用內刪除項目，或刪除本應用以清除其存儲的一切。</p>
+<p>廣告選擇：在 iOS 設置中更改跟蹤權限，或使用 https://myadcenter.google.com。</p>
+<p>分析：如需請求刪除與應用實例關聯的分析數據，請給我們發郵件，我們會在技術可行的範圍內將請求轉交 Google。</p>
+<p>歐洲經濟區/英國（GDPR）：我們基於合法利益進行分析並提供非個性化廣告，基於你的同意提供個性化廣告及任何將數據發送出裝置的可選功能。你可以向當地監管機構投訴。</p>
+<p>加利福尼亞（CCPA/CPRA）：我們不會出於跨情境行為廣告之目的出售或分享個人訊息（按加州法律的定義），除非你在同意下啓用了個性化廣告。我們不會將敏感個人訊息用於提供應用之外的用途，也不會因你行使權利而歧視你。</p>
+<p>其他地區：在法律要求的範圍內，我們尊重任何司法管轄區居民的同等請求。</p>
+<h2>11. 兒童隱私</h2>
+<p>SPV 不面向 13 歲以下兒童（歐洲經濟區/英國為 16 歲以下）。我們不會故意收集兒童的個人訊息。本應用沒有帳號系統，因此我們無法識別用戶年齡。如果你認為某個兒童以某種方式使用了本應用，導致數據發送給我們的分析或廣告服務商，請聯繫我們，我們將採取合理措施，包括請求這些服務商刪除。</p>
+<h2>12. 跨境傳輸</h2>
+<p>我們不會將你的保險柜內容傳輸到任何地方。Firebase 和 AdMob 收集的數據由 Google 在包括美國在內的多個國家的伺服器上處理，遵循 Google 自身的保障措施（在需要時包括標準合同條款）。</p>
+<h2>13. 第三方鏈接</h2>
+<p>本應用及其 App Store 頁面可能鏈接到第三方網站（例如雲存儲服務商的幫助頁面）。我們不對這些網站的隱私做法負責。</p>
+<h2>14. 本政策的變更</h2>
+<p>如果我們改變應用處理數據的方式，我們會更新本頁面並更改頂部日期。重大變更將在應用的版本說明中註明。更新後繼續使用本應用即表示你接受更新後的政策。</p>
+<h2>15. 聯繫我們</h2>
+<p>有關隱私的問題、請求或投訴：</p>
+<p>我們將在 7 天內回復。如果你在歐洲經濟區/英國且對我們的回覆不滿意，你可以向當地數據保護機構投訴。</p>
+<p>本政策力求通俗易懂，而非晦澀難懂。如有任何不清楚之處，請詢問我們。</p>
+</div>
+<div class="doc" data-lang="zh-HK" data-title="隱私政策" hidden>
+<div class="meta-block"><div class="meta">應用：SPV – 私密照片保險柜（iOS）</div><div class="meta">開發者：個人獨立開發者（下稱&quot;我們&quot;）</div><div class="meta">最後更新：2026 年 12 月 12 日</div><div class="meta">生效日期：2026 年 12 月 12 日</div></div><h1>隱私政策</h1>
+<h2>1. 簡述</h2>
+<p>本應用沒有帳號，也無需註冊。我們不會為你的內容運行任何伺服器。</p>
+<p>你的照片、影片、錄音和檔案都保存在你的裝置上。我們永遠不會接收它們，也無法訪問它們。</p>
+<p>我們不會出售你的個人訊息。</p>
+<p>本應用使用 Google Firebase Analytics（使用統計）和 Google AdMob（免費版中的廣告）。這些服務可能會收集裝置和使用數據，詳見第 5 節。</p>
+<p>購買由 Apple 處理。我們看不到你的銀行卡訊息。</p>
+<p>備份只會在你主動發起時進行，且發送到你自行控制的存儲服務（見第 7 節）。</p>
+<h2>2. 我們是誰</h2>
+<p>SPV 由個人開發者（而非公司）開發和發布。因此，不存在公司伺服器、用戶數據庫或存儲保險柜內容的後端。</p>
+<p>如有任何隱私相關問題、請求或投訴，請透過應用程式內的意見回饋入口與我們聯繫。我們力爭在 7 天內回復。</p>
+<p>本政策適用於 SPV iOS 應用及 App Store 產品頁面，不適用於你選擇連線的任何第三方服務（見第 7 節），這些服務各有其自身的政策。</p>
+<h2>3. 保存在你裝置上的訊息</h2>
+<p>以下內容僅在你的裝置上的應用私有存儲中創建和保存：</p>
+<p>你導入、拍攝或錄製的照片、影片、音訊檔案和文檔。</p>
+<p>你移入第二空間的檔案（由第二個密碼開啓的獨立空間）。</p>
+<p>多次解鎖失敗後自動拍攝的闖入者照片。</p>
+<p>你的密碼、鎖定方式和應用設置（主題、圖標選擇、排序順序）。</p>
+<p>有關解鎖嘗試的本地日誌，用於向你顯示闖入記錄。</p>
+<p>以上任何內容我們都不會接收。保險柜內容不會上傳給我們，沒有遠程副本，我們也無法讀取、恢復或解密它們。如果你刪除本應用，這些數據將隨之刪除，我們無法恢復。</p>
+<h2>4. 我們請求的權限及原因</h2>
+<p>iOS 會在某項功能首次需要時請求權限。你可以拒絕其中任何一項，仍能使用應用的其餘功能。</p>
+<p>權限　應用為何請求　拒絕後會發生什麼 相冊　將照片和影片導入保險柜，並讓你選擇檔案夾封面和音訊功能　你仍可使用相機和音訊功能 相機　將照片/影片直接拍攝進保險柜，並拍攝闖入者照片　應用內相機和闖入者抓拍不可用 麥克風　在應用內錄製語音備忘錄和音訊　應用內錄音不可用 本地網絡　運行臨時傳輸頁面，使同一 Wi-Fi 下的電腦可向應用發送檔案　Wi-Fi 傳輸不可用 Face ID / Touch ID　無需輸入密碼即可解鎖保險柜　你仍可用密碼解鎖 通知　顯示你已開啓的闖入警報　無闖入警報 App 跟蹤透明度　詢問應用是否可使用你的廣告標識符投放個性化廣告　你仍會看到廣告，但為非個性化廣告 Face ID 和 Touch ID 的匹配由 iOS 完成。應用只收到是/否的結果，永遠不會看到你的生物識別數據。</p>
+<p>在一種特定情況下，應用可能會請求位置訪問權限：iOS 會在某些相機流程中附帶位置權限提示。本應用不會收集、存儲或傳輸你的位置。你可以放心選擇&quot;不允許&quot;，所有功能仍可正常使用。</p>
+<h2>5. 第三方服務收集的數據</h2>
+<p>免費版由廣告和匯總使用統計支持。這些服務由 Google 運營，是從本應用接收數據的唯一第三方。</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>用途：了解哪些功能被使用、診斷崩潰並改進應用。</p>
+<p>涉及的數據：應用版本和構建號、裝置型號、操作系統版本、語言和地區、應用會話事件（例如：打開應用、導入檔案、顯示購買頁面）、假名化的應用實例標識符，以及粗略的裝置信號。</p>
+<p>不涉及：保險柜內容、你的檔案、你的密碼或你的姓名。</p>
+<p>政策：https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>用途：向尚未購買 SPV PRO 的用戶展示廣告。</p>
+<p>涉及的數據：裝置標識符（包括廣告標識符 / IDFA，僅在你允許跟蹤時）、IP 地址（Google 用於估算地區）、廣告交互事件和應用級診斷數據。</p>
+<p>個性化：如果你拒絕 App 跟蹤透明度提示，廣告將在不含廣告標識符的情況下投放。你可以隨時在 iOS 設置 → 隱私與安全性 → 跟蹤中更改。你也可以在 Google 帳號的 https://myadcenter.google.com 限制廣告個性化。</p>
+<p>政策：https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple 按其自身隱私政策處理 App Store 下載、付款、訂閱和崩潰報告。Apple 也可能向你展示應用的產品頁面和評分。參見 https://www.apple.com/legal/privacy/。</p>
+<h2>5.4 我們不做的事</h2>
+<p>我們不使用任何其他分析、歸因、熱力圖、A/B 測試或數據經紀 SDK。我們不會向廣告商出售、出租或分享個人訊息，也不會為單個用戶建立畫像。</p>
+<h2>6. 購買與訂閱</h2>
+<p>訂閱和一次性購買完全由 Apple 通過應用內購買處理。我們只收到：</p>
+<p>購買或訂閱處於有效狀態的確認訊息， 產品標識符（例如月度、年度或永久方案）， 來自 Apple 的匯總、非識別性收入報告。</p>
+<p>我們永遠不會收到你的姓名、電子郵件、賬單地址或卡號。在 iOS 設置 → 你的 Apple 帳號 → 訂閱中管理或取消訂閱。退款由 Apple 在 https://reportaproblem.apple.com 處理。</p>
+<h2>7. 你自己發起的備份與傳輸</h2>
+<p>你的保險柜不會備份給我們。當你選擇備份或傳輸時，數據會發送到你配置的目標位置，而不是我們：</p>
+<p>WebDAV 伺服器（例如 NAS、自建伺服器或提供 WebDAV 的雲盤）——檔案會發送到你輸入的地址和帳號。憑據保存在你裝置上的 iOS 鑰匙串中。</p>
+<p>阿里雲盤——如果你連線自己的阿里雲盤帳號，你選擇的檔案會發送到該帳號。</p>
+<p>iCloud / 裝置備份——如果你裝置上啓用了 iCloud 備份且包含本應用數據，Apple 會在你的 Apple 帳號下保存一份加密副本。你可以在 iOS 設置 → 你的 Apple 帳號 → iCloud → 管理帳號儲存空間中將其排除。</p>
+<p>本地 Wi-Fi 或 FTP 傳輸——傳輸頁面打開期間，同一網絡上的電腦可以讀取和寫入本應用。連線僅限你的本地網絡，關閉頁面後即停止。</p>
+<p>每個目標位置都受其自身隱私政策約束。你有責任選擇你信任的目標位置。</p>
+<h2>8. 數據保留多久</h2>
+<p>保險柜內容和設置：直到你在應用內刪除它們或刪除本應用。我們不持有任何副本。</p>
+<p>分析數據：由 Google 按我們 Firebase 項目的保留設置保存（目前事件數據為 14 個月）。</p>
+<p>廣告數據：由 Google 按其廣告政策保存。</p>
+<p>購買記錄：由 Apple 作為記錄商家保存。</p>
+<h2>9. 安全</h2>
+<p>保險柜內容存儲在應用的沙盒中，iOS 會將其與其他應用隔離，並通過 iOS 數據保護和你的裝置密碼加以保護。</p>
+<p>應用的訪問由你的密碼控制，並可選擇使用 Face ID 或 Touch ID。</p>
+<p>我們不運營任何存儲你內容的伺服器，因此不存在可被攻破的伺服器端副本。</p>
+<p>某些功能增加第二層保護：一個帶獨立密碼的獨立空間，以及解鎖失敗時拍攝的闖入者照片。</p>
+<p>沒有任何存儲方式是絕對安全的。如果有人知道你的裝置密碼，或持有一臺已解鎖的裝置，他們可能訪問你的內容。請保管好你的密碼，保持 iOS 更新，並開啓裝置密碼和較短的自動鎖定。</p>
+<h2>10. 你的隱私權利</h2>
+<p>取決於你所在的地區，你可能擁有訪問、更正、刪除、轉移或限制處理你的個人數據、反對處理以及撤回同意（例如個性化廣告）的權利。</p>
+<p>由於保險柜內容從不離開你的裝置，大多數請求可直接在應用內完成：</p>
+<p>訪問 / 轉移：使用應用的導出和備份功能。</p>
+<p>刪除：在應用內刪除項目，或刪除本應用以清除其存儲的一切。</p>
+<p>廣告選擇：在 iOS 設置中更改跟蹤權限，或使用 https://myadcenter.google.com。</p>
+<p>分析：如需請求刪除與應用實例關聯的分析數據，請給我們發郵件，我們會在技術可行的範圍內將請求轉交 Google。</p>
+<p>歐洲經濟區/英國（GDPR）：我們基於合法利益進行分析並提供非個性化廣告，基於你的同意提供個性化廣告及任何將數據發送出裝置的可選功能。你可以向當地監管機構投訴。</p>
+<p>加利福尼亞（CCPA/CPRA）：我們不會出於跨情境行為廣告之目的出售或分享個人訊息（按加州法律的定義），除非你在同意下啓用了個性化廣告。我們不會將敏感個人訊息用於提供應用之外的用途，也不會因你行使權利而歧視你。</p>
+<p>其他地區：在法律要求的範圍內，我們尊重任何司法管轄區居民的同等請求。</p>
+<h2>11. 兒童隱私</h2>
+<p>SPV 不面向 13 歲以下兒童（歐洲經濟區/英國為 16 歲以下）。我們不會故意收集兒童的個人訊息。本應用沒有帳號系統，因此我們無法識別用戶年齡。如果你認為某個兒童以某種方式使用了本應用，導致數據發送給我們的分析或廣告服務商，請聯繫我們，我們將採取合理措施，包括請求這些服務商刪除。</p>
+<h2>12. 跨境傳輸</h2>
+<p>我們不會將你的保險柜內容傳輸到任何地方。Firebase 和 AdMob 收集的數據由 Google 在包括美國在內的多個國家的伺服器上處理，遵循 Google 自身的保障措施（在需要時包括標準合同條款）。</p>
+<h2>13. 第三方鏈接</h2>
+<p>本應用及其 App Store 頁面可能鏈接到第三方網站（例如雲存儲服務商的幫助頁面）。我們不對這些網站的隱私做法負責。</p>
+<h2>14. 本政策的變更</h2>
+<p>如果我們改變應用處理數據的方式，我們會更新本頁面並更改頂部日期。重大變更將在應用的版本說明中註明。更新後繼續使用本應用即表示你接受更新後的政策。</p>
+<h2>15. 聯繫我們</h2>
+<p>有關隱私的問題、請求或投訴：</p>
+<p>我們將在 7 天內回復。如果你在歐洲經濟區/英國且對我們的回覆不滿意，你可以向當地數據保護機構投訴。</p>
+<p>本政策力求通俗易懂，而非晦澀難懂。如有任何不清楚之處，請詢問我們。</p>
+</div>
+<div class="doc" data-lang="ja" data-title="プライバシーポリシー" hidden>
+<div class="meta-block"><div class="meta">アプリ：SPV – プライベートフォト金庫（iOS）</div><div class="meta">開発者：個人の独立開発者（以下「当方」）</div><div class="meta">最終更新：2026年12月12日</div><div class="meta">発効日：2026年12月12日</div></div><h1>プライバシーポリシー</h1>
+<h2>1. 概要</h2>
+<p>本アプリにはアカウントも登録もありません。当方はあなたのコンテンツを保存するサーバーを運用していません。</p>
+<p>あなたの写真、動画、音声録音、ファイルはすべてお使いのデバイスに保存されます。当方はこれらを一切受け取らず、アクセスすることもできません。</p>
+<p>当方はあなたの個人情報を販売しません。</p>
+<p>本アプリは Google Firebase Analytics（利用統計）と Google AdMob（無料版の広告）を使用します。これらのサービスは第5節で説明するように、デバイスおよび利用データを収集する場合があります。</p>
+<p>購入は Apple が処理します。当方はあなたのカード情報を目にすることはありません。</p>
+<p>バックアップはあなたが開始したときのみ行われ、あなたが管理するストレージサービスに送信されます（第7節参照）。</p>
+<h2>2. 当方について</h2>
+<p>SPV は企業ではなく、個人の開発者によって開発・公開されています。そのため、企業サーバー、ユーザーデータベース、金庫のコンテンツを保存するバックエンドは存在しません。</p>
+<p>プライバシーに関するご質問、ご要望、ご苦情は、アプリ内のお問い合わせからご連絡ください。7日以内に返信するよう努めています。</p>
+<p>本ポリシーは SPV iOS アプリと App Store の製品ページに適用されます。あなたが接続を選択したサードパーティサービス（第7節）には適用されず、それぞれ独自のポリシーがあります。</p>
+<h2>3. デバイスに保存される情報</h2>
+<p>以下はお使いのデバイス内のアプリ専用ストレージにのみ作成・保存されます：</p>
+<p>インポート、撮影、録画した写真、動画、音声ファイル、ドキュメント。</p>
+<p>第2の空間（2つ目のパスコードで開く独立した空間）に移動したファイル。</p>
+<p>繰り返し解除に失敗した後に自動撮影される侵入者写真。</p>
+<p>あなたのパスコード、ロック方式、アプリ設定（テーマ、アイコン選択、並び順）。</p>
+<p>解除試行に関するローカルログ。侵入履歴を表示するために必要です。</p>
+<p>当方は上記のいずれも受け取りません。金庫のコンテンツが当方にアップロードされることはなく、リモートコピーも存在せず、当方が読み取り、復元、復号する手段もありません。アプリを削除すると、このデータは削除され、当方が復元することはできません。</p>
+<h2>4. 当方が求める権限とその理由</h2>
+<p>iOS は機能が初めて必要になったときに権限を求めます。いずれかを拒否しても、アプリの他の機能は引き続き使用できます。</p>
+<p>権限　アプリが求める理由　拒否した場合 写真ライブラリ　写真や動画を金庫にインポートし、フォルダーのカバーや音声機能を選択するため　カメラと音声機能は引き続き使用できます カメラ　写真や動画を直接金庫に撮影し、侵入者写真を撮るため　アプリ内カメラと侵入者撮影は利用できません マイク　アプリ内で音声メモや音声を録音するため　アプリ内録音は利用できません ローカルネットワーク　同じ Wi-Fi のコンピューターからアプリにファイルを送信できる一時転送ページを実行するため　Wi-Fi 転送は利用できません Face ID / Touch ID　パスコードを入力せずに金庫を解除するため　パスコードで解除できます 通知　有効にした侵入アラートを表示するため　侵入アラートは表示されません App トラッキングの透明性　パーソナライズ広告のために広告識別子を使用してもよいか尋ねるため　広告は表示されますが、非パーソナライズ広告になります Face ID と Touch ID の照合は iOS が行います。アプリは yes/no の結果のみを受け取り、生体データを目にすることはありません。</p>
+<p>特定のケースで、アプリが位置情報アクセスを求める場合があります。iOS が一部のカメラ操作に位置情報の許可プロンプトを付けるためです。本アプリは位置情報を収集、保存、送信しません。「許可しない」を選択してもすべての機能が動作し続けます。</p>
+<h2>5. サードパーティサービスが収集するデータ</h2>
+<p>無料版は広告と集約された利用統計によって支えられています。これらのサービスは Google が運営し、アプリからデータを受け取る唯一の相手です。</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>目的：どの機能が使われているか把握し、クラッシュを診断し、アプリを改善すること。</p>
+<p>対象データ：アプリのバージョンとビルド、デバイスモデル、OS バージョン、言語と地域、アプリのセッションイベント（例：アプリを開く、ファイルをインポート、購入画面を表示）、仮名化されたアプリインスタンス識別子、大まかなデバイス信号。</p>
+<p>対象外：金庫のコンテンツ、あなたのファイル、パスコード、氏名。</p>
+<p>ポリシー：https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>目的：SPV PRO を購入していないユーザーに広告を表示すること。</p>
+<p>対象データ：デバイス識別子（トラッキングを許可した場合のみ広告識別子 / IDFA を含む）、IP アドレス（Google が地域の推定に使用）、広告インタラクションイベント、アプリレベルの診断データ。</p>
+<p>パーソナライズ：App トラッキングの透明性のプロンプトを拒否した場合、広告識別子なしで広告が配信されます。iOS の設定 → プライバシーとセキュリティ → トラッキングでいつでも変更できます。Google アカウントの https://myadcenter.google.com で広告のパーソナライズを制限することもできます。</p>
+<p>ポリシー：https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple は独自のプライバシーポリシーに従って App Store のダウンロード、支払い、サブスクリプション、クラッシュレポートを処理します。Apple がアプリの製品ページや評価を表示する場合もあります。https://www.apple.com/legal/privacy/ を参照してください。</p>
+<h2>5.4 当方が行わないこと</h2>
+<p>当方は他の分析、アトリビューション、ヒートマップ、A/B テスト、データブローカーの SDK を一切使用しません。個人情報を自社の広告主に販売、貸与、共有することも、個人ユーザーのプロファイルを作成することもありません。</p>
+<h2>6. 購入とサブスクリプション</h2>
+<p>サブスクリプションと一度きりの購入は、すべて Apple がアプリ内購入を通じて処理します。当方が受け取るのは以下のみです：</p>
+<p>購入またはサブスクリプションが有効であるという確認、 製品識別子（例：月額、年額、永久プラン）、 Apple からの集約された非識別の収益レポート。</p>
+<p>当方はあなたの氏名、メールアドレス、請求先住所、カード番号を一切受け取りません。iOS の設定 → Apple アカウント → サブスクリプションで管理・解約できます。返金は Apple が https://reportaproblem.apple.com で処理します。</p>
+<h2>7. あなたが開始するバックアップと転送</h2>
+<p>あなたの金庫は当方にバックアップされません。バックアップまたは転送を選択すると、データは当方ではなく、あなたが設定した宛先に送信されます：</p>
+<p>WebDAV サーバー（NAS、セルフホストサーバー、WebDAV を提供するクラウドドライブなど）— ファイルは入力したアドレスとアカウントに送信されます。認証情報はデバイスの iOS キーチェーンに保存されます。</p>
+<p>Aliyun Drive — 自分の Aliyun Drive アカウントを接続した場合、選択したファイルはそのアカウントに送信されます。</p>
+<p>iCloud / デバイスのバックアップ — デバイスで iCloud バックアップが有効で、アプリのデータが含まれる場合、Apple が Apple アカウントの下に暗号化されたコピーを保存します。iOS の設定 → Apple アカウント → iCloud → ストレージの管理で、アプリを iCloud バックアップから除外できます。</p>
+<p>ローカル Wi-Fi または FTP 転送 — 転送ページが開いている間、同じネットワーク上のコンピューターがアプリの読み書きができます。接続はローカルネットワークに限定され、ページを閉じると停止します。</p>
+<p>各宛先はそれぞれのプライバシーポリシーに従います。信頼できる宛先を選択する責任はあなたにあります。</p>
+<h2>8. データの保存期間</h2>
+<p>金庫のコンテンツと設定：アプリ内またはアプリ自体を削除するまで。当方はコピーを保持しません。</p>
+<p>分析データ：Firebase プロジェクトの保持設定に従って Google が保存します（現在イベントデータは14か月）。</p>
+<p>広告データ：Google がその広告ポリシーに従って保存します。</p>
+<p>購入記録：Apple が販売事業者として保持します。</p>
+<h2>9. セキュリティ</h2>
+<p>金庫のコンテンツはアプリのサンドボックス内に保存され、iOS が他のアプリから隔離し、iOS データ保護とデバイスのパスコードで保護します。</p>
+<p>アプリへのアクセスはパスコード、およびオプションで Face ID または Touch ID により制御されます。</p>
+<p>当方はコンテンツを保存するサーバーを運用していないため、侵害されるサーバー側のコピーは存在しません。</p>
+<p>一部の機能は第2の保護層を追加します：独自のパスコードを持つ別空間と、解除失敗時に撮影される侵入者写真。</p>
+<p>保存方法が完全に安全であることはありません。誰かがデバイスのパスコードを知っていたり、ロック解除済みのデバイスを持っていたりすると、コンテンツにアクセスできる可能性があります。パスコードを秘密に保ち、iOS を最新に保ち、短い自動ロックでデバイスのパスコードを有効にしてください。</p>
+<h2>10. あなたのプライバシー権利</h2>
+<p>居住地域によっては、個人データへのアクセス、訂正、削除、移転、処理制限、処理への異議申し立て、同意の撤回（例：パーソナライズ広告）の権利がある場合があります。</p>
+<p>金庫のコンテンツはデバイスを離れないため、ほとんどのご要望はアプリ内で直接対応できます：</p>
+<p>アクセス / 移転：アプリのエクスポートとバックアップ機能を使用してください。</p>
+<p>削除：アプリ内で項目を削除するか、アプリを削除して保存内容をすべて除去してください。</p>
+<p>広告の選択：iOS 設定でトラッキング権限を変更するか、https://myadcenter.google.com を使用してください。</p>
+<p>分析：アプリインスタンスに関連する分析データの削除を求める場合は、当方にメールしてください。技術的に可能な範囲で Google に転送します。</p>
+<p>EEA/英国（GDPR）：当方は分析と非パーソナライズ広告の提供に正当な利益を、パーソナライズ広告とデバイス外へデータを送信する任意機能にあなたの同意を依存しています。各地の監督機関に苦情を申し立てることができます。</p>
+<p>カリフォルニア（CCPA/CPRA）：カリフォルニア法の定義に基づき、文脈をまたぐ行動広告のために個人情報を販売・共有することはありません（あなたの同意でパーソナライズ広告が有効な場合を除く）。アプリの提供以外の目的で機微な個人情報を使用・開示することはなく、権利行使を理由に差別することもありません。</p>
+<p>その他の地域：適用法が求める範囲で、あらゆる管轄区域の居住者からの同等のご要望に応じます。</p>
+<h2>11. 子どものプライバシー</h2>
+<p>SPV は13歳未満（EEA/英国では16歳未満）の子どもを対象としていません。当方は子どもから意図的に個人情報を収集しません。本アプリにはアカウントシステムがないため、ユーザーの年齢を特定できません。子どもがアプリを使用して分析・広告提供者にデータを送信したと思われる場合は、当方にお問い合わせください。当方は当該提供者への削除要請を含む合理的な措置を講じます。</p>
+<h2>12. 国際移転</h2>
+<p>当方は金庫のコンテンツをどこにも移転しません。Firebase と AdMob が収集したデータは、米国を含む複数の国にある Google のサーバーで、Google 独自の保護措置（必要な場合は標準契約条項を含む）の下で処理されます。</p>
+<h2>13. サードパーティのリンク</h2>
+<p>本アプリとその App Store ページは、サードパーティのサイト（例：クラウドストレージ提供者のヘルプページ）にリンクする場合があります。当方はこれらのサイトのプライバシー慣行について責任を負いません。</p>
+<h2>14. 本ポリシーの変更</h2>
+<p>アプリのデータ処理方法を変更した場合、当方は本ページを更新し、上部の日付を変更します。重大な変更はアプリのリリースノートに記載されます。更新後にアプリを使い続けることは、更新されたポリシーに同意したものとみなされます。</p>
+<h2>15. お問い合わせ</h2>
+<p>プライバシーに関するご質問、ご要望、ご苦情：</p>
+<p>7日以内に返信します。EEA/英国にいて返信に満足いただけない場合は、各地のデータ保護機関に苦情を申し立てることができます。</p>
+<p>本ポリシーは読んで理解してもらうために書かれており、隠れるためのものではありません。不明な点があれば、お気軽にお尋ねください。</p>
+</div>
+<div class="doc" data-lang="ko" data-title="개인정보 처리방침" hidden>
+<div class="meta-block"><div class="meta">앱: SPV – 프라이빗 사진 금고 (iOS)</div><div class="meta">개발자: 개인 독립 개발자 (이하 &quot;당사&quot;)</div><div class="meta">최종 업데이트: 2026년 12월 12일</div><div class="meta">시행일: 2026년 12월 12일</div></div><h1>개인정보 처리방침</h1>
+<h2>1. 요약</h2>
+<p>본 앱에는 계정도 가입도 없습니다. 당사는 사용자의 콘텐츠를 저장하는 서버를 운영하지 않습니다.</p>
+<p>사진, 동영상, 음성 녹음 및 파일은 모두 사용자의 기기에 저장됩니다. 당사는 이를 절대 수신하지 않으며 접근할 수도 없습니다.</p>
+<p>당사는 사용자의 개인정보를 판매하지 않습니다.</p>
+<p>본 앱은 Google Firebase Analytics(사용 통계)와 Google AdMob(무료 버전의 광고)를 사용합니다. 이러한 서비스는 제5절에 설명된 대로 기기 및 사용 데이터를 수집할 수 있습니다.</p>
+<p>구매는 Apple이 처리합니다. 당사는 사용자의 카드 정보를 볼 수 없습니다.</p>
+<p>백업은 사용자가 직접 시작할 때만 이루어지며, 사용자가 관리하는 저장 서비스로 전송됩니다(제7절 참조).</p>
+<h2>2. 당사 소개</h2>
+<p>SPV는 기업이 아닌 개인 개발자가 개발 및 배포합니다. 따라서 기업 서버, 사용자 데이터베이스 또는 금고 콘텐츠를 저장하는 백엔드가 없습니다.</p>
+<p>개인정보 관련 질문, 요청 또는 불만은 앱 내 문의 창구를 통해 연락해 주세요. 7일 이내에 답변드리고자 합니다.</p>
+<p>본 방침은 SPV iOS 앱과 App Store 제품 페이지에 적용됩니다. 사용자가 연결을 선택한 타사 서비스(제7절)에는 적용되지 않으며, 각각 자체 방침이 있습니다.</p>
+<h2>3. 기기에 저장되는 정보</h2>
+<p>다음은 사용자의 기기 내 앱 전용 저장소에만 생성 및 저장됩니다:</p>
+<p>가져오거나 촬영 또는 녹화한 사진, 동영상, 오디오 파일 및 문서.</p>
+<p>두 번째 공간(두 번째 비밀번호로 열리는 별도 공간)으로 이동한 파일.</p>
+<p>반복된 잠금 해제 실패 후 자동으로 촬영되는 침입자 사진.</p>
+<p>비밀번호, 잠금 방식 및 앱 설정(테마, 아이콘 선택, 정렬 순서).</p>
+<p>잠금 시도에 관한 로컬 로그. 침입 기록을 표시하는 데 필요합니다.</p>
+<p>당사는 위의 어떤 정보도 수신하지 않습니다. 금고 콘텐츠가 당사로 업로드되지 않으며, 원격 사본도 없고, 당사가 읽거나 복원 또는 복호화할 방법도 없습니다. 앱을 삭제하면 이 데이터도 삭제되며 당사가 복구할 수 없습니다.</p>
+<h2>4. 당사가 요청하는 권한과 그 이유</h2>
+<p>iOS는 기능이 처음 필요할 때 권한을 요청합니다. 어떤 권한이든 거부해도 앱의 나머지 기능은 계속 사용할 수 있습니다.</p>
+<p>권한　앱이 요청하는 이유　거부 시 사진 라이브러리　사진과 동영상을 금고로 가져오고 폴더 커버 및 오디오 기능을 선택하게 하려고　카메라와 오디오 기능은 계속 사용할 수 있습니다 카메라　사진/동영상을 직접 금고에 촬영하고 침입자 사진을 찍으려고　앱 내 카메라와 침입자 촬영을 사용할 수 없습니다 마이크　앱 내에서 음성 메모와 오디오를 녹음하려고　앱 내 녹음을 사용할 수 없습니다 로컬 네트워크　같은 Wi-Fi의 컴퓨터가 앱에 파일을 보낼 수 있는 임시 전송 페이지를 실행하려고　Wi-Fi 전송을 사용할 수 없습니다 Face ID / Touch ID　비밀번호를 입력하지 않고 금고를 잠금 해제하려고　비밀번호로 잠금 해제할 수 있습니다 알림　사용자가 활성화한 침입 알림을 표시하려고　침입 알림이 표시되지 않습니다 앱 추적 투명성　맞춤 광고를 위해 광고 식별자를 사용해도 되는지 묻기 위해　광고는 계속 표시되지만 비맞춤 광고로 표시됩니다 Face ID 및 Touch ID 일치는 iOS가 수행합니다. 앱은 예/아니오 결과만 받으며 생체 데이터는 절대 보지 않습니다.</p>
+<p>특정한 경우 앱이 위치 접근을 요청할 수 있습니다. iOS가 일부 카메라 흐름에 위치 권한 프롬프트를 첨부하기 때문입니다. 본 앱은 위치를 수집, 저장 또는 전송하지 않습니다. &quot;허용 안 함&quot;을 안전하게 선택해도 모든 기능이 계속 작동합니다.</p>
+<h2>5. 타사 서비스가 수집하는 데이터</h2>
+<p>무료 버전은 광고와 집계된 사용 통계로 운영됩니다. 이러한 서비스는 Google이 운영하며 앱에서 데이터를 받는 유일한 당사자입니다.</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>목적: 어떤 기능이 사용되는지 파악하고, 충돌을 진단하며, 앱을 개선합니다.</p>
+<p>관련 데이터: 앱 버전과 빌드, 기기 모델, 운영 체제 버전, 언어와 지역, 앱 세션 이벤트(예: 앱 열기, 파일 가져오기, 구매 화면 표시), 가명화된 앱 인스턴스 식별자, 대략적인 기기 신호.</p>
+<p>관련 없음: 금고 콘텐츠, 파일, 비밀번호 또는 이름.</p>
+<p>정책: https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>목적: SPV PRO를 구매하지 않은 사용자에게 광고를 표시합니다.</p>
+<p>관련 데이터: 기기 식별자(추적을 허용한 경우에만 광고 식별자 / IDFA 포함), IP 주소(Google이 지역 추정에 사용), 광고 상호작용 이벤트 및 앱 수준 진단 데이터.</p>
+<p>개인화: 앱 추적 투명성 프롬프트를 거부하면 광고 식별자 없이 광고가 제공됩니다. iOS 설정 → 개인정보 및 보안 → 추적에서 언제든 변경할 수 있습니다. Google 계정의 https://myadcenter.google.com에서 광고 개인화를 제한할 수도 있습니다.</p>
+<p>정책: https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple은 자사의 개인정보 처리방침에 따라 App Store 다운로드, 결제, 구독 및 충돌 보고를 처리합니다. Apple이 앱의 제품 페이지와 평가를 표시할 수도 있습니다. https://www.apple.com/legal/privacy/를 참조하세요.</p>
+<h2>5.4 당사가 하지 않는 일</h2>
+<p>당사는 다른 분석, 어트리뷰션, 히트맵, A/B 테스트 또는 데이터 브로커 SDK를 사용하지 않습니다. 개인정보를 자사 광고주에게 판매, 대여 또는 공유하지 않으며, 개별 사용자 프로필을 만들지도 않습니다.</p>
+<h2>6. 구매 및 구독</h2>
+<p>구독과 일회성 구매는 전적으로 Apple이 인앱 구매를 통해 처리합니다. 당사가 받는 것은 다음뿐입니다:</p>
+<p>구매 또는 구독이 유효하다는 확인, 제품 식별자(예: 월간, 연간 또는 평생 플랜), Apple의 집계된 비식별 수익 보고서.</p>
+<p>당사는 이름, 이메일, 청구 주소 또는 카드 번호를 절대 받지 않습니다. iOS 설정 → Apple 계정 → 구독에서 관리하거나 취소할 수 있습니다. 환불은 Apple이 https://reportaproblem.apple.com에서 처리합니다.</p>
+<h2>7. 사용자가 직접 시작하는 백업 및 전송</h2>
+<p>금고는 당사에 백업되지 않습니다. 백업 또는 전송을 선택하면 데이터는 당사가 아닌 사용자가 구성한 목적지로 전송됩니다:</p>
+<p>WebDAV 서버(NAS, 자체 호스팅 서버 또는 WebDAV를 제공하는 클라우드 드라이브 등) — 파일은 입력한 주소와 계정으로 전송됩니다. 자격 증명은 기기의 iOS 키체인에 저장됩니다.</p>
+<p>Aliyun Drive — 사용자가 자신의 Aliyun Drive 계정을 연결하면 선택한 파일이 해당 계정으로 전송됩니다.</p>
+<p>iCloud / 기기 백업 — 기기에서 iCloud 백업이 활성화되어 있고 앱 데이터가 포함된 경우 Apple이 Apple 계정 아래에 암호화된 사본을 저장합니다. iOS 설정 → Apple 계정 → iCloud → 저장 공간 관리에서 앱을 iCloud 백업에서 제외할 수 있습니다.</p>
+<p>로컬 Wi-Fi 또는 FTP 전송 — 전송 페이지가 열려 있는 동안 같은 네트워크의 컴퓨터가 앱을 읽고 쓸 수 있습니다. 연결은 로컬 네트워크로 제한되며 페이지를 닫으면 중지됩니다.</p>
+<p>각 목적지는 자체 개인정보 처리방침의 적용을 받습니다. 신뢰할 수 있는 목적지를 선택할 책임은 사용자에게 있습니다.</p>
+<h2>8. 데이터 보관 기간</h2>
+<p>금고 콘텐츠 및 설정: 앱에서 또는 앱 자체를 삭제할 때까지. 당사는 사본을 보관하지 않습니다.</p>
+<p>분석 데이터: Firebase 프로젝트의 보관 설정에 따라 Google이 보관합니다(현재 이벤트 데이터 14개월).</p>
+<p>광고 데이터: Google이 자사 광고 정책에 따라 보관합니다.</p>
+<p>구매 기록: Apple이 판매자로 보관합니다.</p>
+<h2>9. 보안</h2>
+<p>금고 콘텐츠는 앱의 샌드박스에 저장되며, iOS가 다른 앱과 격리하고 iOS 데이터 보호 및 기기 비밀번호로 보호합니다.</p>
+<p>앱 접근은 비밀번호, 그리고 선택적으로 Face ID 또는 Touch ID로 제어됩니다.</p>
+<p>당사는 콘텐츠를 저장하는 서버를 운영하지 않으므로 유출될 서버 측 사본이 없습니다.</p>
+<p>일부 기능은 두 번째 보호 계층을 추가합니다: 자체 비밀번호가 있는 별도 공간과 잠금 해제 실패 시 촬영되는 침입자 사진.</p>
+<p>어떤 저장 방식도 완벽하게 안전하지는 않습니다. 누군가 기기 비밀번호를 알거나 잠금 해제된 기기를 가지고 있으면 콘텐츠에 접근할 수 있습니다. 비밀번호를 비밀로 유지하고, iOS를 최신 상태로 유지하며, 짧은 자동 잠금과 함께 기기 비밀번호를 켜 두세요.</p>
+<h2>10. 개인정보 권리</h2>
+<p>거주지에 따라 개인 데이터에 대한 접근, 정정, 삭제, 이전 또는 처리 제한, 처리에 대한 이의 제기, 동의 철회(예: 맞춤 광고) 권리가 있을 수 있습니다.</p>
+<p>금고 콘텐츠는 기기를 떠나지 않으므로 대부분의 요청은 앱에서 직접 처리됩니다:</p>
+<p>접근 / 이전: 앱의 내보내기 및 백업 기능을 사용하세요.</p>
+<p>삭제: 앱에서 항목을 삭제하거나 앱을 삭제하여 저장된 모든 것을 제거하세요.</p>
+<p>광고 선택: iOS 설정에서 추적 권한을 변경하거나 https://myadcenter.google.com을 사용하세요.</p>
+<p>분석: 앱 인스턴스와 관련된 분석 데이터 삭제를 요청하려면 당사에 이메일을 보내주세요. 기술적으로 가능한 범위에서 Google에 전달하겠습니다.</p>
+<p>EEA/영국(GDPR): 당사는 분석 및 비맞춤 광고 제공에 정당한 이익을, 맞춤 광고 및 기기 외부로 데이터를 보내는 선택적 기능에 사용자의 동의를 근거로 합니다. 현지 감독 기관에 불만을 제기할 수 있습니다.</p>
+<p>캘리포니아(CCPA/CPRA): 캘리포니아 법의 정의에 따라 문맥 간 행동 광고를 위해 개인정보를 판매 또는 공유하지 않습니다(사용자 동의로 맞춤 광고가 활성화된 경우 제외). 앱 제공 이외의 목적으로 민감한 개인정보를 사용하거나 공개하지 않으며, 권리 행사를 이유로 차별하지 않습니다.</p>
+<p>기타 지역: 적용 법률이 요구하는 범위에서 모든 관할구역 거주자의 동등한 요청을 존중합니다.</p>
+<h2>11. 아동의 개인정보</h2>
+<p>SPV는 13세 미만(EEA/영국은 16세 미만) 아동을 대상으로 하지 않습니다. 당사는 아동의 개인정보를 고의로 수집하지 않습니다. 본 앱에는 계정 시스템이 없어 사용자의 나이를 알 수 없습니다. 아동이 앱을 사용하여 분석 또는 광고 제공자에게 데이터를 보낸 것으로 생각되면 당사에 연락해 주세요. 당사는 해당 제공자에게 삭제를 요청하는 등을 포함한 합리적인 조치를 취하겠습니다.</p>
+<h2>12. 국제 이전</h2>
+<p>당사는 금고 콘텐츠를 어디로도 전송하지 않습니다. Firebase 및 AdMob이 수집한 데이터는 미국을 포함한 여러 국가에 있는 Google 서버에서 Google 자체의 보호 조치(필요한 경우 표준 계약 조항 포함)에 따라 처리됩니다.</p>
+<h2>13. 타사 링크</h2>
+<p>본 앱과 App Store 페이지는 타사 사이트(예: 클라우드 저장 서비스의 도움말 페이지)로 연결될 수 있습니다. 당사는 해당 사이트의 개인정보 관행에 대해 책임지지 않습니다.</p>
+<h2>14. 본 방침의 변경</h2>
+<p>앱의 데이터 처리 방식을 변경하면 본 페이지를 업데이트하고 상단 날짜를 변경합니다. 중요한 변경은 앱의 출시 노트에 명시됩니다. 업데이트 후에도 앱을 계속 사용하면 업데이트된 방침에 동의한 것으로 간주됩니다.</p>
+<h2>15. 문의</h2>
+<p>개인정보 관련 질문, 요청 또는 불만:</p>
+<p>7일 이내에 답변드립니다. EEA/영국에 거주하며 답변에 만족하지 못하는 경우 현지 데이터 보호 기관에 불만을 제기할 수 있습니다.</p>
+<p>본 방침은 숨기려는 것이 아니라 읽히도록 작성되었습니다. 불명확한 점이 있으면 문의해 주세요.</p>
+</div>
+<div class="doc" data-lang="fr" data-title="Politique de confidentialité" hidden>
+<div class="meta-block"><div class="meta">Application : SPV – Coffre photo privé (iOS)</div><div class="meta">Développeur : développeur individuel indépendant (« nous »)</div><div class="meta">Dernière mise à jour : 12 décembre 2026</div><div class="meta">Date d&#x27;effet : 12 décembre 2026</div></div><h1>Politique de confidentialité</h1>
+<h2>1. En bref</h2>
+<p>Il n&#x27;y a ni compte ni inscription. Nous n&#x27;exploitons aucun serveur pour votre contenu.</p>
+<p>Vos photos, vidéos, enregistrements audio et fichiers restent sur votre appareil. Nous ne les recevons jamais et ne pouvons pas y accéder.</p>
+<p>Nous ne vendons pas vos informations personnelles.</p>
+<p>L&#x27;application utilise Google Firebase Analytics (statistiques d&#x27;utilisation) et Google AdMob (publicités dans la version gratuite). Ces services peuvent collecter des données sur l&#x27;appareil et l&#x27;utilisation, comme décrit à la section 5.</p>
+<p>Les achats sont traités par Apple. Nous ne voyons jamais les détails de votre carte.</p>
+<p>Les sauvegardes ne se produisent que lorsque vous les lancez, vers un service de stockage que vous contrôlez (voir section 7).</p>
+<h2>2. Qui nous sommes</h2>
+<p>SPV est développé et publié par un développeur individuel, et non par une entreprise. Il n&#x27;existe donc ni serveur d&#x27;entreprise, ni base de données d&#x27;utilisateurs, ni backend stockant le contenu du coffre.</p>
+<p>Pour toute question, demande ou plainte concernant la confidentialité, contactez-nous directement. Nous nous efforçons de répondre sous 7 jours.</p>
+<p>Cette politique s&#x27;applique à l&#x27;application iOS SPV et à la page produit de l&#x27;App Store. Elle ne s&#x27;applique pas aux services tiers que vous choisissez de connecter (section 7), chacun ayant sa propre politique.</p>
+<h2>3. Informations qui restent sur votre appareil</h2>
+<p>Les éléments suivants sont créés et stockés uniquement dans le stockage privé de l&#x27;application sur votre appareil :</p>
+<p>Photos, vidéos, fichiers audio et documents que vous importez, capturez ou enregistrez.</p>
+<p>Fichiers que vous déplacez dans un second espace (l&#x27;espace séparé ouvert par un second mot de passe).</p>
+<p>Photos d&#x27;intrus prises automatiquement après plusieurs tentatives de déverrouillage échouées.</p>
+<p>Votre mot de passe, votre type de verrouillage et vos paramètres (thème, choix de l&#x27;icône, ordre de tri).</p>
+<p>Journaux locaux sur les tentatives de déverrouillage, nécessaires pour vous afficher l&#x27;historique des intrusions.</p>
+<p>Nous ne recevons aucun de ces éléments. Aucun contenu du coffre n&#x27;est téléversé vers nous, aucune copie distante n&#x27;existe, et nous n&#x27;avons aucun moyen de le lire, de le restaurer ou de le déchiffrer. Si vous supprimez l&#x27;application, ces données sont supprimées et nous ne pouvons pas les récupérer.</p>
+<h2>4. Les permissions que nous demandons et pourquoi</h2>
+<p>iOS demande une permission la première fois qu&#x27;une fonctionnalité en a besoin. Vous pouvez refuser l&#x27;une d&#x27;elles et continuer à utiliser le reste de l&#x27;application.</p>
+<p>AUTORISATION POURQUOI L&#x27;APPLICATION LA DEMANDE QUE SE PASSE-T-IL SI VOUS REFUSEZ Bibliothèque photos Pour importer photos et vidéos dans votre coffre et choisir une couverture de dossier et des fonctions audio Vous pouvez toujours utiliser l&#x27;appareil photo et les fonctions audio Appareil photo Pour prendre des photos/vidéos directement dans le coffre et capturer les intrus L&#x27;appareil photo intégré et la capture d&#x27;intrus sont indisponibles Micro Pour enregistrer des mémos vocaux et de l&#x27;audio dans l&#x27;application L&#x27;enregistrement intégré est indisponible Réseau local Pour exécuter une page de transfert temporaire permettant à un ordinateur du même Wi-Fi d&#x27;envoyer des fichiers Le transfert Wi-Fi est indisponible Face ID / Touch ID Pour déverrouiller le coffre sans saisir votre mot de passe Vous pouvez toujours déverrouiller avec le mot de passe Notifications Pour afficher les alertes d&#x27;intrus que vous avez activées Aucune alerte d&#x27;intrus Transparence du suivi Pour demander si l&#x27;application peut utiliser votre identifiant publicitaire pour des publicités personnalisées Vous voyez toujours des publicités, mais non personnalisées La correspondance Face ID et Touch ID est effectuée par iOS. L&#x27;application ne reçoit qu&#x27;un résultat oui/non et ne voit jamais vos données biométriques.</p>
+<p>Dans un cas précis, l&#x27;application peut demander l&#x27;accès à la localisation : iOS associe une invite d&#x27;autorisation de localisation à certains flux de l&#x27;appareil photo. L&#x27;application ne collecte, ne stocke et ne transmet pas votre position. Vous pouvez choisir en toute sécurité « Ne pas autoriser » ; toutes les fonctionnalités continuent de fonctionner.</p>
+<h2>5. Données collectées par les services tiers</h2>
+<p>La version gratuite est financée par la publicité et des statistiques d&#x27;utilisation agrégées. Ces services sont exploités par Google et sont les seuls à recevoir des données de l&#x27;application.</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>Objectif : comprendre quelles fonctionnalités sont utilisées, diagnostiquer les plantages et améliorer l&#x27;application.</p>
+<p>Données concernées : version et build de l&#x27;application, modèle d&#x27;appareil, version du système d&#x27;exploitation, langue et région, événements de session (par ex. : ouverture de l&#x27;application, import d&#x27;un fichier, affichage de l&#x27;écran d&#x27;achat), identifiant d&#x27;instance d&#x27;application pseudonymisé et signaux d&#x27;appareil grossiers.</p>
+<p>Non concernés : le contenu de votre coffre, vos fichiers, votre mot de passe ou votre nom.</p>
+<p>Politique : https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>Objectif : afficher des publicités aux utilisateurs qui n&#x27;ont pas acheté SPV PRO.</p>
+<p>Données concernées : identifiants d&#x27;appareil (y compris l&#x27;identifiant publicitaire / IDFA uniquement si vous autorisez le suivi), adresse IP (utilisée par Google pour estimer la région), événements d&#x27;interaction avec les publicités et données de diagnostic au niveau de l&#x27;application.</p>
+<p>Personnalisation : si vous refusez l&#x27;invite de transparence du suivi, les publicités sont diffusées sans identifiant publicitaire. Vous pouvez modifier cela à tout moment dans Réglages iOS → Confidentialité et sécurité → Suivi. Vous pouvez également limiter la personnalisation des publicités dans votre compte Google à l&#x27;adresse https://myadcenter.google.com.</p>
+<p>Politique : https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple traite les téléchargements, paiements, abonnements et rapports de plantage de l&#x27;App Store selon sa propre politique de confidentialité. Apple peut également vous montrer la page produit et les notes de l&#x27;application. Voir https://www.apple.com/legal/privacy/.</p>
+<h2>5.4 Ce que nous ne faisons pas</h2>
+<p>Nous n&#x27;utilisons aucun autre SDK d&#x27;analyse, d&#x27;attribution, de carte de chaleur, de test A/B ou de courtier de données. Nous ne vendons, ne louons ni ne partageons d&#x27;informations personnelles avec nos propres annonceurs, et nous ne créons pas de profils d&#x27;utilisateurs individuels.</p>
+<h2>6. Achats et abonnements</h2>
+<p>Les abonnements et les achats uniques sont entièrement gérés par Apple via les achats intégrés. Nous ne recevons que :</p>
+<p>une confirmation qu&#x27;un achat ou abonnement est actif, l&#x27;identifiant du produit (par ex. : forfait mensuel, annuel ou à vie), des rapports de revenus agrégés et non identifiants d&#x27;Apple.</p>
+<p>Nous ne recevons jamais votre nom, votre e-mail, votre adresse de facturation ou votre numéro de carte. Gérez ou résiliez votre abonnement dans Réglages iOS → votre compte Apple → Abonnements. Les remboursements sont traités par Apple à l&#x27;adresse https://reportaproblem.apple.com.</p>
+<h2>7. Sauvegardes et transferts que vous lancez vous-même</h2>
+<p>Votre coffre n&#x27;est pas sauvegardé chez nous. Lorsque vous choisissez de sauvegarder ou de transférer, les données vont vers une destination que vous configurez, et non vers nous :</p>
+<p>Serveur WebDAV (par ex. : NAS, serveur auto-hébergé ou cloud offrant WebDAV) — les fichiers sont envoyés à l&#x27;adresse et au compte que vous avez saisis. Les identifiants sont stockés dans le trousseau iOS de votre appareil.</p>
+<p>Aliyun Drive — si vous connectez votre propre compte Aliyun Drive, les fichiers sélectionnés sont envoyés à ce compte.</p>
+<p>iCloud / sauvegarde de l&#x27;appareil — si la sauvegarde iCloud est activée sur votre appareil et que les données de l&#x27;application y sont incluses, Apple stocke une copie chiffrée sous votre compte Apple. Vous pouvez exclure l&#x27;application de la sauvegarde iCloud dans Réglages iOS → votre compte Apple → iCloud → Gérer le stockage.</p>
+<p>Transfert Wi-Fi ou FTP local — tant que la page de transfert est ouverte, un ordinateur du même réseau peut lire et écrire dans l&#x27;application. La connexion est limitée à votre réseau local et s&#x27;arrête lorsque vous fermez la page.</p>
+<p>Chaque destination est régie par sa propre politique de confidentialité. Il vous appartient de choisir des destinations de confiance.</p>
+<h2>8. Durée de conservation des données</h2>
+<p>Contenu et paramètres du coffre : jusqu&#x27;à ce que vous les supprimiez dans l&#x27;application ou supprimiez l&#x27;application. Nous ne détenons aucune copie.</p>
+<p>Données d&#x27;analyse : conservées par Google selon les paramètres de rétention de notre projet Firebase (actuellement 14 mois pour les événements).</p>
+<p>Données publicitaires : conservées par Google selon sa politique publicitaire.</p>
+<p>Enregistrements d&#x27;achat : détenus par Apple en tant que commerçant.</p>
+<h2>9. Sécurité</h2>
+<p>Le contenu du coffre est stocké dans le bac à sable de l&#x27;application, qu&#x27;iOS isole des autres applications et protège par la protection des données iOS et votre code d&#x27;accès à l&#x27;appareil.</p>
+<p>L&#x27;accès à l&#x27;application est contrôlé par votre mot de passe et, facultativement, par Face ID ou Touch ID.</p>
+<p>Nous n&#x27;exploitons aucun serveur stockant votre contenu ; il n&#x27;existe donc aucune copie côté serveur susceptible d&#x27;être violée.</p>
+<p>Certaines fonctionnalités ajoutent une deuxième couche : un espace séparé avec son propre mot de passe et des photos d&#x27;intrus lors des tentatives échouées.</p>
+<p>Aucune méthode de stockage n&#x27;est parfaitement sûre. Si quelqu&#x27;un connaît votre code d&#x27;accès ou dispose d&#x27;un appareil déverrouillé, il peut accéder à votre contenu. Gardez votre code secret, maintenez iOS à jour et activez un code d&#x27;appareil avec un verrouillage automatique court.</p>
+<h2>10. Vos droits en matière de confidentialité</h2>
+<p>Selon votre lieu de résidence, vous pouvez avoir le droit d&#x27;accéder, de corriger, de supprimer, de transférer ou de limiter le traitement de vos données personnelles, de vous opposer au traitement et de retirer votre consentement (par ex. pour les publicités personnalisées).</p>
+<p>Le contenu du coffre ne quittant jamais votre appareil, la plupart des demandes sont satisfaites directement dans l&#x27;application :</p>
+<p>Accès / portabilité : utilisez les fonctions d&#x27;export et de sauvegarde de l&#x27;application.</p>
+<p>Suppression : supprimez des éléments dans l&#x27;application ou supprimez l&#x27;application pour effacer tout ce qu&#x27;elle a stocké.</p>
+<p>Choix publicitaires : modifiez l&#x27;autorisation de suivi dans les Réglages iOS ou utilisez https://myadcenter.google.com.</p>
+<p>Analyse : pour demander la suppression des données d&#x27;analyse associées à votre instance de l&#x27;application, écrivez-nous ; nous transmettrons la demande à Google lorsque ce sera techniquement possible.</p>
+<p>EEE/Royaume-Uni (RGPD) : nous nous appuyons sur l&#x27;intérêt légitime pour l&#x27;analyse et les publicités non personnalisées, et sur votre consentement pour la publicité personnalisée et toute fonctionnalité facultative envoyant des données hors de votre appareil. Vous pouvez déposer une plainte auprès de votre autorité de contrôle locale.</p>
+<p>Californie (CCPA/CPRA) : nous ne vendons ni ne partageons d&#x27;informations personnelles à des fins de publicité comportementale inter-contextuelle, telles que définies par la loi californienne, sauf si les publicités personnalisées sont activées avec votre consentement. Nous n&#x27;utilisons ni ne divulguons d&#x27;informations personnelles sensibles à d&#x27;autres fins que la fourniture de l&#x27;application. Vous ne serez pas discriminé pour exercer vos droits.</p>
+<p>Autres régions : nous honorons les demandes équivalentes des résidents de toute juridiction, dans la mesure requise par la loi applicable.</p>
+<h2>11. Confidentialité des enfants</h2>
+<p>SPV ne s&#x27;adresse pas aux enfants de moins de 13 ans (ou de moins de 16 ans dans l&#x27;EEE/Royaume-Uni). Nous ne collectons pas sciemment d&#x27;informations personnelles auprès d&#x27;enfants. L&#x27;application n&#x27;ayant pas de système de comptes, nous ne pouvons pas connaître l&#x27;âge d&#x27;un utilisateur. Si vous pensez qu&#x27;un enfant a utilisé l&#x27;application d&#x27;une manière ayant envoyé des données à nos fournisseurs d&#x27;analyse ou de publicité, contactez-nous ; nous prendrons des mesures raisonnables, y compris en demandant la suppression à ces fournisseurs.</p>
+<h2>12. Transferts internationaux</h2>
+<p>Nous ne transférons pas votre contenu de coffre. Les données collectées par Firebase et AdMob sont traitées par Google sur des serveurs situés dans plusieurs pays, dont les États-Unis, sous les propres garanties de Google (y compris les clauses contractuelles types lorsque nécessaire).</p>
+<h2>13. Liens tiers</h2>
+<p>L&#x27;application et sa page App Store peuvent contenir des liens vers des sites tiers (par ex. : page d&#x27;aide d&#x27;un fournisseur de stockage cloud). Nous ne sommes pas responsables des pratiques de confidentialité de ces sites.</p>
+<h2>14. Modifications de cette politique</h2>
+<p>Si nous changeons la manière dont l&#x27;application traite les données, nous mettrons à jour cette page et la date en haut. Les modifications importantes seront signalées dans les notes de version de l&#x27;application. Continuer à utiliser l&#x27;application après une mise à jour signifie que vous acceptez la politique mise à jour.</p>
+<h2>15. Contact</h2>
+<p>Questions, demandes ou plaintes concernant la confidentialité :</p>
+<p>Nous répondrons sous 7 jours. Si vous êtes dans l&#x27;EEE/Royaume-Uni et n&#x27;êtes pas satisfait de notre réponse, vous pouvez déposer une plainte auprès de votre autorité locale de protection des données.</p>
+<p>Cette politique est écrite pour être lue, non pour se cacher derrière. Si quelque chose n&#x27;est pas clair, demandez-nous.</p>
+</div>
+<div class="doc" data-lang="de" data-title="Datenschutzerklärung" hidden>
+<div class="meta-block"><div class="meta">App: SPV – Privater Foto-Tresor (iOS)</div><div class="meta">Entwickler: unabhängiger Einzelentwickler („wir&quot;)</div><div class="meta">Zuletzt aktualisiert: 12. Dezember 2026</div><div class="meta">Gültig ab: 12. Dezember 2026</div></div><h1>Datenschutzerklärung</h1>
+<h2>1. Kurzfassung</h2>
+<p>Es gibt kein Konto und keine Anmeldung. Wir betreiben keinen Server für Ihre Inhalte.</p>
+<p>Ihre Fotos, Videos, Audioaufnahmen und Dateien bleiben auf Ihrem Gerät. Wir erhalten sie nie und können nicht darauf zugreifen.</p>
+<p>Wir verkaufen Ihre persönlichen Daten nicht.</p>
+<p>Die App nutzt Google Firebase Analytics (Nutzungsstatistik) und Google AdMob (Werbung in der kostenlosen Version). Diese Dienste können Geräte- und Nutzungsdaten erheben, wie in Abschnitt 5 beschrieben.</p>
+<p>Käufe werden von Apple abgewickelt. Wir sehen nie Ihre Kartendaten.</p>
+<p>Sicherungen erfolgen nur, wenn Sie sie selbst starten, und gehen an einen von Ihnen kontrollierten Speicherdienst (siehe Abschnitt 7).</p>
+<h2>2. Wer wir sind</h2>
+<p>SPV wird von einem Einzelentwickler und nicht von einem Unternehmen entwickelt und veröffentlicht. Es gibt daher keinen Firmenserver, keine Benutzerdatenbank und kein Backend, das Tresorinhalte speichert.</p>
+<p>Bei Datenschutzfragen, -anfragen oder -beschwerden kontaktieren Sie uns bitte direkt. Wir bemühen uns, innerhalb von 7 Tagen zu antworten.</p>
+<p>Diese Erklärung gilt für die SPV-iOS-App und die App-Store-Produktseite. Sie gilt nicht für Drittdienste, deren Verbindung Sie wählen (Abschnitt 7); diese haben jeweils eigene Richtlinien.</p>
+<h2>3. Informationen, die auf Ihrem Gerät bleiben</h2>
+<p>Folgendes wird ausschließlich im privaten Speicher der App auf Ihrem Gerät erstellt und gespeichert:</p>
+<p>Fotos, Videos, Audiodateien und Dokumente, die Sie importieren, aufnehmen oder aufzeichnen.</p>
+<p>Dateien, die Sie in einen zweiten Bereich verschieben (der separate, durch ein zweites Passwort geöffnete Bereich).</p>
+<p>Einbrecherfotos, die nach wiederholten fehlgeschlagenen Entsperrversuchen automatisch aufgenommen werden.</p>
+<p>Ihr Passwort, Ihre Sperrart und Ihre App-Einstellungen (Design, Icon-Auswahl, Sortierreihenfolge).</p>
+<p>Lokale Protokolle über Entsperrversuche, die nötig sind, um Ihnen die Einbrecherhistorie anzuzeigen.</p>
+<p>Wir erhalten nichts davon. Tresorinhalte werden nicht zu uns hochgeladen, es gibt keine Remote-Kopie, und wir haben keine Möglichkeit, sie zu lesen, wiederherzustellen oder zu entschlüsseln. Wenn Sie die App löschen, werden diese Daten gelöscht und können von uns nicht wiederhergestellt werden.</p>
+<h2>4. Welche Berechtigungen wir anfordern und warum</h2>
+<p>iOS fragt eine Berechtigung, wenn eine Funktion sie erstmals benötigt. Sie können jede davon verweigern und trotzdem den Rest der App nutzen.</p>
+<p>BERECHTIGUNG WARUM DIE APP SIE ANFORDERT WAS PASSIERT BEI VERWEIGERUNG Fotobibliothek Um Fotos und Videos in Ihren Tresor zu importieren und ein Ordner-Cover sowie Audiofunktionen zu wählen Sie können weiterhin Kamera und Audiofunktionen nutzen Kamera Um Fotos/Videos direkt in den Tresor aufzunehmen und Einbrecherfotos zu machen App-interne Kamera und Einbrecheraufnahme sind nicht verfügbar Mikrofon Um Sprachnotizen und Audio innerhalb der App aufzunehmen App-interne Aufnahme ist nicht verfügbar Lokales Netzwerk Um eine temporäre Übertragungsseite zu betreiben, damit ein Computer im selben Wi-Fi Dateien an die App senden kann Wi-Fi-Übertragung ist nicht verfügbar Face ID / Touch ID Um den Tresor ohne Passwort zu entsperren Sie können weiterhin mit dem Passwort entsperren Benachrichtigungen Um von Ihnen aktivierte Einbrecheralarme anzuzeigen Keine Einbrecheralarme App-Tracking-Transparenz Um zu fragen, ob die App Ihre Werbekennung für personalisierte Werbung nutzen darf Sie sehen weiterhin Werbung, jedoch nicht personalisiert Die Face-ID- und Touch-ID-Überprüfung erfolgt durch iOS. Die App erhält nur ein Ja/Nein-Ergebnis und sieht niemals Ihre biometrischen Daten.</p>
+<p>In einem besonderen Fall kann die App Zugriff auf den Standort anfordern: iOS hängt bei bestimmten Kameraabläufen eine Standortberechtigungsanfrage an. Die App erhebt, speichert oder überträgt Ihren Standort nicht. Sie können bedenkenlos „Nicht erlauben&quot; wählen; alle Funktionen funktionieren weiter.</p>
+<h2>5. Von Drittdiensten erhobene Daten</h2>
+<p>Die kostenlose Version wird durch Werbung und aggregierte Nutzungsstatistiken finanziert. Diese Dienste werden von Google betrieben und sind die einzigen, die Daten von der App erhalten.</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>Zweck: herausfinden, welche Funktionen genutzt werden, Abstürze diagnostizieren und die App verbessern.</p>
+<p>Betroffene Daten: App-Version und Build, Gerätemodell, Betriebssystemversion, Sprache und Region, App-Sitzungsereignisse (z. B. App geöffnet, Datei importiert, Kaufseite angezeigt), eine pseudonyme App-Instanzkennung und grobe Gerätesignale.</p>
+<p>Nicht betroffen: Inhalt Ihres Tresors, Ihre Dateien, Ihr Passwort oder Ihr Name.</p>
+<p>Richtlinie: https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>Zweck: Nutzern, die SPV PRO nicht gekauft haben, Werbung anzeigen.</p>
+<p>Betroffene Daten: Gerätekennungen (einschließlich Werbekennung / IDFA nur, wenn Sie Tracking erlauben), IP-Adresse (von Google zur ungefähren Regionsbestimmung genutzt), Werbeinteraktionsereignisse und App-Diagnosedaten.</p>
+<p>Personalisierung: Wenn Sie die App-Tracking-Transparenz ablehnen, werden Werbungen ohne Werbekennung ausgeliefert. Sie können dies jederzeit in iOS-Einstellungen → Datenschutz &amp; Sicherheit → Tracking ändern. Sie können die Werbepersonalisierung auch in Ihrem Google-Konto unter https://myadcenter.google.com einschränken.</p>
+<p>Richtlinie: https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple verarbeitet App-Store-Downloads, Zahlungen, Abonnements und Absturzberichte gemäß seiner eigenen Datenschutzerklärung. Apple kann Ihnen auch die Produktseite und Bewertungen der App anzeigen. Siehe https://www.apple.com/legal/privacy/.</p>
+<h2>5.4 Was wir nicht tun</h2>
+<p>Wir verwenden keine anderen Analyse-, Attribution-, Heatmap-, A/B-Test- oder Datenhändler-SDKs. Wir verkaufen, vermieten oder teilen keine persönlichen Daten mit eigenen Werbepartnern und erstellen keine Profile einzelner Nutzer.</p>
+<h2>6. Käufe und Abonnements</h2>
+<p>Abonnements und Einmalkäufe werden vollständig von Apple über In-App-Käufe abgewickelt. Wir erhalten nur:</p>
+<p>eine Bestätigung, dass ein Kauf oder Abonnement aktiv ist, die Produktkennung (z. B. monatlicher, jährlicher oder lebenslanger Plan), aggregierte, nicht identifizierende Umsatzberichte von Apple.</p>
+<p>Wir erhalten niemals Ihren Namen, Ihre E-Mail-Adresse, Rechnungsadresse oder Kartennummer. Verwalten oder kündigen Sie Abonnements in iOS-Einstellungen → Ihr Apple-Konto → Abonnements. Erstattungen werden von Apple unter https://reportaproblem.apple.com abgewickelt.</p>
+<h2>7. Von Ihnen selbst gestartete Sicherungen und Übertragungen</h2>
+<p>Ihr Tresor wird nicht zu uns gesichert. Wenn Sie eine Sicherung oder Übertragung wählen, gehen die Daten an ein von Ihnen konfiguriertes Ziel, nicht zu uns:</p>
+<p>WebDAV-Server (z. B. NAS, selbst gehosteter Server oder eine Cloud mit WebDAV) — die Dateien werden an die von Ihnen eingegebene Adresse und das Konto gesendet. Zugangsdaten werden im iOS-Schlüsselbund Ihres Geräts gespeichert.</p>
+<p>Aliyun Drive — wenn Sie Ihr eigenes Aliyun-Drive-Konto verbinden, werden ausgewählte Dateien an dieses Konto gesendet.</p>
+<p>iCloud-/Gerätesicherung — wenn iCloud-Sicherung auf Ihrem Gerät aktiviert ist und die App-Daten eingeschlossen sind, speichert Apple eine verschlüsselte Kopie unter Ihrem Apple-Konto. Sie können die App unter iOS-Einstellungen → Ihr Apple-Konto → iCloud → Speicher verwalten von der iCloud-Sicherung ausschließen.</p>
+<p>Lokale Wi-Fi- oder FTP-Übertragung — solange die Übertragungsseite geöffnet ist, kann ein Computer im selben Netzwerk die App lesen und beschreiben. Die Verbindung ist auf Ihr lokales Netzwerk beschränkt und endet beim Schließen der Seite.</p>
+<p>Für jedes Ziel gilt dessen eigene Datenschutzerklärung. Sie sind dafür verantwortlich, vertrauenswürdige Ziele zu wählen.</p>
+<h2>8. Wie lange wir Daten aufbewahren</h2>
+<p>Tresorinhalte und Einstellungen: bis Sie sie in der App oder die App selbst löschen. Wir halten keine Kopie.</p>
+<p>Analysedaten: von Google gemäß den Aufbewahrungseinstellungen unseres Firebase-Projekts gespeichert (derzeit 14 Monate für Ereignisdaten).</p>
+<p>Werbedaten: von Google gemäß seiner Werberichtlinie gespeichert.</p>
+<p>Kaufunterlagen: von Apple als Handelsbetreiber gehalten.</p>
+<h2>9. Sicherheit</h2>
+<p>Tresorinhalte werden in der Sandbox der App gespeichert, die iOS von anderen Apps isoliert und durch iOS-Datenschutz und Ihr Gerätepasswort schützt.</p>
+<p>Der Zugriff auf die App wird durch Ihr Passwort und optional durch Face ID oder Touch ID gesteuert.</p>
+<p>Wir betreiben keinen Server, der Ihre Inhalte speichert, so dass es keine serverseitige Kopie gibt, die kompromittiert werden könnte.</p>
+<p>Einige Funktionen fügen eine zweite Ebene hinzu: ein separater Bereich mit eigenem Passwort sowie Einbrecherfotos bei fehlgeschlagenen Entsperrversuchen.</p>
+<p>Keine Speichermethode ist perfekt sicher. Wenn jemand Ihr Gerätepasswort kennt oder ein entsperrtes Gerät besitzt, kann er möglicherweise auf Ihre Inhalte zugreifen. Halten Sie Ihr Passwort geheim, halten Sie iOS aktuell und aktivieren Sie ein Gerätepasswort mit kurzer Auto-Sperre.</p>
+<h2>10. Ihre Datenschutzrechte</h2>
+<p>Je nach Ihrem Wohnort können Sie das Recht haben, auf Ihre personenbezogenen Daten zuzugreifen, sie zu berichtigen, zu löschen, zu übertragen oder ihre Verarbeitung einzuschränken, der Verarbeitung zu widersprechen und die Einwilligung zu widerrufen (z. B. für personalisierte Werbung).</p>
+<p>Da Tresorinhalte niemals Ihr Gerät verlassen, werden die meisten Anfragen direkt in der App erfüllt:</p>
+<p>Zugriff / Übertragbarkeit: nutzen Sie die Export- und Sicherungsfunktionen der App.</p>
+<p>Löschung: löschen Sie Elemente in der App oder löschen Sie die App, um alles Gespeicherte zu entfernen.</p>
+<p>Werbeauswahl: ändern Sie die Tracking-Berechtigung in den iOS-Einstellungen oder nutzen Sie https://myadcenter.google.com.</p>
+<p>Analyse: um die Löschung von Analyse Ihrer App-Instanz zu beantragen, schreiben Sie uns; wir leiten die Anfrage weiter, soweit technisch möglich.</p>
+<p>EWR/UK (DSGVO): wir stützen Analyse und nicht personalisierte Werbung auf berechtigte Interessen und personalisierte Werbung sowie optionale, Daten vom Gerät sendende Funktionen auf Ihre Einwilligung. Sie können sich bei Ihrer örtlichen Aufsichtsbehörde beschweren.</p>
+<p>Kalifornien (CCPA/CPRA): wir verkaufen oder teilen keine personenbezogenen Daten für kontextübergreifende Verhaltenswerbung, wie in kalifornischem Recht definiert, außer soweit personalisierte Werbung mit Ihrer Einwilligung aktiviert ist. Wir verwenden oder offenbaren sensible personenbezogene Daten nicht über die Bereitstellung der App hinaus. Sie werden bei der Ausübung Ihrer Rechte nicht diskriminiert.</p>
+<p>Andere Regionen: wir erfüllen gleichwertige Anfragen von Bewohnern jeder Jurisdiktion, soweit gesetzlich erforderlich.</p>
+<h2>11. Datenschutz für Kinder</h2>
+<p>SPV richtet sich nicht an Kinder unter 13 Jahren (im EWR/UK unter 16 Jahren). Wir erheben nicht wissentlich personenbezogene Daten von Kindern. Die App hat kein Kontosystem, daher können wir das Alter eines Nutzers nicht feststellen. Wenn Sie glauben, dass ein Kind die App so genutzt hat, dass Daten an unsere Analyse- oder Werbeanbieter gesendet wurden, kontaktieren Sie uns; wir werden angemessene Schritte unternehmen, einschließlich der Aufforderung zur Löschung bei diesen Anbietern.</p>
+<h2>12. Internationale Übermittlung</h2>
+<p>Wir übermitteln Ihre Tresorinhalte nirgendwohin. Von Firebase und AdMob erhobene Daten werden von Google auf Servern in verschiedenen Ländern, einschließlich der USA, unter Google eigenen Schutzmaßnahmen (einschließlich Standardvertragsklauseln, wo erforderlich) verarbeitet.</p>
+<h2>13. Links Dritter</h2>
+<p>Die App und ihre App-Store-Seite können auf Websites Dritter verlinken (z. B. eine Hilfeseite eines Cloud-Speicheranbieters). Wir sind nicht für die Datenschutzpraktiken dieser Websites verantwortlich.</p>
+<h2>14. Änderungen dieser Erklärung</h2>
+<p>Wenn wir ändern, wie die App Daten verarbeitet, aktualisieren wir diese Seite und ändern das Datum oben. Wesentliche Änderungen werden in den Versionshinweisen der App vermerkt. Die weitere Nutzung der App nach einer Aktualisierung bedeutet, dass Sie die aktualisierte Erklärung akzeptieren.</p>
+<h2>15. Kontakt</h2>
+<p>Fragen, Anfragen oder Beschwerden zum Datenschutz:</p>
+<p>Wir antworten innerhalb von 7 Tagen. Wenn Sie im EWR/UK sind und mit unserer Antwort nicht zufrieden sind, können Sie sich bei Ihrer lokalen Datenschutzbehörde beschweren.</p>
+<p>Diese Erklärung ist zum Lesen geschrieben, nicht zum Verstecken. Wenn etwas unklar ist, fragen Sie uns.</p>
+</div>
+<div class="doc" data-lang="it" data-title="Informativa sulla privacy" hidden>
+<div class="meta-block"><div class="meta">App: SPV – Cassaforte foto privata (iOS)</div><div class="meta">Sviluppatore: sviluppatore indipendente («noi»)</div><div class="meta">Ultimo aggiornamento: 12 dicembre 2026</div><div class="meta">Data di effettività: 12 dicembre 2026</div></div><h1>Informativa sulla privacy</h1>
+<h2>1. In breve</h2>
+<p>Non c&#x27;è né account né registrazione. Non gestiamo alcun server per i tuoi contenuti.</p>
+<p>Le tue foto, i video, le registrazioni audio e i file restano sul tuo dispositivo. Non li riceviamo mai e non possiamo accedervi.</p>
+<p>Non vendiamo i tuoi dati personali.</p>
+<p>L&#x27;app usa Google Firebase Analytics (statistiche d&#x27;uso) e Google AdMob (pubblicità nella versione gratuita). Questi servizi possono raccogliere dati sul dispositivo e sull&#x27;utilizzo, come descritto nella Sezione 5.</p>
+<p>Gli acquisti sono gestiti da Apple. Non vediamo mai i dati della tua carta.</p>
+<p>I backup avvengono solo quando li avvii tu, verso un servizio di archiviazione che controlli (vedi Sezione 7).</p>
+<h2>2. Chi siamo</h2>
+<p>SPV è sviluppato e pubblicato da uno sviluppatore individuale, non da un&#x27;azienda. Non esiste quindi né un server aziendale, né un database utenti, né un backend che memorizza i contenuti della cassaforte.</p>
+<p>Per qualsiasi domanda, richiesta o reclamo sulla privacy, contattaci direttamente. Cerchiamo di rispondere entro 7 giorni.</p>
+<p>La presente informativa si applica all&#x27;app iOS SPV e alla pagina prodotto sull&#x27;App Store. Non si applica ai servizi di terze parti che scegli di collegare (Sezione 7), ciascuno con la propria informativa.</p>
+<h2>3. Informazioni che restano sul tuo dispositivo</h2>
+<p>Quanto segue viene creato e memorizzato solo nella memoria privata dell&#x27;app sul tuo dispositivo:</p>
+<p>Foto, video, file audio e documenti che importi, catturi o registri.</p>
+<p>File che sposti in uno spazio secondario (lo spazio separato aperto da una seconda password).</p>
+<p>Foto degli intrusi scattate automaticamente dopo ripetuti tentativi di sblocco falliti.</p>
+<p>La tua password, il tipo di blocco e le impostazioni dell&#x27;app (tema, scelta dell&#x27;icona, ordinamento).</p>
+<p>Log locali sui tentativi di sblocco, necessari per mostrarti la cronologia degli intrusi.</p>
+<p>Non riceviamo nessuno di questi elementi. Nessun contenuto della cassaforte viene caricato verso di noi, non esiste alcuna copia remota e non abbiamo alcun modo di leggerlo, ripristinarlo o decrittografarlo. Se elimini l&#x27;app, questi dati vengono eliminati e non possiamo recuperarli.</p>
+<h2>4. Le autorizzazioni che chiediamo e perché</h2>
+<p>iOS chiede un&#x27;autorizzazione la prima volta che una funzionalità ne ha bisogno. Puoi rifiutarne una qualsiasi e continuare a usare il resto dell&#x27;app.</p>
+<p>AUTORIZZAZIONE PERCHÉ L&#x27;APP LA CHIEDE COSA SUCCEDE SE RIFIUTI Libreria foto Per importare foto e video nella cassaforte e scegliere una copertina di cartella e le funzioni audio Puoi comunque usare la fotocamera e le funzioni audio Fotocamera Per scattare foto/video direttamente nella cassaforte e catturare gli intrusi La fotocamera integrata e la cattura degli intrusi non sono disponibili Microfono Per registrare note vocali e audio nell&#x27;app La registrazione integrata non è disponibile Rete locale Per eseguire una pagina di trasferimento temporanea che consenta a un computer nella stessa Wi-Fi di inviare file Il trasferimento Wi-Fi non è disponibile Face ID / Touch ID Per sbloccare la cassaforte senza digitare la password Puoi comunque sbloccare con la password Notifiche Per mostrare gli avvisi degli intrusi che hai attivato Nessun avviso degli intrusi Trasparenza del tracciamento Per chiedere se l&#x27;app può usare il tuo identificatore pubblicitario per annunci personalizzati Vedi comunque annunci, ma non personalizzati Il riconoscimento Face ID e Touch ID è eseguito da iOS. L&#x27;app riceve solo un risultato sì/no e non vede mai i tuoi dati biometrici.</p>
+<p>In un caso specifico, l&#x27;app può richiedere l&#x27;accesso alla posizione: iOS associa una richiesta di autorizzazione alla posizione ad alcuni flussi della fotocamera. L&#x27;app non raccoglie, memorizza né trasmette la tua posizione. Puoi scegliere in sicurezza «Non consentire»; tutte le funzionalità continuano a funzionare.</p>
+<h2>5. Dati raccolti da servizi di terze parti</h2>
+<p>La versione gratuita è finanziata dalla pubblicità e da statistiche d&#x27;uso aggregate. Questi servizi sono gestiti da Google e sono le uniche parti che ricevono dati dall&#x27;app.</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>Scopo: capire quali funzioni vengono usate, diagnosticare i crash e migliorare l&#x27;app.</p>
+<p>Dati coinvolti: versione e build dell&#x27;app, modello del dispositivo, versione del sistema operativo, lingua e regione, eventi di sessione dell&#x27;app (per es.: app aperta, file importato, schermata di acquisto mostrata), un identificatore di istanza dell&#x27;app pseudonimizzato e segnali grossolani del dispositivo.</p>
+<p>Non coinvolti: il contenuto della tua cassaforte, i tuoi file, la tua password o il tuo nome.</p>
+<p>Informativa: https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>Scopo: mostrare annunci agli utenti che non hanno acquistato SPV PRO.</p>
+<p>Dati coinvolti: identificatori del dispositivo (incluso l&#x27;identificatore pubblicitario / IDFA solo se consenti il tracciamento), indirizzo IP (usato da Google per stimare la regione), eventi di interazione con gli annunci e dati diagnostici a livello di app.</p>
+<p>Personalizzazione: se rifiuti la richiesta di trasparenza del tracciamento, gli annunci vengono serviti senza identificatore pubblicitario. Puoi cambiarlo in qualsiasi momento in Impostazioni iOS → Privacy e sicurezza → Tracciamento. Puoi anche limitare la personalizzazione degli annunci nel tuo account Google all&#x27;indirizzo https://myadcenter.google.com.</p>
+<p>Informativa: https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple elabora download, pagamenti, abbonamenti e report sui crash dell&#x27;App Store secondo la propria informativa sulla privacy. Apple può anche mostrarti la pagina prodotto e le valutazioni dell&#x27;app. Vedi https://www.apple.com/legal/privacy/.</p>
+<h2>5.4 Cosa non facciamo</h2>
+<p>Non usiamo alcun altro SDK di analisi, attribuzione, heatmap, test A/B o data broker. Non vendiamo, affittiamo né condividiamo informazioni personali con nostri inserzionisti, e non creiamo profili di singoli utenti.</p>
+<h2>6. Acquisti e abbonamenti</h2>
+<p>Abbonamenti e acquisti una tantum sono gestiti interamente da Apple tramite acquisti in-app. Riceviamo solo:</p>
+<p>una conferma che un acquisto o abbonamento è attivo, l&#x27;identificatore del prodotto (per es.: piano mensile, annuale o a vita), report aggregati e non identificativi sui ricavi da Apple.</p>
+<p>Non riceviamo mai il tuo nome, e-mail, indirizzo di fatturazione o numero di carta. Gestisci o annulla gli abbonamenti in Impostazioni iOS → il tuo account Apple → Abbonamenti. I rimborsi sono gestiti da Apple all&#x27;indirizzo https://reportaproblem.apple.com.</p>
+<h2>7. Backup e trasferimenti che avvii tu</h2>
+<p>La tua cassaforte non viene backupata presso di noi. Quando scegli di eseguire un backup o un trasferimento, i dati vanno a una destinazione che configuri, non a noi:</p>
+<p>Server WebDAV (per es.: NAS, server autogestito o un cloud che offra WebDAV) — i file vengono inviati all&#x27;indirizzo e all&#x27;account che hai inserito. Le credenziali sono memorizzate nel portachiavi iOS del tuo dispositivo.</p>
+<p>Aliyun Drive — se colleghi il tuo account Aliyun Drive, i file selezionati vengono inviati a quell&#x27;account.</p>
+<p>iCloud / backup del dispositivo — se il backup iCloud è attivo sul tuo dispositivo e i dati dell&#x27;app sono inclusi, Apple memorizza una copia crittografata sotto il tuo account Apple. Puoi escludere l&#x27;app dal backup iCloud in Impostazioni iOS → il tuo account Apple → iCloud → Gestisci spazio di archiviazione.</p>
+<p>Trasferimento Wi-Fi o FTP locale — mentre la pagina di trasferimento è aperta, un computer nella stessa rete può leggere e scrivere nell&#x27;app. La connessione è limitata alla tua rete locale e si interrompe quando chiudi la pagina.</p>
+<p>Ogni destinazione è regolata dalla propria informativa sulla privacy. Sei responsabile della scelta di destinazioni fidate.</p>
+<h2>8. Per quanto tempo conserviamo i dati</h2>
+<p>Contenuti e impostazioni della cassaforte: finché non li elimini nell&#x27;app o non elimini l&#x27;app. Non conserviamo copie.</p>
+<p>Dati di analisi: conservati da Google secondo le impostazioni di ritenzione del nostro progetto Firebase (attualmente 14 mesi per i dati degli eventi).</p>
+<p>Dati pubblicitari: conservati da Google secondo la sua politica pubblicitaria.</p>
+<p>Registri di acquisto: conservati da Apple come commerciante.</p>
+<h2>9. Sicurezza</h2>
+<p>I contenuti della cassaforte sono memorizzati nella sandbox dell&#x27;app, che iOS isola dalle altre app e protegge con la protezione dati iOS e il codice del dispositivo.</p>
+<p>L&#x27;accesso all&#x27;app è controllato dalla tua password e, facoltativamente, da Face ID o Touch ID.</p>
+<p>Non gestiamo alcun server che memorizza i tuoi contenuti, quindi non esiste una copia lato server che possa essere violata.</p>
+<p>Alcune funzioni aggiungono un secondo livello: uno spazio separato con la propria password e foto degli intrusi ai tentativi di sblocco falliti.</p>
+<p>Nessun metodo di archiviazione è perfettamente sicuro. Se qualcuno conosce il tuo codice del dispositivo o ha un dispositivo sbloccato, potrebbe accedere ai tuoi contenuti. Mantieni il codice segreto, tieni iOS aggiornato e attiva un codice dispositivo con blocco automatico breve.</p>
+<h2>10. I tuoi diritti sulla privacy</h2>
+<p>A seconda di dove vivi, puoi avere il diritto di accedere, correggere, eliminare, trasferire o limitare il trattamento dei tuoi dati personali, di opporti al trattamento e di revocare il consenso (per es. per gli annunci personalizzati).</p>
+<p>Poiché i contenuti della cassaforte non lasciano mai il tuo dispositivo, la maggior parte delle richieste viene soddisfatta direttamente nell&#x27;app:</p>
+<p>Accesso / portabilità: usa le funzioni di esportazione e backup dell&#x27;app.</p>
+<p>Eliminazione: elimina gli elementi nell&#x27;app o elimina l&#x27;app per rimuovere tutto ciò che ha memorizzato.</p>
+<p>Scelte pubblicitarie: modifica l&#x27;autorizzazione di tracciamento nelle impostazioni iOS o usa https://myadcenter.google.com.</p>
+<p>Analisi: per richiedere la cancellazione dei dati di analisi associati alla tua istanza dell&#x27;app, scrivici e inoltreremo la richiesta a Google dove tecnicamente possibile.</p>
+<p>SEE/Regno Unito (GDPR): ci basiamo su interessi legittimi per l&#x27;analisi e gli annunci non personalizzati, e sul tuo consenso per la pubblicità personalizzata e per qualsiasi funzione facoltativa che invia dati fuori dal dispositivo. Puoi presentare un reclamo alla tua autorità di controllo locale.</p>
+<p>California (CCPA/CPRA): non vendiamo né condividiamo informazioni personali per pubblicità comportamentale inter-contestuale, come definita dalla legge californiana, salvo nella misura in cui gli annunci personalizzati siano attivati con il tuo consenso. Non usiamo né divulghiamo informazioni personali sensibili per scopi diversi dalla fornitura dell&#x27;app. Non verrai discriminato per aver esercitato i tuoi diritti.</p>
+<p>Altre regioni: onoriamo le richieste equivalenti dei residenti di qualsiasi giurisdizione, nella misura richiesta dalla legge applicabile.</p>
+<h2>11. Privacy dei minori</h2>
+<p>SPV non è rivolto a minori di 13 anni (o di 16 anni nel SEE/Regno Unito). Non raccogliamo consapevolmente dati personali da minori. L&#x27;app non ha un sistema di account, quindi non possiamo conoscere l&#x27;età di un utente. Se ritieni che un minore abbia usato l&#x27;app in un modo che ha inviato dati ai nostri fornitori di analisi o pubblicità, contattaci e prenderemo misure ragionevoli, inclusa la richiesta di cancellazione a quei fornitori.</p>
+<h2>12. Trasferimenti internazionali</h2>
+<p>Non trasferiamo i tuoi contenuti della cassaforte da nessuna parte. I dati raccolti da Firebase e AdMob sono trattati da Google su server situati in vari Paesi, inclusi gli Stati Uniti, secondo le garanzie proprie di Google (incluse le clausole contrattuali standard dove richieste).</p>
+<h2>13. Link di terze parti</h2>
+<p>L&#x27;app e la sua pagina App Store possono contenere link a siti di terze parti (per es.: una pagina di aiuto di un provider di archiviazione cloud). Non siamo responsabili delle pratiche sulla privacy di quei siti.</p>
+<h2>14. Modifiche alla presente informativa</h2>
+<p>Se modifichiamo il modo in cui l&#x27;app tratta i dati, aggiorneremo questa pagina e la data in alto. Le modifiche importanti saranno segnalate nelle note di rilascio dell&#x27;app. Continuare a usare l&#x27;app dopo un aggiornamento significa accettare l&#x27;informativa aggiornata.</p>
+<h2>15. Contatto</h2>
+<p>Domande, richieste o reclami sulla privacy:</p>
+<p>Rispondiamo entro 7 giorni. Se ti trovi nel SEE/Regno Unito e non sei soddisfatto della nostra risposta, puoi presentare un reclamo alla tua autorità locale per la protezione dei dati.</p>
+<p>Questa informativa è scritta per essere letta, non per nascondersi dietro. Se qualcosa non è chiaro, chiedici.</p>
+</div>
+<div class="doc" data-lang="ru" data-title="Политика конфиденциальности" hidden>
+<div class="meta-block"><div class="meta">Приложение: SPV – Приватное хранилище фото (iOS)</div><div class="meta">Разработчик: независимый разработчик-одиночка («мы»)</div><div class="meta">Последнее обновление: 12 декабря 2026 г.</div><div class="meta">Дата вступления в силу: 12 декабря 2026 г.</div></div><h1>Политика конфиденциальности</h1>
+<h2>1. Кратко</h2>
+<p>Учётной записи и регистрации нет. Мы не используем сервер для вашего контента.</p>
+<p>Ваши фото, видео, аудиозаписи и файлы остаются на вашем устройстве. Мы никогда их не получаем и не можем к ним обратиться.</p>
+<p>Мы не продаём вашу личную информацию.</p>
+<p>Приложение использует Google Firebase Analytics (статистика использования) и Google AdMob (реклама в бесплатной версии). Эти сервисы могут собирать данные об устройстве и использовании, как описано в разделе 5.</p>
+<p>Покупки обрабатываются Apple. Мы никогда не видим данные вашей карты.</p>
+<p>Резервное копирование происходит только когда вы его запускаете, на сервис хранения, который вы контролируете (см. раздел 7).</p>
+<h2>2. Кто мы</h2>
+<p>SPV разработан и опубликован разработчиком-одиночкой, а не компанией. Поэтому не существует корпоративного сервера, базы данных пользователей или серверной части, хранящей содержимое хранилища.</p>
+<p>По любым вопросам, запросам или жалобам, связанным с конфиденциальностью, свяжитесь с нами напрямую. Мы стремимся ответить в течение 7 дней.</p>
+<p>Эта политика применяется к приложению SPV для iOS и странице продукта в App Store. Она не применяется к сторонним сервисам, которые вы решаете подключить (раздел 7); у каждого из них своя политика.</p>
+<h2>3. Информация, остающаяся на вашем устройстве</h2>
+<p>Следующее создаётся и хранится только в закрытом хранилище приложения на вашем устройстве:</p>
+<p>Фото, видео, аудиофайлы и документы, которые вы импортируете, снимаете или записываете.</p>
+<p>Файлы, которые вы перемещаете во второе пространство (отдельное пространство, открываемое вторым паролем).</p>
+<p>Фото нарушителей, автоматически делаемые после многократных неудачных попыток разблокировки.</p>
+<p>Ваш пароль, тип блокировки и настройки приложения (тема, выбор иконки, порядок сортировки).</p>
+<p>Локальные журналы попыток разблокировки, необходимые для показа истории вторжений.</p>
+<p>Мы не получаем ничего из перечисленного. Содержимое хранилища не загружается к нам, удалённой копии не существует, и мы не можем его прочитать, восстановить или расшифровать. Если вы удалите приложение, эти данные будут удалены, и мы не сможем их восстановить.</p>
+<h2>4. Какие разрешения мы запрашиваем и почему</h2>
+<p>iOS запрашивает разрешение, когда функция впервые в нём нуждается. Вы можете отказать в любом из них и продолжать использовать остальное приложение.</p>
+<p>РАЗРЕШЕНИЕ ПОЧЕМУ ПРИЛОЖЕНИЕ ЕГО ЗАПРАШИВАЕТ ЧТО ПРОИЗОЙДЁТ, ЕСЛИ ВЫ ОТКАЖЕТЕ Фотобиблиотека Чтобы импортировать фото и видео в хранилище и выбрать обложку папки и аудиофункции Вы по-прежнему можете использовать камеру и аудиофункции Камера Чтобы снимать фото/видео прямо в хранилище и фотографировать нарушителей Встроенная камера и съёмка нарушителей недоступны Микрофон Чтобы записывать голосовые заметки и аудио внутри приложения Встроенная запись недоступна Локальная сеть Чтобы запустить временную страницу передачи, позволяющую компьютеру в той же Wi-Fi отправлять файлы Передача по Wi-Fi недоступна Face ID / Touch ID Чтобы разблокировать хранилище без ввода пароля Вы можете разблокировать паролем Уведомления Чтобы показывать включённые вами оповещения о вторжении Оповещений о вторжении не будет Прозрачность отслеживания Чтобы спросить, может ли приложение использовать ваш рекламный идентификатор для персонализированной рекламы Вы по-прежнему видите рекламу, но не персонализированную Распознавание Face ID и Touch ID выполняется iOS. Приложение получает только результат «да/нет» и никогда не видит ваши биометрические данные.</p>
+<p>В одном конкретном случае приложение может запросить доступ к местоположению: iOS прикрепляет запрос разрешения на местоположение к некоторым сценариям камеры. Приложение не собирает, не хранит и не передаёт ваше местоположение. Вы можете спокойно выбрать «Не разрешать» — все функции продолжат работать.</p>
+<h2>5. Данные, собираемые сторонними сервисами</h2>
+<p>Бесплатная версия поддерживается рекламой и агрегированной статистикой использования. Эти сервисы управляются Google и являются единственными сторонами, получающими данные от приложения.</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>Цель: понять, какие функции используются, диагностировать сбои и улучшать приложение.</p>
+<p>Затронутые данные: версия и сборка приложения, модель устройства, версия ОС, язык и регион, события сессии приложения (например: открытие приложения, импорт файла, показ экрана покупки), псевдонимизированный идентификатор экземпляра приложения и примерные сигналы устройства.</p>
+<p>Не затрагиваются: содержимое вашего хранилища, ваши файлы, пароль или имя.</p>
+<p>Политика: https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>Цель: показывать рекламу пользователям, не купившим SPV PRO.</p>
+<p>Затронутые данные: идентификаторы устройства (включая рекламный идентификатор / IDFA только если вы разрешаете отслеживание), IP-адрес (используется Google для примерного определения региона), события взаимодействия с рекламой и диагностические данные уровня приложения.</p>
+<p>Персонализация: если вы отклоните запрос прозрачности отслеживания, реклама будет показываться без рекламного идентификатора. Вы можете изменить это в любой момент в Настройках iOS → Конфиденциальность и безопасность → Отслеживание. Вы также можете ограничить персонализацию рекламы в своей учётной записи Google по адресу https://myadcenter.google.com.</p>
+<p>Политика: https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple обрабатывает загрузки из App Store, платежи, подписки и отчёты о сбоях в соответствии со своей политикой конфиденциальности. Apple также может показывать вам страницу продукта и оценки приложения. См. https://www.apple.com/legal/privacy/.</p>
+<h2>5.4 Что мы не делаем</h2>
+<p>Мы не используем никаких других SDK аналитики, атрибуции, тепловых карт, A/B-тестирования или брокеров данных. Мы не продаём, не сдаём в аренду и не передаём личную информацию нашим рекламодателям и не создаём профили отдельных пользователей.</p>
+<h2>6. Покупки и подписки</h2>
+<p>Подписки и разовые покупки полностью обрабатываются Apple через встроенные покупки. Мы получаем только:</p>
+<p>подтверждение, что покупка или подписка активна, идентификатор продукта (например, месячный, годовой или пожизненный план), агрегированные, неидентифицирующие отчёты о доходах от Apple.</p>
+<p>Мы никогда не получаем ваше имя, адрес электронной почты, адрес выставления счёта или номер карты. Управляйте или отменяйте подписки в Настройках iOS → ваша учётная запись Apple → Подписки. Возвраты обрабатываются Apple по адресу https://reportaproblem.apple.com.</p>
+<h2>7. Резервные копии и передачи, которые вы запускаете сами</h2>
+<p>Ваше хранилище не копируется к нам. Когда вы выбираете резервное копирование или передачу, данные направляются в место, которое вы настраиваете, а не к нам:</p>
+<p>Сервер WebDAV (например, NAS, самостоятельно размещённый сервер или облако с поддержкой WebDAV) — файлы отправляются на введённые вами адрес и учётную запись. Учётные данные хранятся в связке ключей iOS на вашем устройстве.</p>
+<p>Aliyun Drive — если вы подключаете свою учётную запись Aliyun Drive, выбранные файлы отправляются в неё.</p>
+<p>iCloud / резервная копия устройства — если на устройстве включена резервная копия iCloud и данные приложения включены в неё, Apple хранит зашифрованную копию под вашей учётной записью Apple. Вы можете исключить приложение из резервной копии iCloud в Настройках iOS → ваша учётная запись Apple → iCloud → Управление хранилищем.</p>
+<p>Локальная передача по Wi-Fi или FTP — пока страница передачи открыта, компьютер в той же сети может читать и записывать данные в приложение. Соединение ограничено вашей локальной сетью и прекращается при закрытии страницы.</p>
+<p>Каждое место назначения регулируется своей политикой конфиденциальности. Вы несёте ответственность за выбор доверенных мест.</p>
+<h2>8. Как долго мы храним данные</h2>
+<p>Содержимое хранилища и настройки: до удаления их в приложении или удаления приложения. Мы не храним копий.</p>
+<p>Данные аналитики: хранятся Google согласно настройкам хранения нашего проекта Firebase (сейчас 14 месяцев для данных о событиях).</p>
+<p>Рекламные данные: хранятся Google согласно его рекламной политике.</p>
+<p>Записи о покупках: хранятся Apple как продавцом.</p>
+<h2>9. Безопасность</h2>
+<p>Содержимое хранилища находится в песочнице приложения, которую iOS изолирует от других приложений и защищает с помощью защиты данных iOS и пароля устройства.</p>
+<p>Доступ к приложению контролируется вашим паролем и, при желании, Face ID или Touch ID.</p>
+<p>Мы не управляем сервером, хранящим ваш контент, поэтому не существует серверной копии, которая могла бы быть скомпрометирована.</p>
+<p>Некоторые функции добавляют второй уровень защиты: отдельное пространство со своим паролем и фото нарушителей при неудачных попытках разблокировки.</p>
+<p>Ни один способ хранения не является абсолютно безопасным. Если кто-то знает пароль вашего устройства или имеет разблокированное устройство, он может получить доступ к вашему контенту. Держите пароль в тайне, обновляйте iOS и включайте пароль устройства с коротким автоматическим блокированием.</p>
+<h2>10. Ваши права на конфиденциальность</h2>
+<p>В зависимости от места вашего проживания вы можете иметь право на доступ, исправление, удаление, перенос или ограничение обработки ваших личных данных, на возражение против обработки и отзыв согласия (например, на персонализированную рекламу).</p>
+<p>Поскольку содержимое хранилища никогда не покидает ваше устройство, большинство запросов выполняется прямо в приложении:</p>
+<p>Доступ / переносимость: используйте функции экспорта и резервного копирования приложения.</p>
+<p>Удаление: удалите элементы в приложении или удалите приложение, чтобы стереть всё, что оно сохранило.</p>
+<p>Выбор рекламы: измените разрешение отслеживания в Настройках iOS или используйте https://myadcenter.google.com.</p>
+<p>Аналитика: чтобы запросить удаление данных аналитики, связанных с вашим экземпляром приложения, напишите нам, и мы направим запрос Google, где это технически возможно.</p>
+<p>ЕЭЗ/Великобритания (GDPR): мы опираемся на законные интересы для аналитики и неперсонализированной рекламы, и на ваше согласие для персонализированной рекламы и любых дополнительных функций, отправляющих данные с устройства. Вы можете подать жалобу в местный надзорный орган.</p>
+<p>Калифорния (CCPA/CPRA): мы не продаём и не передаём личную информацию для межконтекстной поведенческой рекламы, как это определено калифорнийским правом, за исключением случаев, когда персонализированная реклама включена с вашего согласия. Мы не используем и не раскрываем конфиденциальную личную информацию в целях, выходящих за пределы предоставления приложения. Мы не будем дискриминировать вас за осуществление ваших прав.</p>
+<p>Другие регионы: мы уважаем равнозначные запросы жителей любой юрисдикции в мере, требуемой применимым правом.</p>
+<h2>11. Конфиденциальность детей</h2>
+<p>SPV не предназначен для детей младше 13 лет (или младше 16 лет в ЕЭЗ/Великобритании). Мы не собираем личную информацию у детей сознательно. В приложении нет системы учётных записей, поэтому мы не можем определить возраст пользователя. Если вы считаете, что ребёнок использовал приложение так, что данные были отправлены нашим поставщикам аналитики или рекламы, свяжитесь с нами, и мы примем разумные меры, включая запрос на удаление у этих поставщиков.</p>
+<h2>12. Международная передача</h2>
+<p>Мы никуда не передаём содержимое вашего хранилища. Данные, собранные Firebase и AdMob, обрабатываются Google на серверах в разных странах, включая США, с соблюдением собственных гарантий Google (включая стандартные договорные пункты, где требуется).</p>
+<h2>13. Сторонние ссылки</h2>
+<p>Приложение и его страница в App Store могут содержать ссылки на сторонние сайты (например, страницу помощи поставщика облачного хранилища). Мы не несём ответственности за практику конфиденциальности этих сайтов.</p>
+<h2>14. Изменения этой политики</h2>
+<p>Если мы изменим способ обработки данных в приложении, мы обновим эту страницу и дату вверху. Существенные изменения будут отмечены в примечаниях к выпуску приложения. Продолжение использования приложения после обновления означает, что вы принимаете обновлённую политику.</p>
+<h2>15. Контакт</h2>
+<p>Вопросы, запросы или жалобы по конфиденциальности:</p>
+<p>Мы ответим в течение 7 дней. Если вы находитесь в ЕЭЗ/Великобритании и не довольны нашим ответом, вы можете пожаловаться в местный орган по защите данных.</p>
+<p>Эта политика написана, чтобы её читали, а не чтобы за ней прятаться. Если что-то непонятно, спрашивайте нас.</p>
+</div>
+<div class="doc" data-lang="pl" data-title="Polityka prywatności" hidden>
+<div class="meta-block"><div class="meta">Aplikacja: SPV – Prywatny sejf zdjęć (iOS)</div><div class="meta">Deweloper: niezależny deweloper indywidualny («my»)</div><div class="meta">Ostatnia aktualizacja: 12 grudnia 2026 r.</div><div class="meta">Data wejścia w życie: 12 grudnia 2026 r.</div></div><h1>Polityka prywatności</h1>
+<h2>1. W skrócie</h2>
+<p>Nie ma konta ani rejestracji. Nie prowadzimy serwera dla Twoich treści.</p>
+<p>Twoje zdjęcia, filmy, nagrania audio i pliki pozostają na Twoim urządzeniu. Nigdy ich nie otrzymujemy i nie możemy do nich uzyskać dostępu.</p>
+<p>Nie sprzedajemy Twoich danych osobowych.</p>
+<p>Aplikacja korzysta z Google Firebase Analytics (statystyka użytkowania) oraz Google AdMob (reklamy w wersji bezpłatnej). Usługi te mogą zbierać dane o urządzeniu i użytkowaniu, jak opisano w sekcji 5.</p>
+<p>Zakupy są obsługiwane przez Apple. Nigdy nie widzimy danych Twojej karty.</p>
+<p>Kopia zapasowa powstaje tylko wtedy, gdy ją rozpoczniesz, i trafia do usługi pamięci przez Ciebie kontrolowanej (patrz sekcja 7).</p>
+<h2>2. Kim jesteśmy</h2>
+<p>SPV jest opracowywany i publikowany przez dewelopera indywidualnego, a nie firmę. Nie istnieje więc korporacyjny serwer, baza danych użytkowników ani zaplecze przechowujące zawartość sejfu.</p>
+<p>W sprawach pytań, próśb lub skarg dotyczących prywatności skontaktuj się z nami bezpośrednio. Staramy się odpowiadać w ciągu 7 dni.</p>
+<p>Niniejsza polityka dotyczy aplikacji SPV na iOS oraz strony produktu w App Store. Nie dotyczy usług stron trzecich, z którymi zdecydujesz się połączyć (sekcja 7) — każda z nich ma własną politykę.</p>
+<h2>3. Informacje pozostające na Twoim urządzeniu</h2>
+<p>Poniższe jest tworzone i przechowywane wyłącznie w prywatnej pamięci aplikacji na Twoim urządzeniu:</p>
+<p>Zdjęcia, filmy, pliki audio i dokumenty, które importujesz, przechwytujesz lub nagrywasz.</p>
+<p>Pliki przeniesione do drugiej przestrzeni (osobnej przestrzeni otwieranej drugim hasłem).</p>
+<p>Zdjęcia intruza robione automatycznie po wielokrotnych nieudanych próbach odblokowania.</p>
+<p>Twoje hasło, rodzaj blokady i ustawienia aplikacji (motyw, wybór ikony, kolejność sortowania).</p>
+<p>Lokalne dzienniki prób odblokowania, potrzebne do pokazania Ci historii włamań.</p>
+<p>Nie otrzymujemy niczego z powyższych. Zawartość sejfu nie jest przesyłana do nas, nie istnieje kopia zdalna i nie mamy sposobu jej odczytać, przywrócić ani odszyfrować. Jeśli usuniesz aplikację, te dane zostaną usunięte i nie będziemy mogli ich odzyskać.</p>
+<h2>4. Jakich uprawnień prosimy i dlaczego</h2>
+<p>iOS prosi o uprawnienie, gdy funkcja po raz pierwszy go potrzebuje. Możesz odmówić dowolnego z nich i nadal korzystać z pozostałej części aplikacji.</p>
+<p>UPRAWNIENIE DLACZEGO APLIKACJA GO PROSI CO SIĘ STANIE, JEŚLI ODMÓWISZ Biblioteka zdjęć Aby importować zdjęcia i filmy do sejfu oraz wybierać okładkę folderu i funkcje audio Nadal możesz korzystać z aparatu i funkcji audio Aparat Aby robić zdjęcia/filmy bezpośrednio do sejfu i przechwytywać intruza Aparat w aplikacji i przechwytywanie intruza są niedostępne Mikrofon Aby nagrywać notatki głosowe i audio w aplikacji Nagrywanie w aplikacji jest niedostępne Sieć lokalna Aby uruchomić tymczasową stronę przesyłania, pozwalającą komputerowi w tej samej sieci Wi-Fi wysyłać pliki Przesyłanie Wi-Fi jest niedostępne Face ID / Touch ID Aby odblokować sejf bez wpisywania hasła Nadal możesz odblokować hasłem Powiadomienia Aby pokazywać włączone przez Ciebie alerty o włamaniu Brak alertów o włamaniu Przejrzystość śledzenia Aby zapytać, czy aplikacja może używać Twojego identyfikatora reklamowego do spersonalizowanych reklam Nadal widzisz reklamy, ale niespersonalizowane Dopasowanie Face ID i Touch ID wykonuje iOS. Aplikacja otrzymuje tylko wynik tak/nie i nigdy nie widzi Twoich danych biometrycznych.</p>
+<p>W jednym konkretnym przypadku aplikacja może poprosić o dostęp do lokalizacji: iOS dołącza prośbę o uprawnienie do lokalizacji do niektórych procesów aparatu. Aplikacja nie zbiera, nie przechowuje ani nie przesyła Twojej lokalizacji. Możesz bezpiecznie wybrać «Nie zezwalaj» — wszystkie funkcje nadal działają.</p>
+<h2>5. Dane zbierane przez usługi trzecie</h2>
+<p>Wersja bezpłatna jest finansowana przez reklamy i zagregowane statystyki użytkowania. Usługi te są prowadzone przez Google i są jedynymi podmiotami otrzymującymi dane z aplikacji.</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>Cel: zrozumieć, które funkcje są używane, diagnozować awarie i ulepszać aplikację.</p>
+<p>Dotyczy: wersja i build aplikacji, model urządzenia, wersja systemu operacyjnego, język i region, zdarzenia sesji aplikacji (np.: otwarcie aplikacji, import pliku, wyświetlenie ekranu zakupu), pseudonimowy identyfikator instancji aplikacji oraz szacunkowe sygnały urządzenia.</p>
+<p>Nie dotyczy: zawartości sejfu, Twoich plików, hasła ani imienia.</p>
+<p>Polityka: https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>Cel: wyświetlanie reklam użytkownikom, którzy nie kupili SPV PRO.</p>
+<p>Dotyczy: identyfikatory urządzenia (w tym identyfikator reklamowy / IDFA tylko jeśli zezwalasz na śledzenie), adres IP (używany przez Google do szacowania regionu), zdarzenia interakcji z reklamą oraz dane diagnostyczne na poziomie aplikacji.</p>
+<p>Personalizacja: jeśli odrzucisz prośbę o przejrzystość śledzenia, reklamy są wyświetlane bez identyfikatora reklamowego. Możesz to zmienić w każdej chwili w Ustawieniach iOS → Prywatność i bezpieczeństwo → Śledzenie. Możesz też ograniczyć personalizację reklam na swoim koncie Google pod adresem https://myadcenter.google.com.</p>
+<p>Polityka: https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple przetwarza pobieranie z App Store, płatności, subskrypcje i raporty o awariach zgodnie z własną polityką prywatności. Apple może również pokazać Ci stronę produktu i oceny aplikacji. Zobacz https://www.apple.com/legal/privacy/.</p>
+<h2>5.4 Czego nie robimy</h2>
+<p>Nie używamy żadnych innych SDK analitycznych, atrybucyjnych, map ciepła, testów A/B ani pośredników danych. Nie sprzedajemy, nie wypożyczamy ani nie udostępniamy danych osobowych własnym reklamodawcom i nie tworzymy profili poszczególnych użytkowników.</p>
+<h2>6. Zakupy i subskrypcje</h2>
+<p>Subskrypcje i zakupy jednorazowe są w całości obsługiwane przez Apple poprzez zakupy w aplikacji. Otrzymujemy tylko:</p>
+<p>potwierdzenie, że zakup lub subskrypcja jest aktywna, identyfikator produktu (np. plan miesięczny, roczny lub dożywotni), zagregowane, nieidentyfikujące raporty przychodów od Apple.</p>
+<p>Nigdy nie otrzymujemy Twojego imienia, adresu e-mail, adresu rozliczeniowego ani numeru karty. Zarządzaj lub anuluj subskrypcje w Ustawieniach iOS → Twoje konto Apple → Subskrypcje. Zwroty są obsługiwane przez Apple pod adresem https://reportaproblem.apple.com.</p>
+<h2>7. Kopie zapasowe i przesyłanie rozpoczynane przez Ciebie</h2>
+<p>Twój sejf nie jest kopiowany do nas. Gdy wybierzesz kopię zapasową lub przesyłanie, dane trafiają do miejsca docelowego, które konfigurujesz, a nie do nas:</p>
+<p>Serwer WebDAV (np. NAS, serwer hostowany samodzielnie lub dysk w chmurze oferujący WebDAV) — pliki są wysyłane na wprowadzony przez Ciebie adres i konto. Dane uwierzytelniające są przechowywane w pęku kluczy iOS na Twoim urządzeniu.</p>
+<p>Aliyun Drive — jeśli podłączysz własne konto Aliyun Drive, wybrane pliki są wysyłane na to konto.</p>
+<p>iCloud / kopia zapasowa urządzenia — jeśli na urządzeniu włączona jest kopia iCloud i dane aplikacji są w niej uwzględnione, Apple przechowuje zaszyfrowaną kopię pod Twoim kontem Apple. Możesz wykluczyć aplikację z kopii iCloud w Ustawieniach iOS → Twoje konto Apple → iCloud → Zarządzaj pamięcią.</p>
+<p>Lokalne przesyłanie Wi-Fi lub FTP — gdy strona przesyłania jest otwarta, komputer w tej samej sieci może czytać i zapisywać w aplikacji. Połączenie jest ograniczone do Twojej sieci lokalnej i kończy się po zamknięciu strony.</p>
+<p>Każde miejsce docelowe podlega własnej polityce prywatności. To Ty odpowiadasz za wybór zaufanych miejsc.</p>
+<h2>8. Jak długo przechowujemy dane</h2>
+<p>Zawartość sejfu i ustawienia: dopóki nie usuniesz ich w aplikacji lub nie usuniesz aplikacji. Nie przechowujemy kopii.</p>
+<p>Dane analityczne: przechowywane przez Google zgodnie z ustawieniami retencji naszego projektu Firebase (obecnie 14 miesięcy dla danych zdarzeń).</p>
+<p>Dane reklamowe: przechowywane przez Google zgodnie z jego polityką reklamową.</p>
+<p>Zapisy zakupów: przechowywane przez Apple jako sprzedawcę.</p>
+<h2>9. Bezpieczeństwo</h2>
+<p>Zawartość sejfu jest przechowywana w piaskownicy aplikacji, którą iOS izoluje od innych aplikacji i chroni za pomocą ochrony danych iOS oraz hasła urządzenia.</p>
+<p>Dostęp do aplikacji jest kontrolowany przez Twoje hasło oraz opcjonalnie Face ID lub Touch ID.</p>
+<p>Nie prowadzimy serwera przechowującego Twoje treści, więc nie istnieje kopia po stronie serwera, która mogłaby zostać naruszona.</p>
+<p>Niektóre funkcje dodają drugą warstwę: osobną przestrzeń z własnym hasłem oraz zdjęcia intruza przy nieudanych próbach odblokowania.</p>
+<p>Żadna metoda przechowywania nie jest w pełni bezpieczna. Jeśli ktoś zna hasło Twojego urządzenia lub ma odblokowane urządzenie, może uzyskać dostęp do Twoich treści. Chroń hasło, aktualizuj iOS i włącz hasło urządzenia z krótkim automatycznym blokowaniem.</p>
+<h2>10. Twoje prawa do prywatności</h2>
+<p>W zależności od miejsca zamieszkania możesz mieć prawo dostępu, sprostowania, usunięcia, przeniesienia lub ograniczenia przetwarzania danych osobowych, sprzeciwu wobec przetwarzania oraz wycofania zgody (np. na spersonalizowane reklamy).</p>
+<p>Ponieważ zawartość sejfu nigdy nie opuszcza Twojego urządzenia, większość próśb jest realizowana bezpośrednio w aplikacji:</p>
+<p>Dostęp / przenośność: użyj funkcji eksportu i kopii zapasowej aplikacji.</p>
+<p>Usunięcie: usuń elementy w aplikacji lub usuń aplikację, aby usunąć wszystko, co zapisała.</p>
+<p>Wybory reklamowe: zmień uprawnienie śledzenia w Ustawieniach iOS lub użyj https://myadcenter.google.com.</p>
+<p>Analityka: aby poprosić o usunięcie danych analitycznych powiązanych z Twoją instancją aplikacji, napisz do nas, a przekażemy próśbę Google, gdzie technicznie możliwe.</p>
+<p>EOG/Wielka Brytania (RODO): opieramy analitykę i reklamy niespersonalizowane na uzasadnionym interesie, a reklamy spersonalizowane i dowolną opcjonalną funkcję wysyłającą dane z urządzenia na Twojej zgodzie. Możesz złożyć skargę do lokalnego organu nadzorczego.</p>
+<p>Kalifornia (CCPA/CPRA): nie sprzedajemy ani nie udostępniamy danych osobowych do reklam behawioralnych obejmujących wiele kontekstów, zgodnie z definicją w prawie kalifornijskim, z wyjątkiem sytuacji, gdy spersonalizowane reklamy są włączone za Twoją zgodą. Nie używamy ani nie ujawniamy poufnych danych osobowych w celach innych niż świadczenie aplikacji. Nie będziemy Cię dyskryminować za korzystanie z praw.</p>
+<p>Inne regiony: honorujemy równoważne próśby mieszkańców dowolnej jurysdykcji w zakresie wymaganym przez obowiązujące prawo.</p>
+<h2>11. Prywatność dzieci</h2>
+<p>SPV nie jest przeznaczony dla dzieci poniżej 13 roku życia (poniżej 16 w EOG/Wielkiej Brytanii). Nie zbieramy świadomie danych osobowych od dzieci. Aplikacja nie ma systemu kont, więc nie możemy znać wieku użytkownika. Jeśli uważasz, że dziecko korzystało z aplikacji w sposób, który wysłał dane do naszych dostawców analityki lub reklamy, skontaktuj się z nami, a podejmiemy rozsądne kroki, w tym poprosimy tych dostawców o usunięcie.</p>
+<h2>12. Przekazywanie międzynarodowe</h2>
+<p>Nie przekazujemy zawartości Twojego sejfu nigdzie. Dane zebrane przez Firebase i AdMob są przetwarzane przez Google na serwerach w różnych krajach, w tym w Stanach Zjednoczonych, zgodnie z własnymi zabezpieczeniami Google (w tym standardowymi klauzulami umownymi, gdzie wymagane).</p>
+<h2>13. Linki stron trzecich</h2>
+<p>Aplikacja i jej strona w App Store mogą zawierać linki do witryn stron trzecich (np. strona pomocy dostawcy pamięci w chmurze). Nie odpowiadamy za praktyki prywatności tych witryn.</p>
+<h2>14. Zmiany niniejszej polityki</h2>
+<p>Jeśli zmienimy sposób przetwarzania danych przez aplikację, zaktualizujemy tę stronę i datę u góry. Istotne zmiany zostaną odnotowane w informacjach o wydaniu aplikacji. Dalsze korzystanie z aplikacji po aktualizacji oznacza akceptację zaktualizowanej polityki.</p>
+<h2>15. Kontakt</h2>
+<p>Pytania, prośby lub skargi dotyczące prywatności:</p>
+<p>Odpowiadamy w ciągu 7 dni. Jeśli jesteś w EOG/Wielkiej Brytanii i nie jesteś zadowolony z naszej odpowiedzi, możesz złożyć skargę do lokalnego organu ochrony danych.</p>
+<p>Niniejsza polityka jest napisana, by ją czytano, a nie by się za nią chować. Jeśli coś jest niejasne, zapytaj nas.</p>
+</div>
+<div class="doc" data-lang="nl" data-title="Privacybeleid" hidden>
+<div class="meta-block"><div class="meta">App: SPV – Privé Fotokluis (iOS)</div><div class="meta">Ontwikkelaar: een onafhankelijke individuele ontwikkelaar (&quot;wij&quot;, &quot;ons&quot;, &quot;onze&quot;)</div><div class="meta">Laatst bijgewerkt: 12 december 2026</div><div class="meta">Ingangsdatum: 12 december 2026</div></div><h1>Privacybeleid</h1>
+<h2>1. In het kort</h2>
+<p>Er is geen account en geen registratie. Wij exploiteren geen server voor uw inhoud.</p>
+<p>Uw foto&#x27;s, video&#x27;s, audio-opnamen en bestanden blijven op uw apparaat. Wij ontvangen ze nooit en kunnen er niet bij.</p>
+<p>Wij verkopen uw persoonsgegevens niet.</p>
+<p>De app gebruikt Google Firebase Analytics (gebruiksstatistieken) en Google AdMob (advertenties in de gratis versie). Deze diensten kunnen apparaat- en gebruikersgegevens verzamelen zoals beschreven in sectie 5.</p>
+<p>Aankopen worden door Apple verwerkt. Wij zien nooit uw kaartgegevens.</p>
+<p>Back-ups vinden alleen plaats wanneer u ze start, naar een opslagdienst die u beheert (sectie 7).</p>
+<h2>2. Wie wij zijn</h2>
+<p>SPV is ontwikkeld en uitgegeven door een individuele ontwikkelaar, niet door een onderneming. Er is daarom geen bedrijfsserver, geen gebruikersdatabase en geen backend die de inhoud van de kluis opslaat.</p>
+<p>Voor elke privacyvraag, -aanvraag of -klacht kunt u rechtstreeks contact met ons opnemen. Wij streven ernaar binnen 7 dagen te reageren.</p>
+<p>Dit beleid is van toepassing op de iOS-app SPV en op de productpagina in de App Store. Het is niet van toepassing op diensten van derden die u ervoor kiest te koppelen (sectie 7); elk van die diensten heeft een eigen beleid.</p>
+<h2>3. Informatie die op uw apparaat blijft</h2>
+<p>Het volgende wordt alleen aangemaakt en opgeslagen in de privéopslag van de app op uw apparaat:</p>
+<p>Foto&#x27;s, video&#x27;s, audiobestanden en documenten die u importeert, vastlegt of opneemt.</p>
+<p>Bestanden die u naar een tweede ruimte verplaatst (de aparte ruimte die met een tweede toegangscode wordt geopend).</p>
+<p>Inbraakfoto&#x27;s die automatisch worden gemaakt na herhaalde mislukte ontgrendelingspogingen.</p>
+<p>Uw toegangscode, vergrendelingstype en app-instellingen (thema, pictogramkeuze, sorteervolgorde).</p>
+<p>Lokale logboeken over ontgrendelingspogingen, nodig om u de inbraakgeschiedenis te tonen.</p>
+<p>Wij ontvangen niets van het bovenstaande. Er vindt geen verzending van kluisinhoud naar ons plaats, er bestaat geen externe kopie en wij hebben geen enkele manier om deze te lezen, te herstellen of te ontsleutelen. Als u de app verwijdert, worden deze gegevens ermee verwijderd en kunnen wij ze niet herstellen.</p>
+<h2>4. De toestemmingen die wij vragen en waarom</h2>
+<p>iOS vraagt om toestemming wanneer een functie die voor het eerst nodig heeft. U kunt elk van die verzoeken weigeren en toch de rest van de app gebruiken.</p>
+<p>TOESTEMMING WAAROM DE APP DIT VRAAGT WAT ER GEBEURT ALS U WEIGERT Fotobibliotheek Om foto&#x27;s en video&#x27;s naar uw kluis te importeren en een mapomslag en audiofuncties te kiezen U kunt de camera en de audiofuncties nog steeds gebruiken Camera Om foto&#x27;s/video&#x27;s rechtstreeks in de kluis te maken en inbraakfoto&#x27;s vast te leggen De camera in de app en de vastlegging van inbraakfoto&#x27;s zijn niet beschikbaar Microfoon Om spraakmemo&#x27;s en audio in de app op te nemen Opnemen in de app is niet beschikbaar Lokaal netwerk Om een tijdelijke overdrachtspagina te gebruiken zodat een computer in hetzelfde netwerk bestanden naar de app kan sturen Wi-Fi-overdracht is niet beschikbaar Face ID / Touch ID Om de kluis te ontgrendelen zonder uw toegangscode in te voeren U kunt nog steeds met de toegangscode ontgrendelen Meldingen Om de door u ingeschakelde inbraakmeldingen te tonen Geen inbraakmeldingen Transparantie van app-tracking Om te vragen of de app uw advertentie-identificatie mag gebruiken voor gepersonaliseerde advertenties U ziet nog steeds advertenties, maar niet-gepersonaliseerd De vergelijking van Face ID en Touch ID wordt door iOS uitgevoerd. De app ontvangt alleen een ja/nee-resultaat en ziet nooit uw biometrische gegevens.</p>
+<p>In één specifiek geval kan de app om locatietoegang vragen: iOS koppelt een verzoek om locatietoegang aan sommige cameraprocessen. De app verzamelt, slaat of verzendt uw locatie niet. U kunt veilig &#x27;Niet toestaan&#x27; kiezen en elke functie blijft werken.</p>
+<h2>5. Gegevens verzameld door diensten van derden</h2>
+<p>De gratis versie wordt gefinancierd door advertenties en geaggregeerde gebruiksstatistieken. Deze diensten worden door Google geëxploiteerd en zijn de enige partijen die gegevens van de app ontvangen.</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>Doel: inzicht krijgen in welke functies worden gebruikt, storingen diagnosticeren en de app verbeteren.</p>
+<p>Betrokken gegevens: app-versie en buildnummer, apparaatmodel, versie van het besturingssysteem, taal en regio, gebeurtenissen tijdens appsessies (bijvoorbeeld: app geopend, bestand geïmporteerd, aankoopscherm weergegeven), een pseudonieme identificatie van de app-instantie en grove apparaatsignalen.</p>
+<p>Niet betrokken: de inhoud van uw kluis, uw bestanden, uw toegangscode of uw naam.</p>
+<p>Beleid: https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>Doel: advertenties tonen aan gebruikers die SPV PRO niet hebben gekocht.</p>
+<p>Betrokken gegevens: apparaatidentificatie (met inbegrip van de advertentie-identificatie / IDFA alleen als u het volgen toestaat), IP-adres (door Google gebruikt om de regio te schatten), gebeurtenissen bij advertentie-interacties en diagnostische gegevens op app-niveau.</p>
+<p>Personalisatie: als u het verzoek van Transparantie van app-tracking weigert, worden advertenties zonder de advertentie-identificatie getoond. U kunt dit op elk moment wijzigen in iOS-instellingen → Privacy en beveiliging → Volgen. U kunt de personalisatie van advertenties ook beperken in uw Google-account via https://myadcenter.google.com.</p>
+<p>Beleid: https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple verwerkt downloads, betalingen, abonnementen en rapporten over storingen vanuit de App Store volgens Apple&#x27;s eigen privacybeleid. Apple kan u ook de productpagina en beoordelingen van de app tonen. Zie https://www.apple.com/legal/privacy/.</p>
+<h2>5.4 Wat wij niet doen</h2>
+<p>Wij gebruiken geen andere SDK&#x27;s voor analyse, attributie, warmtekaarten, A/B-tests of databrokers. Wij verkopen, verhuren of delen geen persoonsgegevens met onze eigen adverteerders en wij bouwen geen profielen van individuele gebruikers op.</p>
+<h2>6. Aankopen en abonnementen</h2>
+<p>Abonnementen en eenmalige aankopen worden volledig door Apple via in-app-aankopen afgehandeld. Wij ontvangen alleen:</p>
+<p>een bevestiging dat een aankoop of abonnement actief is, de productidentificatie (bijvoorbeeld een maandelijks, jaarlijks of levenslang plan), geaggregeerde, niet-identificerende omzetrapporten van Apple.</p>
+<p>Wij ontvangen nooit uw naam, e-mailadres, factuuradres of kaartnummer. Beheer of annuleer abonnementen in iOS-instellingen → uw Apple-account → Abonnementen. Terugbetalingen worden door Apple afgehandeld via https://reportaproblem.apple.com.</p>
+<h2>7. Back-ups en overdrachten die u zelf start</h2>
+<p>Er wordt geen back-up van uw kluis naar ons gemaakt. Wanneer u kiest voor een back-up of overdracht, gaan de gegevens naar een bestemming die u instelt, niet naar ons:</p>
+<p>WebDAV-server (bijvoorbeeld een NAS, een zelf gehoste server of een cloudschijf die WebDAV biedt) — de bestanden worden naar het ingevulde adres en account verzonden. De inloggegevens worden in de iOS Keychain op uw apparaat opgeslagen.</p>
+<p>Aliyun Drive — als u uw eigen Aliyun Drive-account koppelt, worden de geselecteerde bestanden naar dat account verzonden.</p>
+<p>iCloud / back-up van het apparaat — als iCloud-back-up op uw apparaat is ingeschakeld en de gegevens van de app zijn opgenomen, slaat Apple een versleutelde kopie op onder uw Apple-account. U kunt de app uitsluiten van iCloud-back-up in iOS-instellingen → uw Apple-account → iCloud → Opslag van account beheren.</p>
+<p>Lokale Wi-Fi- of FTP-overdracht — zolang de overdrachtspagina openstaat, kan een computer in hetzelfde netwerk de app lezen en beschrijven. De verbinding is beperkt tot uw lokale netwerk en stopt wanneer u de pagina sluit.</p>
+<p>Elke bestemming wordt door zijn eigen privacybeleid beheerst. Het is uw verantwoordelijkheid om bestemmingen te kiezen die u vertrouwt.</p>
+<h2>8. Hoe lang wij gegevens bewaren</h2>
+<p>Inhoud en instellingen van de kluis: totdat u ze in de app verwijdert of de app verwijdert. Wij bewaren geen kopie.</p>
+<p>Analysegegevens: bewaard door Google volgens de bewaarinstellingen van ons Firebase-project (momenteel 14 maanden voor gebeurtenisgegevens).</p>
+<p>Advertentiegegevens: bewaard door Google volgens zijn advertentiebeleid.</p>
+<p>Aankoopgegevens: bewaard door Apple als de handelaar die de transactie registreert.</p>
+<h2>9. Beveiliging</h2>
+<p>De inhoud van de kluis wordt opgeslagen in de sandbox van de app, die door iOS van andere apps wordt geïsoleerd en beschermd met iOS Data Protection en de toegangscode van uw apparaat.</p>
+<p>Toegang tot de app wordt geregeld door uw toegangscode en, optioneel, door Face ID of Touch ID.</p>
+<p>Wij exploiteren geen server die uw inhoud opslaat, dus er is geen kopie aan de serverzijde die kan worden gecompromitteerd.</p>
+<p>Sommige functies voegen een tweede laag toe: een aparte ruimte met een eigen toegangscode en inbraakfoto&#x27;s bij mislukte ontgrendelingspogingen.</p>
+<p>Geen enkele opslagmethode is volkomen veilig. Als iemand de toegangscode van uw apparaat kent of een ontgrendeld apparaat heeft, kan hij mogelijk bij uw inhoud komen. Houd uw toegangscode geheim, houd iOS actueel en schakel een apparaatcode in met een korte automatische vergrendeling.</p>
+<h2>10. Uw privacyrechten</h2>
+<p>Afhankelijk van uw woonplaats kunt u het recht hebben om uw persoonsgegevens in te zien, te corrigeren, te verwijderen, over te dragen of de verwerking ervan te beperken, om bezwaar te maken tegen verwerking en om toestemming in te trekken (bijvoorbeeld voor gepersonaliseerde advertenties).</p>
+<p>Omdat de inhoud van de kluis uw apparaat nooit verlaat, worden de meeste verzoeken direct in de app afgehandeld:</p>
+<p>Inzage / overdraagbaarheid: gebruik de export- en back-upfuncties van de app.</p>
+<p>Verwijdering: verwijder items in de app, of verwijder de app om alles wat hij heeft opgeslagen te wissen.</p>
+<p>Advertentiekeuzes: wijzig de toestemming voor het volgen in iOS-instellingen, of ga naar https://myadcenter.google.com.</p>
+<p>Analyse: om verwijdering te vragen van analysegegevens die aan uw app-instantie zijn gekoppeld, stuurt u ons een e-mail en wij sturen het verzoek door naar Google waar dat technisch mogelijk is.</p>
+<p>EER/Verenigd Koninkrijk (GDPR): wij baseren ons op gerechtvaardigde belangen voor analyse en voor het tonen van niet-gepersonaliseerde advertenties, en op uw toestemming voor gepersonaliseerde advertenties en voor elke optionele functie die gegevens van uw apparaat verzendt. U kunt een klacht indienen bij uw lokale toezichthoudende autoriteit.</p>
+<p>Californië (CCPA/CPRA): wij verkopen of delen geen persoonsgegevens voor contextoverschrijdende gedragsadvertenties, zoals die termen naar Californisch recht worden gedefinieerd, behalve voor zover gepersonaliseerde advertenties met uw toestemming zijn ingeschakeld. Wij gebruiken of openbaren geen gevoelige persoonsgegevens voor andere doeleinden dan het leveren van de app. U wordt niet gediscrimineerd omdat u uw rechten uitoefent.</p>
+<p>Andere regio&#x27;s: wij honoreren gelijkwaardige verzoeken van inwoners van elk rechtsgebied, voor zover het toepasselijke recht dat vereist.</p>
+<h2>11. Privacy van kinderen</h2>
+<p>SPV is niet gericht op kinderen jonger dan 13 jaar (of jonger dan 16 jaar in de EER/Verenigd Koninkrijk). Wij verzamelen niet bewust persoonsgegevens van kinderen. De app heeft geen accountsysteem, dus wij kunnen de leeftijd van een gebruiker niet vaststellen. Als u denkt dat een kind de app op een manier heeft gebruikt waardoor gegevens naar onze analyse- of advertentieleveranciers zijn verzonden, neem dan contact met ons op; wij zullen redelijke maatregelen nemen, waaronder het vragen om verwijdering bij die leveranciers.</p>
+<h2>12. Internationale overdrachten</h2>
+<p>Wij verzenden uw kluisinhoud nergens naartoe. Gegevens die door Firebase en AdMob worden verzameld, worden door Google verwerkt op servers in verschillende landen, waaronder de Verenigde Staten, onder de eigen waarborgen van Google (met inbegrip van standaardcontractbepalingen waar vereist).</p>
+<h2>13. Links van derden</h2>
+<p>De app en de App Store-pagina kunnen links bevatten naar websites van derden (bijvoorbeeld de helppagina van een cloudopslagprovider). Wij zijn niet verantwoordelijk voor de privacypraktijken van die websites.</p>
+<h2>14. Wijzigingen in dit beleid</h2>
+<p>Als wij de manier waarop de app gegevens verwerkt wijzigen, zullen wij deze pagina bijwerken en de datum bovenaan aanpassen. Belangrijke wijzigingen worden vermeld in de versieaantekeningen van de app. Door de app na een update te blijven gebruiken, aanvaardt u het bijgewerkte beleid.</p>
+<h2>15. Contact</h2>
+<p>Vragen, verzoeken of klachten over privacy:</p>
+<p>Wij reageren binnen 7 dagen. Als u in de EER/Verenigd Koninkrijk woont en niet tevreden bent met ons antwoord, kunt u een klacht indienen bij uw lokale autoriteit voor gegevensbescherming.</p>
+<p>Dit beleid is geschreven om gelezen te worden, niet om zich erachter te verschuilen. Als iets hier onduidelijk is, vraag het ons.</p>
+</div>
+<div class="doc" data-lang="sv" data-title="Integritetspolicy" hidden>
+<div class="meta-block"><div class="meta">App: SPV – Privat fotovalv (iOS)</div><div class="meta">Utvecklare: en oberoende enskild utvecklare (”vi”, ”oss”, ”vår”)</div><div class="meta">Senast uppdaterad: 12 december 2026</div><div class="meta">Ikraftträdandedatum: 12 december 2026</div></div><h1>Integritetspolicy</h1>
+<h2>1. Den korta versionen</h2>
+<p>Det finns inget konto och ingen registrering. Vi driver ingen server för ditt innehåll.</p>
+<p>Dina foton, videor, ljudinspelningar och filer stannar på din enhet. Vi tar aldrig emot dem och kan inte komma åt dem.</p>
+<p>Vi säljer inte dina personuppgifter.</p>
+<p>Appen använder Google Firebase Analytics (användningsstatistik) och Google AdMob (reklam i den kostnadsfria versionen). Dessa tjänster kan samla in data om enheten och användningen enligt beskrivningen i avsnitt 5.</p>
+<p>Köp behandlas av Apple. Vi ser aldrig dina kortuppgifter.</p>
+<p>Säkerhetskopiering sker endast när du startar den, till en lagringstjänst som du kontrollerar (avsnitt 7).</p>
+<h2>2. Vilka vi är</h2>
+<p>SPV utvecklas och publiceras av en enskild utvecklare, inte av ett företag. Därför finns ingen företagsserver, ingen användardatabas och ingen serverdel som lagrar innehållet i valvet.</p>
+<p>För frågor, förfrågningar eller klagomål om integritet, kontakta oss direkt. Vi strävar efter att svara inom 7 dagar.</p>
+<p>Denna policy gäller för iOS-appen SPV och för produktsida på App Store. Den gäller inte för någon tredjepartstjänst som du väljer att ansluta (avsnitt 7), eftersom var och en har sin egen policy.</p>
+<h2>3. Information som stannar på din enhet</h2>
+<p>Följande skapas och lagras endast i appens privata lagring på din enhet:</p>
+<p>Foton, videor, ljudfiler och dokument som du importerar, tar upp eller spelar in.</p>
+<p>Filer som du flyttar till ett andra utrymme (det separata utrymmet som öppnas med en andra lösenkod).</p>
+<p>Intrångsbilder som tas automatiskt efter upprepade misslyckade upplåsningsförsök.</p>
+<p>Din lösenkod, låstyp och appinställningar (tema, ikonval, sorteringsordning).</p>
+<p>Lokala loggar om upplåsningsförsök, som behövs för att visa dig historiken över intrångsförsök.</p>
+<p>Vi tar inte emot något av ovanstående. Inget innehåll från valvet laddas upp till oss, det finns ingen fjärrkopia och vi har inget sätt att läsa, återställa eller dekryptera det. Om du raderar appen raderas även dessa data, och vi kan inte återställa dem.</p>
+<h2>4. Behörigheter vi begär och varför</h2>
+<p>iOS ber om behörighet första gången en funktion behöver den. Du kan neka vilken som helst av dem och fortfarande använda resten av appen.</p>
+<p>BEHÖRIGHET VARFÖR APPEN BER OM DEN VAD SOM HÄNDER OM DU NEKAR Bildbibliotek För att importera foton och videor till ditt valv och låta dig välja en mappomslagsbild och ljudfunktioner Du kan fortfarande använda kameran och ljudfunktionerna Kamera För att ta foton/videor direkt in i valvet och fånga intrångsbilder Kameran i appen och inspelning av intrångsbilder är inte tillgängliga Mikrofon För att spela in röstmemon och ljud inne i appen Inspelning i appen är inte tillgänglig Lokalt nätverk För att köra en tillfällig överföringssida så att en dator på samma Wi-Fi kan skicka filer till appen Wi-Fi-överföring är inte tillgänglig Face ID / Touch ID För att låsa upp valvet utan att skriva din lösenkod Du kan fortfarande låsa upp med lösenkoden Aviseringar För att visa de intrångsvarningar du aktiverat Inga intrångsvarningar App-spårningstransparens För att fråga om appen får använda din reklamidentifierare för personanpassad reklam Du ser fortfarande reklam, men icke-personanpassad Matchning med Face ID och Touch ID utförs av iOS. Appen får bara ett ja/nej-svar och ser aldrig dina biometriska data.</p>
+<p>Appen kan begära åtkomst till platsen i ett särskilt fall: iOS kopplar en begäran om platsbehörighet till vissa kameraflöden. Appen samlar inte in, lagrar eller överför din plats. Du kan tryggt välja ”Tillåt inte”, och alla funktioner fortsätter att fungera.</p>
+<h2>5. Data som samlas in av tredjepartstjänster</h2>
+<p>Den kostnadsfria versionen finansieras genom reklam och aggregerad användningsstatistik. Dessa tjänster drivs av Google och är de enda som tar emot data från appen.</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>Syfte: förstå vilka funktioner som används, diagnostisera krascher och förbättra appen.</p>
+<p>Berörda data: appens version och byggnummer, enhetsmodell, operativsystemets version, språk och region, händelser i appens session (till exempel: appen öppnades, fil importerades, köpsidan visades), en pseudonym identifierare för appinstansen och grova signaler från enheten.</p>
+<p>Ej berörda: innehållet i ditt valv, dina filer, din lösenkod eller ditt namn.</p>
+<p>Policy: https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>Syfte: visa reklam för användare som inte har köpt SPV PRO.</p>
+<p>Berörda data: enhetsidentifierare (inklusive reklamidentifieraren / IDFA endast om du tillåter spårning), IP-adress (som Google använder för att uppskatta regionen), händelser för interaktion med reklam och diagnostiska data på appnivå.</p>
+<p>Personanpassning: om du avvisar begäran om app-spårningstransparens visas reklamen utan reklamidentifieraren. Du kan ändra detta när som helst i iOS-inställningar → Integritet och säkerhet → Spårning. Du kan också begränsa personanpassningen av reklam i ditt Google-konto på https://myadcenter.google.com.</p>
+<p>Policy: https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple behandlar nedladdningar, betalningar, abonnemang och kraschrapporter från App Store enligt Apples egen integritetspolicy. Apple kan också visa dig appens produktsida och betyg. Se https://www.apple.com/legal/privacy/.</p>
+<h2>5.4 Vad vi inte gör</h2>
+<p>Vi använder inga andra utvecklingskit för analys, attribuering, värmekartor, A/B-testning eller datamäkling. Vi säljer, hyr ut eller delar inte personuppgifter med egna annonsörer, och vi skapar inte profiler för enskilda användare.</p>
+<h2>6. Köp och abonnemang</h2>
+<p>Abonnemang och engångsköp hanteras helt av Apple via köp i appen. Vi får bara:</p>
+<p>en bekräftelse på att ett köp eller abonnemang är aktivt, produktidentifieraren (till exempel en månads-, års- eller livstidsplan), aggregerade, icke-identificerande intäktsrapporter från Apple.</p>
+<p>Vi får aldrig ditt namn, din e-postadress, din faktureringsadress eller ditt kortnummer. Hantera eller avsluta abonnemang i iOS-inställningar → ditt Apple-konto → Abonnemang. Återbetalningar hanteras av Apple på https://reportaproblem.apple.com.</p>
+<h2>7. Säkerhetskopior och överföringar som du startar själv</h2>
+<p>Ditt valv säkerhetskopieras inte till oss. När du väljer att göra en säkerhetskopia eller överföring går data till en destination som du konfigurerar, inte till oss:</p>
+<p>WebDAV-server (till exempel en NAS, en server du huserar själv eller en molnlagring som erbjuder WebDAV) — filerna skickas till den adress och det konto du angav. Inloggningsuppgifterna lagras i iOS Keychain på din enhet.</p>
+<p>Aliyun Drive — om du ansluter ditt eget Aliyun Drive-konto skickas de filer du väljer till det kontot.</p>
+<p>iCloud / säkerhetskopia av enheten — om iCloud-säkerhetskopiering är aktiverad på din enhet och appens data ingår, lagrar Apple en krypterad kopia under ditt Apple-konto. Du kan undanta appen från iCloud-säkerhetskopiering i iOS-inställningar → ditt Apple-konto → iCloud → Hantera lagringsutrymme.</p>
+<p>Lokal Wi-Fi- eller FTP-överföring — medan överföringssidan är öppen kan en dator i samma nätverk läsa från och skriva till appen. Anslutningen är begränsad till ditt lokala nätverk och avslutas när du stänger sidan.</p>
+<p>Varje destination styrs av sin egen integritetspolicy. Det är ditt ansvar att välja destinationer du litar på.</p>
+<h2>8. Hur länge vi sparar data</h2>
+<p>Innehåll och inställningar i valvet: tills du raderar dem i appen eller raderar appen. Vi har ingen kopia.</p>
+<p>Analysdata: sparas av Google enligt bevarandeinställningarna i vårt Firebase-projekt (för närvarande 14 månader för händelsedata).</p>
+<p>Reklamdata: sparas av Google enligt dess reklampolicyer.</p>
+<p>Köpuppgifter: sparas av Apple som försäljare.</p>
+<h2>9. Säkerhet</h2>
+<p>Innehållet i valvet lagras i appens sandbox, som iOS isolerar från andra appar och skyddar med iOS dataskydd och din enhets lösenkod.</p>
+<p>Åtkomst till appen kontrolleras av din lösenkod och, valfritt, av Face ID eller Touch ID.</p>
+<p>Vi driver ingen server som lagrar ditt innehåll, så det finns ingen kopia på serversidan som kan röjas.</p>
+<p>Vissa funktioner tillför ett andra lager: ett separat utrymme med egen lösenkod och intrångsbilder från misslyckade upplåsningsförsök.</p>
+<p>Ingen lagringsmetod är helt säker. Om någon känner till din enhets lösenkod eller har en upplåst enhet kan de kanske komma åt ditt innehåll. Håll din lösenkod hemlig, håll iOS uppdaterat och aktivera en enhetslösenkod med kort automatisk låsning.</p>
+<h2>10. Dina integritetsrättigheter</h2>
+<p>Beroende på var du bor kan du ha rätt att få tillgång till, rätta, radera, flytta eller begränsa behandlingen av dina personuppgifter, att invända mot behandling och att återkalla samtycke (till exempel för personanpassad reklam).</p>
+<p>Eftersom innehållet i valvet aldrig lämnar din enhet tillgodoses de flesta förfrågningar direkt i appen:</p>
+<p>Tillgång / portabilitet: använd appens export- och säkerhetskopieringsfunktioner.</p>
+<p>Radering: radera objekt i appen eller radera appen för att ta bort allt den lagrat.</p>
+<p>Reklamval: ändra spårningsbehörigheten i iOS-inställningar eller använd https://myadcenter.google.com.</p>
+<p>Analysdata: om du vill begära radering av analysdata som är kopplade till din appinstans, mejla oss så vidarebefordrar vi förfrågan till Google där det är tekniskt möjligt.</p>
+<p>EES/Storbritannien (GDPR): vi grundar oss på berättigade intressen för analys och för icke-personanpassad reklam, och på ditt samtycke för personanpassad reklam och för alla valfria funktioner som skickar data från din enhet. Du kan lämna in ett klagomål till din lokala tillsynsmyndighet.</p>
+<p>Kalifornien (CCPA/CPRA): vi säljer eller delar inte personuppgifter för beteendebaserad reklam över kontexter, enligt dessa termers definition i kalifornisk lag, förutom i den mån personanpassad reklam aktiveras med ditt samtycke. Vi använder eller lämnar inte ut känsliga personuppgifter för andra ändamål än att tillhandahålla appen. Du kommer inte att diskrimineras för att du utövar dina rättigheter.</p>
+<p>Andra regioner: vi tillmötesgår motsvarande förfrågningar från invånare i vilken jurisdiktion som helst, i den mån tillämplig lag kräver det.</p>
+<h2>11. Barns integritet</h2>
+<p>SPV riktar sig inte till barn under 13 år (eller under 16 år i EES/Storbritannien). Vi samlar inte medvetet in personuppgifter från barn. Appen har inget kontosystem, så vi kan inte fastställa en användares ålder. Om du tror att ett barn har använt appen på ett sätt som skickat data till våra leverantörer av analys- eller reklamtjänster, kontakta oss så vidtar vi rimliga åtgärder, inklusive att begära radering hos dessa leverantörer.</p>
+<h2>12. Internationella överföringar</h2>
+<p>Vi överför inte innehållet i ditt valv någonstans. Data som samlas in av Firebase och AdMob behandlas av Google på servrar i olika länder, inklusive USA, med Googles egna skyddsåtgärder (inklusive standardavtalsklausuler där så krävs).</p>
+<h2>13. Länkar till tredje part</h2>
+<p>Appen och dess App Store-sida kan innehålla länkar till webbplatser från tredje part (till exempel en hjälpsida från en molnlagringstjänst). Vi ansvarar inte för integritetspraxisen på dessa webbplatser.</p>
+<h2>14. Ändringar av denna policy</h2>
+<p>Om vi ändrar hur appen hanterar data uppdaterar vi denna sida och ändrar datumet högst upp. Väsentliga ändringar anges i appens versionsanteckningar. Att fortsätta använda appen efter en uppdatering innebär att du godtar den uppdaterade policyn.</p>
+<h2>15. Kontakt</h2>
+<p>Frågor, förfrågningar eller klagomål om integritet:</p>
+<p>Vi svarar inom 7 dagar. Om du befinner dig i EES/Storbritannien och inte är nöjd med vårt svar kan du klaga hos din lokala dataskyddsmyndighet.</p>
+<p>Denna policy är skriven för att läsas, inte för att gömma sig bakom. Om något här är oklart, fråga oss.</p>
+</div>
+<div class="doc" data-lang="da" data-title="Databeskyttelsespolitik" hidden>
+<div class="meta-block"><div class="meta">App: SPV – Private Photo Vault (iOS)</div><div class="meta">Udvikler: en uafhængig privatudvikler (»vi«, »os«, »vores«)</div><div class="meta">Sidst opdateret: 12. december 2026</div><div class="meta">Ikrafttrædelsesdato: 12. december 2026</div></div><h1>Databeskyttelsespolitik</h1>
+<h2>1. Den korte version</h2>
+<p>Der er ingen konto og ingen tilmelding. Vi driver ingen server til dit indhold.</p>
+<p>Dine fotos, videoer, lydoptagelser og filer forbliver på din enhed. Vi modtager dem aldrig og kan ikke få adgang til dem.</p>
+<p>Vi sælger ikke dine personlige oplysninger.</p>
+<p>Appen bruger Google Firebase Analytics (brugsstatistik) og Google AdMob (reklamer i gratisversionen). Disse tjenester kan indsamle data om enheden og brugen som beskrevet i afsnit 5.</p>
+<p>Køb behandles af Apple. Vi ser aldrig dine kortdetaljer.</p>
+<p>Sikkerhedskopier oprettes kun, når du selv starter dem, til en lagringsservice, du kontrollerer (afsnit 7).</p>
+<h2>2. Hvem vi er</h2>
+<p>SPV er udviklet og udgivet af en privatudvikler, ikke en virksomhed. Derfor findes der ingen virksomhedsserver, ingen brugerdatabase og ingen bagvedliggende tjeneste, der lagrer indholdet i boksen.</p>
+<p>For enhver henvendelse, anmodning eller klage om databeskyttelse kan du kontakte os direkte. Vi bestræber os på at svare inden for 7 dage.</p>
+<p>Denne politik gælder for SPV-appen til iOS og for App Store-produktsiden. Den gælder ikke for tredjepartstjenester, du vælger at forbinde (afsnit 7), som hver har deres egen politik.</p>
+<h2>3. Oplysninger, der forbliver på din enhed</h2>
+<p>Følgende oprettes og lagres kun i appens private lager på din enhed:</p>
+<p>Fotos, videoer, lydfiler og dokumenter, du importerer, optager eller laver.</p>
+<p>Filer, du flytter til et andet rum (det særskilte rum, der åbnes med en anden adgangskode).</p>
+<p>Indbrudsfotos, der tages automatisk efter gentagne mislykkede oplåsningsforsøg.</p>
+<p>Din adgangskode, låsetype og appindstillinger (tema, ikonvalg, sorteringsrækkefølge).</p>
+<p>Lokale logfiler om oplåsningsforsøg, som er nødvendige for at vise dig historikken over indbrud.</p>
+<p>Vi modtager ingen af ovenstående oplysninger. Der sker ingen opload af boksens indhold til os, ingen fjernkopi, og vi har ingen mulighed for at læse, gendanne eller dekryptere det. Hvis du sletter appen, slettes disse data sammen med den, og vi kan ikke gendanne dem.</p>
+<h2>4. De tilladelser, vi anmoder om, og hvorfor</h2>
+<p>iOS spørger om tilladelse første gang, en funktion har brug for den. Du kan afvise enhver af dem og stadig bruge resten af appen.</p>
+<p>TILLADELSE HVORFOR APPEN SPØRGER HVAD DER SKER, HVIS DU AFVISER Fotobibliotek For at importere fotos og videoer til din boks og lade dig vælge et mappeomslag og lydfunktioner Du kan stadig bruge kameraet og lydfunktionerne Kamera For at tage fotos/videoer direkte i boksen og optage indbrudsfotos Kameraet i appen og indbrudsoptagelse er ikke tilgængelige Mikrofon For at optage talenotater og lyd i appen Optagelse i appen er ikke tilgængelig Lokalt netværk For at køre en midlertidig overførelsesside, så en computer på det samme Wi-Fi kan sende filer til appen Wi-Fi-overførsel er ikke tilgængelig Face ID / Touch ID For at låse boksen op uden at taste din adgangskode Du kan stadig låse op med adgangskoden Notifikationer For at vise de indbrudsalarmer, du har aktiveret Ingen indbrudsalarmer App-sporingsgennemsigtighed For at spørge, om appen må bruge din reklameidentifikator til personlig tilpassede reklamer Du ser stadig reklamer, men ikke personlig tilpassede Face ID- og Touch ID-match udføres af iOS. Appen modtager kun et ja/nej-resultat og ser aldrig dine biometriske data.</p>
+<p>Appen kan anmode om adgang til placering i ét bestemt tilfælde: iOS knytter en anmodning om placeringsadgang til visse kameraforløb. Appen indsamler, lagrer eller sender ikke din placering. Du kan trygt vælge »Tillad ikke«, og alle funktioner fortsætter med at virke.</p>
+<h2>5. Data, der indsamles af tredjepartstjenester</h2>
+<p>Gratisversionen understøttes af reklamer og samlede brugsstatistikker. Disse tjenester drives af Google og er de eneste, der modtager data fra appen.</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>Formål: at forstå hvilke funktioner der bruges, diagnosticere nedbrud og forbedre appen.</p>
+<p>Data, der er involveret: appversion og byggeversion, enhedsmodel, operativsystemversion, sprog og region, app-sessionshændelser (for eksempel: app åbnet, fil importeret, købsskærm vist), en pseudonym app-instansidentifikator og grove enhedssignaler.</p>
+<p>Ikke involveret: indholdet af din boks, dine filer, din adgangskode eller dit navn.</p>
+<p>Politik: https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>Formål: at vise reklamer til brugere, der ikke har købt SPV PRO.</p>
+<p>Data, der er involveret: enhedsidentifikatorer (herunder reklameidentifikatoren / IDFA kun, hvis du tillader sporing), IP-adresse (brugt af Google til at anslå region), reklameinteraktionshændelser og diagnosticeringsdata på appniveau.</p>
+<p>Personlig tilpasning: hvis du afviser anmodningen om App-sporingsgennemsigtighed, vises reklamer uden reklameidentifikatoren. Du kan ændre dette når som helst i iOS-indstillinger → Beskyttelse af personlige oplysninger og sikkerhed → Sporing. Du kan også begrænse personlig tilpasning af reklamer i din Google-konto på https://myadcenter.google.com.</p>
+<p>Politik: https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple behandler hentninger fra App Store, betalinger, abonnementer og nedbrudsrapporter i henhold til Apples egen databeskyttelsespolitik. Apple kan også vise dig appens produktside og vurderinger. Se https://www.apple.com/legal/privacy/.</p>
+<h2>5.4 Hvad vi ikke gør</h2>
+<p>Vi bruger ingen andre SDK&#x27;er til analyse, attribution, varmekort, A/B-test eller datamægling. Vi sælger, udlejer eller deler ikke personlige oplysninger med egne annoncører, og vi opbygger ikke profiler af individuelle brugere.</p>
+<h2>6. Køb og abonnementer</h2>
+<p>Abonnementer og engangskøb håndteres udelukkende af Apple via køb i appen. Vi modtager kun:</p>
+<p>en bekræftelse på, at et køb eller abonnement er aktivt, produktidentifikatoren (for eksempel en månedlig, årlig eller livstidsplan), samlede, ikke-identificerende omsætningsrapporter fra Apple.</p>
+<p>Vi modtager aldrig dit navn, din e-mail, din faktureringsadresse eller dit kortnummer. Administrer eller opsig abonnementer i iOS-indstillinger → din Apple-konto → Abonnementer. Refusioner håndteres af Apple på https://reportaproblem.apple.com.</p>
+<h2>7. Sikkerhedskopier og overførsler, du selv starter</h2>
+<p>Der oprettes ikke sikkerhedskopi af din boks hos os. Når du vælger at oprette en sikkerhedskopi eller overføre data, sendes de til et mål, du konfigurerer, ikke til os:</p>
+<p>WebDAV-server (for eksempel en NAS, en selvhostet server eller et skydrev, der understøtter WebDAV) — filerne sendes til den adresse og konto, du har angivet. Legitimationsoplysningerne gemmes i iOS Keychain på din enhed.</p>
+<p>Aliyun Drive — hvis du forbinder din egen Aliyun Drive-konto, sendes de valgte filer til den konto.</p>
+<p>iCloud / enhedssikkerhedskopi — hvis iCloud Backup er aktiveret på din enhed, og appens data er inkluderet, gemmer Apple en krypteret kopi under din Apple-konto. Du kan udelukke appen fra iCloud Backup i iOS-indstillinger → din Apple-konto → iCloud → Administrer lagerplads.</p>
+<p>Lokal Wi-Fi- eller FTP-overførsel — mens overførelsessiden er åben, kan en computer på det samme netværk læse fra og skrive til appen. Forbindelsen er begrænset til dit lokale netværk og afbrydes, når du lukker siden.</p>
+<p>Hvert mål er omfattet af sin egen databeskyttelsespolitik. Det er dit ansvar at vælge mål, du stoler på.</p>
+<h2>8. Hvor længe vi gemmer data</h2>
+<p>Indhold og indstillinger i boksen: indtil du sletter dem i appen eller sletter appen. Vi opbevarer ingen kopi.</p>
+<p>Analysedata: opbevares af Google i henhold til opbevaringsindstillingerne for vores Firebase-projekt (i øjeblikket 14 måneder for hændelsesdata).</p>
+<p>Reklamedata: opbevares af Google i henhold til dets reklamepolitik.</p>
+<p>Købsoptegnelser: opbevares af Apple som handlende.</p>
+<h2>9. Sikkerhed</h2>
+<p>Indholdet i boksen gemmes i appens sandkasse, som iOS isolerer fra andre apps og beskytter med iOS Data Protection og din enheds adgangskode.</p>
+<p>Adgang til appen kontrolleres af din adgangskode og eventuelt af Face ID eller Touch ID.</p>
+<p>Vi driver ingen server, der gemmer dit indhold, så der findes ingen kopi på serversiden, der kan kompromitteres.</p>
+<p>Nogle funktioner tilføjer et ekstra lag: et særskilt rum med egen adgangskode og indbrudsfotos af mislykkede oplåsningsforsøg.</p>
+<p>Ingen lagringsmetode er helt sikker. Hvis nogen kender din enheds adgangskode eller har en ulåst enhed, kan de muligvis få adgang til dit indhold. Hold din adgangskode hemmelig, hold iOS opdateret, og aktiver en enhedskode med kort automatisk låsning.</p>
+<h2>10. Dine databeskyttelsesrettigheder</h2>
+<p>Afhængigt af hvor du bor, kan du have ret til at få adgang til, berigtige, slette, overføre eller begrænse behandlingen af dine personoplysninger, til at gøre indsigelse mod behandling og til at trække samtykke tilbage (for eksempel vedrørende personlig tilpassede reklamer).</p>
+<p>Fordi indholdet i boksen aldrig forlader din enhed, opfyldes de fleste anmodninger direkte i appen:</p>
+<p>Adgang / overførbarhed: brug appens eksport- og sikkerhedskopifunktioner.</p>
+<p>Sletning: slet elementer i appen, eller slet appen for at fjerne alt, den har gemt.</p>
+<p>Reklamevalg: ændr sporingstilladelsen i iOS-indstillinger, eller brug https://myadcenter.google.com.</p>
+<p>Analyse: for at anmode om sletning af analysedata knyttet til din app-instans kan du skrive til os, og vi videresender anmodningen til Google, hvor det er teknisk muligt.</p>
+<p>EØS/Storbritannien (GDPR): vi baserer os på legitime interesser for analyse og for visning af ikke-personlig tilpassede reklamer og på dit samtykke til personlig tilpasset reklame og til alle valgfrie funktioner, der sender data væk fra din enhed. Du kan indgive en klage til din lokale tilsynsmyndighed.</p>
+<p>Californien (CCPA/CPRA): vi sælger eller deler ikke personlige oplysninger til adfærdsbaseret reklame på tværs af kontekster, som disse udtryk defineres i californisk lov, bortset fra det omfang, hvori personlig tilpassede reklamer er aktiveret med dit samtykke. Vi bruger eller videregiver ikke følsomme personlige oplysninger til andre formål end levering af appen. Du vil ikke blive diskrimineret for at udøve dine rettigheder.</p>
+<p>Andre regioner: vi imødekommer tilsvarende anmodninger fra beboere i enhver jurisdiktion, i det omfang gældende lov kræver det.</p>
+<h2>11. Beskyttelse af børns personlige oplysninger</h2>
+<p>SPV henvender sig ikke til børn under 13 år (eller under 16 år i EØS/Storbritannien). Vi indsamler ikke bevidst personlige oplysninger fra børn. Appen har intet kontosystem, så vi kan ikke fastslå en brugers alder. Hvis du mener, at et barn har brugt appen på en måde, der har sendt data til vores udbydere af analyse eller reklame, skal du kontakte os, og vi vil træffe rimelige foranstaltninger, herunder anmode disse udbydere om sletning.</p>
+<h2>12. Internationale overførsler</h2>
+<p>Vi overfører ikke indholdet af din boks noget sted. Data indsamlet af Firebase og AdMob behandles af Google på servere i forskellige lande, herunder USA, under Googles egne beskyttelsesforanstaltninger (herunder standardkontraktklausuler, hvor det er påkrævet).</p>
+<h2>13. Links til tredjeparter</h2>
+<p>Appen og dens App Store-side kan indeholde links til tredjepartswebsteder (for eksempel en hjælpeside fra en udbyder af skylagring). Vi er ikke ansvarlige for disse websteders praksis for beskyttelse af personlige oplysninger.</p>
+<h2>14. Ændringer i denne politik</h2>
+<p>Hvis vi ændrer, hvordan appen håndterer data, opdaterer vi denne side og ændrer datoen øverst. Væsentlige ændringer vil blive anført i appens udgivelsesnoter. Fortsat brug af appen efter en opdatering betyder, at du accepterer den opdaterede politik.</p>
+<h2>15. Kontakt</h2>
+<p>Spørgsmål, anmodninger eller klager om beskyttelse af personlige oplysninger:</p>
+<p>Vi svarer inden for 7 dage. Hvis du er i EØS/Storbritannien og ikke er tilfreds med vores svar, kan du klage til din lokale databeskyttelsesmyndighed.</p>
+<p>Denne politik er skrevet for at blive læst, ikke for at gemme sig bag. Hvis noget her er uklart, spørg os.</p>
+</div>
+<div class="doc" data-lang="fi" data-title="Tietosuojakäytäntö" hidden>
+<div class="meta-block"><div class="meta">Sovellus: SPV – Yksityinen valokuvakassakaappi (iOS)</div><div class="meta">Kehittäjä: itsenäinen yksityinen kehittäjä (“me”, “meitä”, “meidän”)</div><div class="meta">Päivitetty viimeksi: 12. joulukuuta 2026</div><div class="meta">Voimaantulopäivä: 12. joulukuuta 2026</div></div><h1>Tietosuojakäytäntö</h1>
+<h2>1. Lyhyesti</h2>
+<p>Tiliä ei ole eikä rekisteröitymistä tarvita. Emme ylläpidä palvelinta sisältösi varten.</p>
+<p>Valokuvasi, videosi, äänitallenteesi ja tiedostosi pysyvät laitteellasi. Emme koskaan saa niitä emmekä voi käyttää niitä.</p>
+<p>Emme myy henkilötietojasi.</p>
+<p>Sovellus käyttää Google Firebase Analyticsia (käyttötilastot) ja Google AdMobia (mainoksia ilmaisversiossa). Nämä palvelut voivat kerätä laitetta ja käyttöä koskevia tietoja kohdan 5 mukaisesti.</p>
+<p>Apple käsittelee ostot. Emme koskaan näe korttisi tietoja.</p>
+<p>Varmuuskopiot tehdään vain sinun aloittaessasi ne, tallennuspalveluun, jota sinä hallitset (kohta 7).</p>
+<h2>2. Ketä olemme</h2>
+<p>SPV:n on kehittänyt ja julkaissut yksityishenkilö, ei yritys. Siksi meillä ei ole yrityspalvelinta, käyttäjätietokantaa eikä taustajärjestelmää, joka tallentaisi kassakaapin sisältöä.</p>
+<p>Kaikissa tietosuojaan liittyvissä kysymyksissä, pyynnöissä ja valituksissa voit ottaa meihin suoraan yhteyttä. Pyrimme vastaamaan 7 päivän kuluessa.</p>
+<p>Tämä käytäntö koskee SPV iOS -sovellusta ja sen App Store -tuotesivua. Se ei koske mitään kolmannen osapuolen palvelua, jonka päätät yhdistää (kohta 7); kullakin niistä on oma käytäntönsä.</p>
+<h2>3. Laitteellasi pysyvät tiedot</h2>
+<p>Seuraavat tiedot luodaan ja tallennetaan ainoastaan sovelluksen yksityiseen tallennustilaan laitteellasi:</p>
+<p>Valokuvat, videot, äänitiedostot ja asiakirjat, jotka tuot, kuvaat tai tallennat.</p>
+<p>Tiedostot, jotka siirrät toiseen tilaan (erillinen tila, joka avautuu toisella salasanalla).</p>
+<p>Murtokuvat, jotka otetaan automaattisesti useiden epäonnistuneiden avausyritysten jälkeen.</p>
+<p>Salasanasi, lukitustyyppisi ja sovelluksen asetukset (teema, kuvakkeen valinta, lajittelujärjestys).</p>
+<p>Paikalliset lokit avausyrityksistä, joita tarvitaan murtohistorian näyttämiseen sinulle.</p>
+<p>Emme saa mitään edellä mainituista. Kassakaapin sisältöä ei ladata meille, siitä ei ole etäkopiota, eikä meillä ole mitään tapaa lukea, palauttaa tai purkaa sen salausta. Jos poistat sovelluksen, nämä tiedot poistuvat sen mukana, emmekä me voi palauttaa niitä.</p>
+<h2>4. Pyytämämme luvat ja niiden syyt</h2>
+<p>iOS pyytää lupaa ensimmäisen kerran, kun jokin ominaisuus sitä tarvitsee. Voit kieltäytyä mistä tahansa niistä ja silti käyttää sovelluksen muuta osaa.</p>
+<p>LUPA MIKSI SOVELLUS PYYTÄÄ SITÄ MITÄ TAPAHTUU, JOS KIELTÄYDYT Valokuvakirjasto Tuodaksesi valokuvia ja videoita kassakaappiisi ja valitaksesi kansion kannen sekä käyttääksesi audio-ominaisuuksia Voit edelleen käyttää kameraa ja audio-ominaisuuksia Kamera Ottaaksesi valokuvia/videoita suoraan kassakaappiin ja tallentaaksesi murtokuvia Sovelluksen sisäinen kamera ja murtokuvien tallennus eivät ole käytettävissä Mikrofoni Äänimuistiinpanojen ja äänen tallentamiseen sovelluksen sisällä Sovelluksen sisäinen tallennus ei ole käytettävissä Paikallinen verkko Väliaikaisen siirtosivun käyttämiseen, jotta saman Wi-Fi-verkon tietokone voi lähettää tiedostoja sovellukseen Wi-Fi-siirto ei ole käytettävissä Face ID / Touch ID Kassakaapin avaamiseen ilman salasanan kirjoittamista Voit edelleen avata salasanalla Ilmoitukset Ottamiesi murtohälytysten näyttämiseen Ei murtohälytyksiä Sovelluksen seurannan läpinäkyvyys Kysyäksesi, saako sovellus käyttää mainostunnistettasi personoituihin mainoksiin Näet edelleen mainoksia, mutta ei-personoituja Face ID- ja Touch ID -tunnistuksen suorittaa iOS. Sovellus saa vain kyllä/ei-tuloksen eikä koskaan näe biometrisiä tietojasi.</p>
+<p>Sovellus voi pyytää sijaintioikeutta yhdessä erityistapauksessa: iOS liittää sijaintilupakyselyn joihinkin kameratoimintoihin. Sovellus ei kerää, tallenna eikä lähetä sijaintiasi. Voit turvallisesti valita “Älä salli”; kaikki ominaisuudet toimivat edelleen.</p>
+<h2>5. Kolmansien osapuolten palveluiden keräämät tiedot</h2>
+<p>Ilmaisversiota rahoitetaan mainoksilla ja koostetuilla käyttötilastoilla. Näitä palveluita ylläpitää Google, ja ne ovat ainoat osapuolet, jotka saavat tietoja sovellukselta.</p>
+<h2>5.1 Google Firebase Analytics</h2>
+<p>Tarkoitus: ymmärtää, mitä ominaisuuksia käytetään, diagnosoida kaatumiset ja parantaa sovellusta.</p>
+<p>Tiedot: sovelluksen versio ja koontiversio, laitemalli, käyttöjärjestelmän versio, kieli ja alue, sovelluksen istuntotapahtumat (esimerkiksi sovelluksen avaaminen, tiedoston tuonti, ostonäytön näyttäminen), pseudonymisoitu sovelluksen instanssitunniste ja karkeat laitesignaalit.</p>
+<p>Ei mukana: kassakaapin sisältö, tiedostosi, salasanasi tai nimesi.</p>
+<p>Käytäntö: https://firebase.google.com/support/privacy</p>
+<h2>5.2 Google AdMob</h2>
+<p>Tarkoitus: näyttää mainoksia käyttäjille, jotka eivät ole ostaneet SPV PRO:ta.</p>
+<p>Tiedot: laitetunnisteet (mukaan lukien mainostunniste / IDFA vain, jos sallit seurannan), IP-osoite (Googlen käyttämä alueen arvioimiseen), mainoksen vuorovaikutustapahtumat ja sovellustason diagnostiikkatiedot.</p>
+<p>Personointi: jos kieltäydyt sovelluksen seurannan läpinäkyvyyspyynnöstä, mainokset näytetään ilman mainostunnistetta. Voit muuttaa tämän milloin tahansa iOS:n asetuksissa → Tietosuoja ja turvallisuus → Seuranta. Voit myös rajoittaa mainosten personointia Google-tililläsi osoitteessa https://myadcenter.google.com.</p>
+<p>Käytäntö: https://policies.google.com/technologies/ads</p>
+<h2>5.3 Apple</h2>
+<p>Apple käsittelee App Store -lataukset, maksut, tilaukset ja kaatumisraportit oman tietosuojakäytäntönsä mukaisesti. Apple voi myös näyttää sinulle sovelluksen tuotesivun ja arviot. Katso https://www.apple.com/legal/privacy/.</p>
+<h2>5.4 Mitä emme tee</h2>
+<p>Emme käytä muita analytiikka-, attribuutio-, lämpökartta-, A/B-testaus- tai tietovälittäjä-SDK:ita. Emme myy, vuokraa tai jaa henkilötietoja omille mainostajillemme, emmekä rakenna yksittäisten käyttäjien profiileja.</p>
+<h2>6. Ostot ja tilaukset</h2>
+<p>Tilaukset ja kertamaksut käsitellään kokonaan Applen kautta sovelluksen sisäisten ostojen avulla. Saamme vain:</p>
+<p>vahvistuksen siitä, että osto tai tilaus on voimassa, tuotetunnisteen (esimerkiksi kuukausi-, vuosi- tai elinikäinen suunnitelma), koostetut, tunnistamattomat tuloraportit Applelta.</p>
+<p>Emme koskaan saa nimeäsi, sähköpostiosoitettasi, laskutusosoitettasi tai korttinumeroasi. Hallitse tai peru tilaus iOS:n asetuksissa → Apple-tilisi → Tilaukset. Palautuksia käsittelee Apple osoitteessa https://reportaproblem.apple.com.</p>
+<h2>7. Sinun aloittamasi varmuuskopiot ja siirrot</h2>
+<p>Kassakaappiasi ei varmuuskopioida meille. Kun päätät varmuuskopioida tai siirtää, tiedot menevät määrittämääsi kohteeseen, eivät meille:</p>
+<p>WebDAV-palvelin (esimerkiksi NAS, itse isännöity palvelin tai WebDAV:tä tarjoava pilvipalvelu) — tiedot lähetetään antamaasi osoitteeseen ja tilille. Tunnisteet tallennetaan laitteesi iOS Keychainiin.</p>
+<p>Aliyun Drive — jos yhdistät oman Aliyun Drive -tilisi, valitsemasi tiedot lähetetään kyseiselle tilille.</p>
+<p>iCloud / laitteen varmuuskopio — jos iCloud-varmuuskopiointi on käytössä laitteellasi ja sovelluksen tiedot sisältyvät siihen, Apple tallentaa salatun kopion Apple-tilisi alle. Voit jättää sovelluksen iCloud-varmuuskopioinnin ulkopuolelle iOS:n asetuksissa → Apple-tilisi → iCloud → Hallitse tilin tallennustilaa.</p>
+<p>Paikallinen Wi-Fi- tai FTP-siirto — siirtosivun ollessa avoinna samassa verkossa oleva tietokone voi lukea ja kirjoittaa sovellusta. Yhteys rajoittuu paikalliseen verkkoosi ja päättyy, kun suljet sivun.</p>
+<p>Jokaista kohdetta sääntää sen oma tietosuojakäytäntö. Sinun vastuullasi on valita luottamasi kohteet.</p>
+<h2>8. Kuinka kauan säilytämme tietoja</h2>
+<p>Kassakaapin sisältö ja asetukset: kunnes poistat ne sovelluksessa tai poistat sovelluksen. Meillä ei ole kopiota.</p>
+<p>Analytiikkatiedot: Google säilyttää ne Firebase-projektimme säilytysasetusten mukaisesti (tällä hetkellä 14 kuukautta tapahtumatiedoille).</p>
+<p>Mainostiedot: Google säilyttää ne mainoskäytäntönsä mukaisesti.</p>
+<p>Ostotiedot: Apple säilyttää ne kauppiaana.</p>
+<h2>9. Turvallisuus</h2>
+<p>Kassakaapin sisältö tallennetaan sovelluksen hiekkalaatikkoon, jonka iOS eristää muista sovelluksista ja suojaa iOS-tietosuojalla ja laitteesi salasanalla.</p>
+<p>Sovelluksen käyttöä ohjaa salasanasi ja halutessasi Face ID tai Touch ID.</p>
+<p>Emme ylläpidä palvelinta, joka tallentaisi sisältösi, joten meillä ei ole palvelinpuolen kopiota, joka voitaisiin murtaa.</p>
+<p>Jotkin ominaisuudet lisäävät toisen kerroksen: erillinen tila omalla salasanallaan ja murtokuvat epäonnistuneista avausyrityksistä.</p>
+<p>Mikään tallennustapa ei ole täysin turvallinen. Jos joku tietää laitteesi salasanan tai hallitsee avointa laitetta, hän voi päästä käsiksi sisältöösi. Pidä salasanasi salaisena, pidä iOS ajan tasalla ja ota käyttöön laitteen salasana lyhyellä automaattisella lukituksella.</p>
+<h2>10. Tietosuojaoikeutesi</h2>
+<p>Asuinpaikastasi riippuen sinulla voi olla oikeus tutustua, korjata, poistaa, siirtää tai rajoittaa henkilötietojesi käsittelyä, vastustaa käsittelyä ja perua suostumus (esimerkiksi personoitujen mainosten osalta).</p>
+<p>Koska kassakaapin sisältö ei koskaan poistu laitteeltasi, useimmat pyynnöt hoidetaan suoraan sovelluksessa:</p>
+<p>Käyttö / siirrettävyys: käytä sovelluksen vienti- ja varmuuskopiointitoimintoja.</p>
+<p>Poistaminen: poista kohteet sovelluksessa tai poista sovellus poistaaksesi kaiken sen tallentaman.</p>
+<p>Mainosvalinnat: muuta seurantalupaa iOS:n asetuksissa tai käytä osoitetta https://myadcenter.google.com.</p>
+<p>Analytiikka: pyytääksesi sovelluksesi instanssiin liittyvien analytiikkatietojen poistamista, lähetä meille sähköpostia ja välitämme pyynnön Googlelle, mikäli se on teknisesti mahdollista.</p>
+<p>ETA/Yhdistynyt kuningaskunta (GDPR): tukeudumme oikeutettuihin etuihin analytiikassa ja ei-personoitujen mainosten näyttämisessä sekä suostumukseesi personoidussa mainonnassa ja missä tahansa valinnaisessa ominaisuudessa, joka lähettää tietoja laitteesi ulkopuolelle. Voit tehdä valituksen paikalliselle valvontaviranomaisellesi.</p>
+<p>Kalifornia (CCPA/CPRA): emme myy tai jaa henkilötietoja kontekstienväliseen käyttäytymispohjaiseen mainontaan Kalifornian lain määrittelemin termein, paitsi siltä osin kuin personoidut mainokset on otettu käyttöön suostumuksellasi. Emme käytä tai luovuta arkaluonteisia henkilötietoja muuhun tarkoitukseen kuin sovelluksen tarjoamiseen. Sinua ei syrjitä oikeuksiesi käyttämisen vuoksi.</p>
+<p>Muut alueet: noudatamme vastaavia pyyntöjä minkä tahansa lainkäyttöalueen asukkailta sovellettavan lain edellyttämässä laajuudessa.</p>
+<h2>11. Lasten tietosuoja</h2>
+<p>SPV ei ole suunnattu alle 13-vuotiaille (tai alle 16-vuotiaille ETA-alueella/Yhdistyneessä kuningaskunnassa). Emme tietoisesti kerää henkilötietoja lapsilta. Sovelluksessa ei ole tilijärjestelmää, joten emme voi tietää käyttäjän ikää. Jos uskot lapsen käyttäneen sovellusta tavalla, joka lähetti tietoja analytiikka- tai mainontapalveluntarjoajillemme, ota meihin yhteyttä ja ryhdymme kohtuullisiin toimenpiteisiin, mukaan lukien poiston pyytäminen näiltä tarjoajilta.</p>
+<h2>12. Kansainväliset siirrot</h2>
+<p>Emme siirrä kassakaapin sisältöä minnekään. Firebase ja AdMob keräävät tiedot, joita Google käsittelee useissa maissa, mukaan lukien Yhdysvallat, sijaitsevilla palvelimillaan Googlen omien suojatoimien mukaisesti (mukaan lukien vakiosopimuslausekkeet tarvittaessa).</p>
+<h2>13. Kolmannen osapuolen linkit</h2>
+<p>Sovellus ja sen App Store -sivu voivat sisältää linkkejä kolmansien osapuolten sivustoille (esimerkiksi pilvitallennustarjoajan ohjesivulle). Emme ole vastuussa näiden sivustojen tietosuojakäytännöistä.</p>
+<h2>14. Tämän käytännön muutokset</h2>
+<p>Jos muutamme tapaa, jolla sovellus käsittelee tietoja, päivitämme tämän sivun ja muutamme ylälaidassa olevaa päivämäärää. Olennaiset muutokset mainitaan sovelluksen julkaisutiedoissa. Sovelluksen käyttämisen jatkaminen päivityksen jälkeen tarkoittaa, että hyväksyt päivitetyn käytännön.</p>
+<h2>15. Yhteystiedot</h2>
+<p>Tietosuojaa koskevat kysymykset, pyynnöt tai valitukset:</p>
+<p>Vastaamme 7 päivän kuluessa. Jos asut ETA-alueella/Yhdistyneessä kuningaskunnassa etkä ole tyytyväinen vastaukseemme, voit tehdä valituksen paikalliselle tietosuojaviranomaisellesi.</p>
+<p>Tämä käytäntö on kirjoitettu luettavaksi, ei sen taakse piiloutumiseen. Jos jokin tässä on epäselvää, kysy meiltä.</p>
+</div>
 <footer>SPV – Private Photo Vault · Contact: a26225737@gmail.com</footer>
 </div>
+<script>
+(function(){
+  var KEY='spv_lang';
+  var sel=document.getElementById('langSel');
+  var docs=[].slice.call(document.querySelectorAll('.doc'));
+  var supported=docs.map(function(d){return d.getAttribute('data-lang')});
+  function apply(lang){
+    if(supported.indexOf(lang)<0) lang='en';
+    docs.forEach(function(d){ d.hidden = d.getAttribute('data-lang')!==lang; });
+    document.documentElement.lang = lang==='zh-Hans' ? 'zh-CN' : (lang==='zh-Hant' ? 'zh-TW' : lang);
+    var cur=docs.filter(function(d){return !d.hidden})[0];
+    if(cur && cur.getAttribute('data-title')) document.title = cur.getAttribute('data-title')+' · SPV';
+    if(sel.value!==lang) sel.value=lang;
+  }
+  var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
+  apply(saved||'en');
+  sel.addEventListener('change',function(){
+    apply(sel.value);
+    try{ localStorage.setItem(KEY, sel.value); }catch(e){}
+  });
+})();
+</script>
 </body>
 </html>

@@ -43,6 +43,15 @@ em{color:var(--ink3)}
 .note{margin-top:44px;padding:16px 18px;border-left:3px solid var(--brand);background:var(--soft);
 border-radius:0 6px 6px 0;font-size:14px;color:var(--ink2)}
 footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink3)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0 16px;margin-bottom:30px;border-bottom:1px solid var(--line)}
+.topbar .brand{border:0;margin:0;text-decoration:none}
+.lang-sel{appearance:none;-webkit-appearance:none;font-family:inherit;font-weight:600;font-size:13px;line-height:1.2;color:var(--ink2);
+background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%236E7689' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center/10px 7px;
+border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;cursor:pointer;max-width:56vw}
+.lang-sel:hover,.lang-sel:focus{border-color:var(--brand);outline:none}
+.doc[hidden]{display:none}
+.meta-block{margin:0 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.meta-block .meta{margin-bottom:2px}
 @media (max-width:560px){body{font-size:15px}h1{font-size:25px}h2{font-size:18px}table{font-size:13px}}
 @media print{body{background:#fff;font-size:13px;line-height:1.6}header{padding:0 0 14px;margin-bottom:18px}.wrap{max-width:none;padding:0 0 8px}h1{font-size:24px}h2{font-size:16px;margin:20px 0 8px;page-break-after:avoid}h3{font-size:14px;page-break-after:avoid}table,tr,li,.note{page-break-inside:avoid}}
 """
@@ -171,24 +180,113 @@ PAGE = """<!DOCTYPE html>
 </head>
 <body>
 <div class="wrap">
-{body}
+<div class="topbar">
+<div class="brand"><span class="dot"></span>SPV · Legal</div>
+<select id="langSel" class="lang-sel" aria-label="Language">{options}</select>
+</div>
+{docs}
 <footer>SPV – Private Photo Vault · Contact: a26225737@gmail.com</footer>
 </div>
+<script>
+(function(){{
+  var KEY='spv_lang';
+  var sel=document.getElementById('langSel');
+  var docs=[].slice.call(document.querySelectorAll('.doc'));
+  var supported=docs.map(function(d){{return d.getAttribute('data-lang')}});
+  function apply(lang){{
+    if(supported.indexOf(lang)<0) lang='en';
+    docs.forEach(function(d){{ d.hidden = d.getAttribute('data-lang')!==lang; }});
+    document.documentElement.lang = lang==='zh-Hans' ? 'zh-CN' : (lang==='zh-Hant' ? 'zh-TW' : lang);
+    var cur=docs.filter(function(d){{return !d.hidden}})[0];
+    if(cur && cur.getAttribute('data-title')) document.title = cur.getAttribute('data-title')+' · SPV';
+    if(sel.value!==lang) sel.value=lang;
+  }}
+  var saved=null; try{{ saved=localStorage.getItem(KEY); }}catch(e){{}}
+  apply(saved||'en');
+  sel.addEventListener('change',function(){{
+    apply(sel.value);
+    try{{ localStorage.setItem(KEY, sel.value); }}catch(e){{}}
+  }});
+}})();
+</script>
 </body>
 </html>
 """
+
+# (语言 tag, 界面上显示的语言名, App 内协议文件后缀)
+LANGS = [
+    ('en', 'English', None),
+    ('zh-Hans', '简体中文', 'zh-Hans'),
+    ('zh-Hant', '繁體中文', 'zh-Hant'),
+    ('zh-HK', '繁體中文（香港）', 'zh-HK'),
+    ('ja', '日本語', 'ja'),
+    ('ko', '한국어', 'ko'),
+    ('fr', 'Français', 'fr'),
+    ('de', 'Deutsch', 'de'),
+    ('it', 'Italiano', 'it'),
+    ('ru', 'Русский', 'ru'),
+    ('pl', 'Polski', 'pl'),
+    ('nl', 'Nederlands', 'nl'),
+    ('sv', 'Svenska', 'sv'),
+    ('da', 'Dansk', 'da'),
+    ('fi', 'Suomi', 'fi'),
+]
+APP_LEGAL = os.path.join(BASE, '..', 'MyPrivateFile', '协议文件', '法律文本')
+
+
+def app_body(prefix, suffix):
+    """读取 App 内对应语言的协议正文（body 内部 HTML），找不到返回 None"""
+    path = os.path.join(APP_LEGAL, f'{prefix}_{suffix}.html')
+    if not os.path.exists(path):
+        return None
+    s = open(path, encoding='utf-8').read()
+    if '<body>' in s:
+        body = s.split('<body>', 1)[1].rsplit('</body>', 1)[0]
+    else:
+        body = s
+    return body.strip()
+
+
+def doc_title(body_html, fallback):
+    m = re.search(r'<h1>(.*?)</h1>', body_html, re.S)
+    if not m:
+        return fallback
+    t = re.sub(r'<[^>]+>', '', m.group(1)).strip()
+    return html.unescape(t) or fallback
+
 
 for name in DOCS:
     src = os.path.join(BASE, name)
     if not os.path.exists(src):
         print('missing', name)
         continue
+    prefix = 'privacy' if name.startswith('privacy') else 'terms'
     md = open(src, encoding='utf-8').read()
-    body = convert(md)
-    title = 'Privacy Policy' if name.startswith('privacy') else 'Terms of Use'
+    en_body = convert(md)
+    en_body = en_body.replace('<div class="brand"><span class="dot"></span>SPV · Legal</div>', '')
+    title = 'Privacy Policy' if prefix == 'privacy' else 'Terms of Use'
     desc = ('How SPV handles your data: no account, no server, content stays on your device.'
-            if name.startswith('privacy') else
+            if prefix == 'privacy' else
             'End user licence terms for SPV, including subscription and auto-renewal terms.')
+
+    docs_html = []
+    options = []
+    for tag, label, suffix in LANGS:
+        if suffix is None:
+            body = en_body
+            dt = title
+        else:
+            body = app_body(prefix, suffix)
+            if body is None:
+                print(f'  ! 缺少 {prefix}_{suffix}.html，跳过 {label}')
+                continue
+            dt = doc_title(body, title)
+        hidden = '' if tag == 'en' else ' hidden'
+        options.append(f'<option value="{tag}"' + (' selected' if tag == 'en' else '') + f'>{html.escape(label)}</option>')
+        docs_html.append(f'<div class="doc" data-lang="{tag}" data-title="{html.escape(dt, quote=True)}"{hidden}>\n{body}\n</div>')
+
     out_path = os.path.join(BASE, name.replace('.md', '.html'))
-    open(out_path, 'w', encoding='utf-8').write(PAGE.format(title=title, desc=desc, css=CSS, body=body))
-    print('written:', os.path.basename(out_path), len(body), 'bytes of body')
+    open(out_path, 'w', encoding='utf-8').write(PAGE.format(
+        title=title, desc=desc, css=CSS,
+        options=''.join(options), docs='\n'.join(docs_html)))
+    print('written:', os.path.basename(out_path), '| 语言数:', len(docs_html))
