@@ -65,7 +65,7 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <header>
 <h1>Privacy Policy</h1>
 </header>
-<div class="meta"><strong>App:</strong> SPV – Private Photo Vault (iOS)<br><strong>Developer:</strong> an independent individual developer ("we", "us", "our")<br><strong>Contact:</strong> a26225737@gmail.com<br><strong>Last updated:</strong> December 12, 2026<br><strong>Effective date:</strong> December 12, 2026</div>
+<div class="meta"><strong>App:</strong> SPV – Private Photo Vault (iOS)<br><strong>Developer:</strong> an independent individual developer ("we", "us", "our")<br><strong>Contact:</strong> a26225737@gmail.com<br><strong>Last updated:</strong> December 25, 2026<br><strong>Effective date:</strong> December 25, 2026</div>
 <hr>
 <h2>1. The short version</h2>
 <ul>
@@ -74,7 +74,7 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <li><strong>We do not sell your personal information.</strong></li>
 <li>The app uses <strong>Google Firebase Analytics</strong> (usage statistics) and <strong>Google AdMob</strong> (advertising in the free version). These services may collect device and usage data as described in Section 5.</li>
 <li><strong>Purchases are processed by Apple.</strong> We never see your card details.</li>
-<li><strong>Backups happen only when you start them</strong>, to a storage service you control (Section 7).</li>
+<li><strong>Backups happen only when you start them</strong> — or when the optional automatic backup you enable runs (at most once a day after changes) — to a storage destination you control (Section 7).</li>
 </ul>
 <hr>
 <h2>2. Who we are</h2>
@@ -91,7 +91,7 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <li>Your passcode, lock type, and app settings (theme, icon choice, sort order).</li>
 <li>Local logs about unlock attempts, needed to show you the break-in history.</li>
 </ul>
-<p><strong>We do not receive any of the above.</strong> There is no upload of vault content to us, no remote copy, and no way for us to read, restore or decrypt it. If you delete the app, this data is deleted with it and cannot be recovered by us.</p>
+<p><strong>We do not receive any of the above.</strong> There is no upload of vault content to us and no way for us to read, restore or decrypt it. Apart from a backup you start yourself or the automatic backup you enable (Section 7), there is no remote copy. If you delete the app, data stored on this device is deleted with it and cannot be recovered by us.</p>
 <hr>
 <h2>4. Permissions we request, and why</h2>
 <p>iOS asks for permission the first time a feature needs it. You can refuse any of them and still use the rest of the app.</p>
@@ -101,7 +101,6 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <tr><td><strong>Microphone</strong></td><td>To record voice memos and audio inside the app</td><td>In-app recording is unavailable</td></tr>
 <tr><td><strong>Local Network</strong></td><td>To run a temporary transfer page so a computer on the same Wi-Fi can send files to the app</td><td>Wi-Fi transfer is unavailable</td></tr>
 <tr><td><strong>Face ID / Touch ID</strong></td><td>To unlock the vault without typing your passcode</td><td>You can still unlock with the passcode</td></tr>
-<tr><td><strong>Notifications</strong></td><td>To show break-in alerts you enabled</td><td>No break-in alerts</td></tr>
 <tr><td><strong>App Tracking Transparency</strong></td><td>To ask whether the app may use your advertising identifier for personalized ads</td><td>You still see ads, but non-personalized</td></tr>
 </tbody></table>
 <p>Face ID and Touch ID matching is performed by iOS. The app only receives a yes/no result and never sees your biometric data.</p>
@@ -140,6 +139,7 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <h2>7. Backups and transfers you start yourself</h2>
 <p>Your vault is not backed up to us. When you choose to back up or transfer, the data goes <strong>to a destination you configure</strong>, not to us:</p>
 <ul>
+<li><strong>iCloud Drive backup built into SPV</strong> — you can back up your vault to your own iCloud Drive, inside the app's private iCloud container. The backup is encrypted on your device with AES-256-GCM using a key derived from your backup password (PBKDF2-HMAC-SHA256, 200,000 rounds); we hold neither the key nor the data and cannot decrypt it. If you enable automatic backup, it runs at most once a day after changes.</li>
 <li><strong>WebDAV server</strong> (for example, a NAS, a self-hosted server, or a cloud drive that offers WebDAV) — the files are sent to the address and account you entered. Credentials are stored in the iOS Keychain on your device.</li>
 <li><strong>Aliyun Drive</strong> — if you connect your own Aliyun Drive account, files you select are sent to that account.</li>
 <li><strong>iCloud / device backup</strong> — if iCloud Backup is enabled on your device and the app's data is included, Apple stores an encrypted copy under your Apple Account. You can exclude the app from iCloud Backup in <strong>iOS Settings → your Apple Account → iCloud → Manage Account Storage</strong>.</li>
@@ -197,14 +197,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p class="note">This policy is written to be read, not to hide behind. If anything here is unclear, ask us.</p>
 </div>
 <div class="doc" data-lang="zh-Hans" data-title="隐私政策" hidden>
-<div class="meta-block"><div class="meta">应用：SPV – 私密照片保险柜（iOS）</div><div class="meta">开发者：个人独立开发者（下称&quot;我们&quot;）</div><div class="meta">最后更新：2026 年 12 月 12 日</div><div class="meta">生效日期：2026 年 12 月 12 日</div></div><h1>隐私政策</h1>
+<div class="meta-block"><div class="meta">应用：SPV – 私密照片保险柜（iOS）</div><div class="meta">开发者：个人独立开发者（下称&quot;我们&quot;）</div><div class="meta">最后更新：2026 年 12 月 25 日</div><div class="meta">生效日期：2026 年 12 月 25 日</div></div><h1>隐私政策</h1>
 <h2>1. 简述</h2>
 <p>本应用没有账号，也无需注册。我们不会为你的内容运行任何服务器。</p>
 <p>你的照片、视频、录音和文件都保存在你的设备上。我们永远不会接收它们，也无法访问它们。</p>
 <p>我们不会出售你的个人信息。</p>
 <p>本应用使用 Google Firebase Analytics（使用统计）和 Google AdMob（免费版中的广告）。这些服务可能会收集设备和使用数据，详见第 5 节。</p>
 <p>购买由 Apple 处理。我们看不到你的银行卡信息。</p>
-<p>备份只会在你主动发起时进行，且发送到你自行控制的存储服务（见第 7 节）。</p>
+<p>备份只会在你主动发起时进行，或在你开启的可选自动备份触发时进行（数据变更后每天最多一次），且发送到你自行控制的存储服务（见第 7 节）。</p>
 <h2>2. 我们是谁</h2>
 <p>SPV 由个人开发者（而非公司）开发和发布。因此，不存在公司服务器、用户数据库或存储保险柜内容的后端。</p>
 <p>如有任何隐私相关问题、请求或投诉，请通过应用内的反馈入口联系我们。我们力争在 7 天内回复。</p>
@@ -216,10 +216,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>多次解锁失败后自动拍摄的闯入者照片。</p>
 <p>你的密码、锁定方式和应用设置（主题、图标选择、排序顺序）。</p>
 <p>有关解锁尝试的本地日志，用于向你显示闯入记录。</p>
-<p>以上任何内容我们都不会接收。保险柜内容不会上传给我们，没有远程副本，我们也无法读取、恢复或解密它们。如果你删除本应用，这些数据将随之删除，我们无法恢复。</p>
+<p>以上任何内容我们都不会接收。保险柜内容不会上传给我们，我们也无法读取、恢复或解密它们；除你主动发起的备份或开启的自动备份（见第 7 节）外，没有远程副本。如果你删除本应用，保存在本机的数据将随之删除，我们无法恢复。</p>
 <h2>4. 我们请求的权限及原因</h2>
 <p>iOS 会在某项功能首次需要时请求权限。你可以拒绝其中任何一项，仍能使用应用的其余功能。</p>
-<p>权限　应用为何请求　拒绝后会发生什么 相册　将照片和视频导入保险柜，并让你选择文件夹封面和音频功能　你仍可使用相机和音频功能 相机　将照片/视频直接拍摄进保险柜，并拍摄闯入者照片　应用内相机和闯入者抓拍不可用 麦克风　在应用内录制语音备忘录和音频　应用内录音不可用 本地网络　运行临时传输页面，使同一 Wi-Fi 下的电脑可向应用发送文件　Wi-Fi 传输不可用 Face ID / Touch ID　无需输入密码即可解锁保险柜　你仍可用密码解锁 通知　显示你已开启的闯入警报　无闯入警报 App 跟踪透明度　询问应用是否可使用你的广告标识符投放个性化广告　你仍会看到广告，但为非个性化广告 Face ID 和 Touch ID 的匹配由 iOS 完成。应用只收到是/否的结果，永远不会看到你的生物识别数据。</p>
+<p>权限　应用为何请求　拒绝后会发生什么 相册　将照片和视频导入保险柜，并让你选择文件夹封面和音频功能　你仍可使用相机和音频功能 相机　将照片/视频直接拍摄进保险柜，并拍摄闯入者照片　应用内相机和闯入者抓拍不可用 麦克风　在应用内录制语音备忘录和音频　应用内录音不可用 本地网络　运行临时传输页面，使同一 Wi-Fi 下的电脑可向应用发送文件　Wi-Fi 传输不可用 Face ID / Touch ID　无需输入密码即可解锁保险柜　你仍可用密码解锁 App 跟踪透明度　询问应用是否可使用你的广告标识符投放个性化广告　你仍会看到广告，但为非个性化广告 Face ID 和 Touch ID 的匹配由 iOS 完成。应用只收到是/否的结果，永远不会看到你的生物识别数据。</p>
 <p>在一种特定情况下，应用可能会请求位置访问权限：iOS 会在某些相机流程中附带位置权限提示。本应用不会收集、存储或传输你的位置。你可以放心选择&quot;不允许&quot;，所有功能仍可正常使用。</p>
 <h2>5. 第三方服务收集的数据</h2>
 <p>免费版由广告和汇总使用统计支持。这些服务由 Google 运营，是从本应用接收数据的唯一第三方。</p>
@@ -245,6 +245,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>你的保险柜不会备份给我们。当你选择备份或传输时，数据会发送到你配置的目标位置，而不是我们：</p>
 <p>WebDAV 服务器（例如 NAS、自建服务器或提供 WebDAV 的云盘）——文件会发送到你输入的地址和帐号。凭据保存在你设备上的 iOS 钥匙串中。</p>
 <p>阿里云盘——如果你连接自己的阿里云盘帐号，你选择的文件会发送到该帐号。</p>
+<p>iCloud 云盘备份（SPV 内置）——你可以把保险柜备份到自己的 iCloud 云盘（保存在本应用的私有 iCloud 容器中）。备份在你的设备上以 AES-256-GCM 加密，密钥由你的备份密码派生（PBKDF2-HMAC-SHA256，20 万次）。我们不持有密钥，无法解密。</p>
+
 <p>iCloud / 设备备份——如果你设备上启用了 iCloud 备份且包含本应用数据，Apple 会在你的 Apple 帐号下保存一份加密副本。你可以在 iOS 设置 → 你的 Apple 帐号 → iCloud → 管理帐号储存空间中将其排除。</p>
 <p>本地 Wi-Fi 或 FTP 传输——传输页面打开期间，同一网络上的电脑可以读取和写入本应用。连接仅限你的本地网络，关闭页面后即停止。</p>
 <p>每个目标位置都受其自身隐私政策约束。你有责任选择你信任的目标位置。</p>
@@ -283,14 +285,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>本政策力求通俗易懂，而非晦涩难懂。如有任何不清楚之处，请询问我们。</p>
 </div>
 <div class="doc" data-lang="zh-Hant" data-title="隱私政策" hidden>
-<div class="meta-block"><div class="meta">應用：SPV – 私密照片保險柜（iOS）</div><div class="meta">開發者：個人獨立開發者（下稱&quot;我們&quot;）</div><div class="meta">最後更新：2026 年 12 月 12 日</div><div class="meta">生效日期：2026 年 12 月 12 日</div></div><h1>隱私政策</h1>
+<div class="meta-block"><div class="meta">應用：SPV – 私密照片保險柜（iOS）</div><div class="meta">開發者：個人獨立開發者（下稱&quot;我們&quot;）</div><div class="meta">最後更新：2026 年 12 月 25 日</div><div class="meta">生效日期：2026 年 12 月 25 日</div></div><h1>隱私政策</h1>
 <h2>1. 簡述</h2>
 <p>本應用沒有帳號，也無需註冊。我們不會為你的內容運行任何伺服器。</p>
 <p>你的照片、影片、錄音和檔案都保存在你的裝置上。我們永遠不會接收它們，也無法訪問它們。</p>
 <p>我們不會出售你的個人訊息。</p>
 <p>本應用使用 Google Firebase Analytics（使用統計）和 Google AdMob（免費版中的廣告）。這些服務可能會收集裝置和使用數據，詳見第 5 節。</p>
 <p>購買由 Apple 處理。我們看不到你的銀行卡訊息。</p>
-<p>備份只會在你主動發起時進行，且發送到你自行控制的存儲服務（見第 7 節）。</p>
+<p>備份只會在你主動發起時進行，或在你開啟的可選自動備份觸發時進行（資料變更後每天最多一次），且發送到你自行控制的存儲服務（見第 7 節）。</p>
 <h2>2. 我們是誰</h2>
 <p>SPV 由個人開發者（而非公司）開發和發布。因此，不存在公司伺服器、用戶數據庫或存儲保險柜內容的後端。</p>
 <p>如有任何隱私相關問題、請求或投訴，請透過應用程式內的意見回饋入口與我們聯繫。我們力爭在 7 天內回復。</p>
@@ -302,10 +304,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>多次解鎖失敗後自動拍攝的闖入者照片。</p>
 <p>你的密碼、鎖定方式和應用設置（主題、圖標選擇、排序順序）。</p>
 <p>有關解鎖嘗試的本地日誌，用於向你顯示闖入記錄。</p>
-<p>以上任何內容我們都不會接收。保險柜內容不會上傳給我們，沒有遠程副本，我們也無法讀取、恢復或解密它們。如果你刪除本應用，這些數據將隨之刪除，我們無法恢復。</p>
+<p>以上任何內容我們都不會接收。保險柜內容不會上傳給我們，我們也無法讀取、恢復或解密它們；除你主動發起的備份或開啟的自動備份（見第 7 節）外，沒有遠程副本。如果你刪除本應用，保存在本機的資料將隨之刪除，我們無法恢復。</p>
 <h2>4. 我們請求的權限及原因</h2>
 <p>iOS 會在某項功能首次需要時請求權限。你可以拒絕其中任何一項，仍能使用應用的其餘功能。</p>
-<p>權限　應用為何請求　拒絕後會發生什麼 相冊　將照片和影片導入保險柜，並讓你選擇檔案夾封面和音訊功能　你仍可使用相機和音訊功能 相機　將照片/影片直接拍攝進保險柜，並拍攝闖入者照片　應用內相機和闖入者抓拍不可用 麥克風　在應用內錄製語音備忘錄和音訊　應用內錄音不可用 本地網絡　運行臨時傳輸頁面，使同一 Wi-Fi 下的電腦可向應用發送檔案　Wi-Fi 傳輸不可用 Face ID / Touch ID　無需輸入密碼即可解鎖保險柜　你仍可用密碼解鎖 通知　顯示你已開啓的闖入警報　無闖入警報 App 跟蹤透明度　詢問應用是否可使用你的廣告標識符投放個性化廣告　你仍會看到廣告，但為非個性化廣告 Face ID 和 Touch ID 的匹配由 iOS 完成。應用只收到是/否的結果，永遠不會看到你的生物識別數據。</p>
+<p>權限　應用為何請求　拒絕後會發生什麼 相冊　將照片和影片導入保險柜，並讓你選擇檔案夾封面和音訊功能　你仍可使用相機和音訊功能 相機　將照片/影片直接拍攝進保險柜，並拍攝闖入者照片　應用內相機和闖入者抓拍不可用 麥克風　在應用內錄製語音備忘錄和音訊　應用內錄音不可用 本地網絡　運行臨時傳輸頁面，使同一 Wi-Fi 下的電腦可向應用發送檔案　Wi-Fi 傳輸不可用 Face ID / Touch ID　無需輸入密碼即可解鎖保險柜　你仍可用密碼解鎖 App 跟蹤透明度　詢問應用是否可使用你的廣告標識符投放個性化廣告　你仍會看到廣告，但為非個性化廣告 Face ID 和 Touch ID 的匹配由 iOS 完成。應用只收到是/否的結果，永遠不會看到你的生物識別數據。</p>
 <p>在一種特定情況下，應用可能會請求位置訪問權限：iOS 會在某些相機流程中附帶位置權限提示。本應用不會收集、存儲或傳輸你的位置。你可以放心選擇&quot;不允許&quot;，所有功能仍可正常使用。</p>
 <h2>5. 第三方服務收集的數據</h2>
 <p>免費版由廣告和匯總使用統計支持。這些服務由 Google 運營，是從本應用接收數據的唯一第三方。</p>
@@ -331,6 +333,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>你的保險柜不會備份給我們。當你選擇備份或傳輸時，數據會發送到你配置的目標位置，而不是我們：</p>
 <p>WebDAV 伺服器（例如 NAS、自建伺服器或提供 WebDAV 的雲盤）——檔案會發送到你輸入的地址和帳號。憑據保存在你裝置上的 iOS 鑰匙串中。</p>
 <p>阿里雲盤——如果你連線自己的阿里雲盤帳號，你選擇的檔案會發送到該帳號。</p>
+<p>iCloud 雲碟備份（SPV 內置）——你可以把保險柜備份到自己的 iCloud 雲碟（儲存在本應用的私有 iCloud 容器中）。備份在你的裝置上以 AES-256-GCM 加密，密鑰由你的備份密碼派生（PBKDF2-HMAC-SHA256，20 萬次）。我們不持有密鑰，無法解密。</p>
+
 <p>iCloud / 裝置備份——如果你裝置上啓用了 iCloud 備份且包含本應用數據，Apple 會在你的 Apple 帳號下保存一份加密副本。你可以在 iOS 設置 → 你的 Apple 帳號 → iCloud → 管理帳號儲存空間中將其排除。</p>
 <p>本地 Wi-Fi 或 FTP 傳輸——傳輸頁面打開期間，同一網絡上的電腦可以讀取和寫入本應用。連線僅限你的本地網絡，關閉頁面後即停止。</p>
 <p>每個目標位置都受其自身隱私政策約束。你有責任選擇你信任的目標位置。</p>
@@ -369,14 +373,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>本政策力求通俗易懂，而非晦澀難懂。如有任何不清楚之處，請詢問我們。</p>
 </div>
 <div class="doc" data-lang="zh-HK" data-title="隱私政策" hidden>
-<div class="meta-block"><div class="meta">應用：SPV – 私密照片保險柜（iOS）</div><div class="meta">開發者：個人獨立開發者（下稱&quot;我們&quot;）</div><div class="meta">最後更新：2026 年 12 月 12 日</div><div class="meta">生效日期：2026 年 12 月 12 日</div></div><h1>隱私政策</h1>
+<div class="meta-block"><div class="meta">應用：SPV – 私密照片保險柜（iOS）</div><div class="meta">開發者：個人獨立開發者（下稱&quot;我們&quot;）</div><div class="meta">最後更新：2026 年 12 月 25 日</div><div class="meta">生效日期：2026 年 12 月 25 日</div></div><h1>隱私政策</h1>
 <h2>1. 簡述</h2>
 <p>本應用沒有帳號，也無需註冊。我們不會為你的內容運行任何伺服器。</p>
 <p>你的照片、影片、錄音和檔案都保存在你的裝置上。我們永遠不會接收它們，也無法訪問它們。</p>
 <p>我們不會出售你的個人訊息。</p>
 <p>本應用使用 Google Firebase Analytics（使用統計）和 Google AdMob（免費版中的廣告）。這些服務可能會收集裝置和使用數據，詳見第 5 節。</p>
 <p>購買由 Apple 處理。我們看不到你的銀行卡訊息。</p>
-<p>備份只會在你主動發起時進行，且發送到你自行控制的存儲服務（見第 7 節）。</p>
+<p>備份只會在你主動發起時進行，或在你開啟的可選自動備份觸發時進行（資料變更後每天最多一次），且發送到你自行控制的存儲服務（見第 7 節）。</p>
 <h2>2. 我們是誰</h2>
 <p>SPV 由個人開發者（而非公司）開發和發布。因此，不存在公司伺服器、用戶數據庫或存儲保險柜內容的後端。</p>
 <p>如有任何隱私相關問題、請求或投訴，請透過應用程式內的意見回饋入口與我們聯繫。我們力爭在 7 天內回復。</p>
@@ -388,10 +392,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>多次解鎖失敗後自動拍攝的闖入者照片。</p>
 <p>你的密碼、鎖定方式和應用設置（主題、圖標選擇、排序順序）。</p>
 <p>有關解鎖嘗試的本地日誌，用於向你顯示闖入記錄。</p>
-<p>以上任何內容我們都不會接收。保險柜內容不會上傳給我們，沒有遠程副本，我們也無法讀取、恢復或解密它們。如果你刪除本應用，這些數據將隨之刪除，我們無法恢復。</p>
+<p>以上任何內容我們都不會接收。保險柜內容不會上傳給我們，我們也無法讀取、恢復或解密它們；除你主動發起的備份或開啟的自動備份（見第 7 節）外，沒有遠程副本。如果你刪除本應用，保存在本機的資料將隨之刪除，我們無法恢復。</p>
 <h2>4. 我們請求的權限及原因</h2>
 <p>iOS 會在某項功能首次需要時請求權限。你可以拒絕其中任何一項，仍能使用應用的其餘功能。</p>
-<p>權限　應用為何請求　拒絕後會發生什麼 相冊　將照片和影片導入保險柜，並讓你選擇檔案夾封面和音訊功能　你仍可使用相機和音訊功能 相機　將照片/影片直接拍攝進保險柜，並拍攝闖入者照片　應用內相機和闖入者抓拍不可用 麥克風　在應用內錄製語音備忘錄和音訊　應用內錄音不可用 本地網絡　運行臨時傳輸頁面，使同一 Wi-Fi 下的電腦可向應用發送檔案　Wi-Fi 傳輸不可用 Face ID / Touch ID　無需輸入密碼即可解鎖保險柜　你仍可用密碼解鎖 通知　顯示你已開啓的闖入警報　無闖入警報 App 跟蹤透明度　詢問應用是否可使用你的廣告標識符投放個性化廣告　你仍會看到廣告，但為非個性化廣告 Face ID 和 Touch ID 的匹配由 iOS 完成。應用只收到是/否的結果，永遠不會看到你的生物識別數據。</p>
+<p>權限　應用為何請求　拒絕後會發生什麼 相冊　將照片和影片導入保險柜，並讓你選擇檔案夾封面和音訊功能　你仍可使用相機和音訊功能 相機　將照片/影片直接拍攝進保險柜，並拍攝闖入者照片　應用內相機和闖入者抓拍不可用 麥克風　在應用內錄製語音備忘錄和音訊　應用內錄音不可用 本地網絡　運行臨時傳輸頁面，使同一 Wi-Fi 下的電腦可向應用發送檔案　Wi-Fi 傳輸不可用 Face ID / Touch ID　無需輸入密碼即可解鎖保險柜　你仍可用密碼解鎖 App 跟蹤透明度　詢問應用是否可使用你的廣告標識符投放個性化廣告　你仍會看到廣告，但為非個性化廣告 Face ID 和 Touch ID 的匹配由 iOS 完成。應用只收到是/否的結果，永遠不會看到你的生物識別數據。</p>
 <p>在一種特定情況下，應用可能會請求位置訪問權限：iOS 會在某些相機流程中附帶位置權限提示。本應用不會收集、存儲或傳輸你的位置。你可以放心選擇&quot;不允許&quot;，所有功能仍可正常使用。</p>
 <h2>5. 第三方服務收集的數據</h2>
 <p>免費版由廣告和匯總使用統計支持。這些服務由 Google 運營，是從本應用接收數據的唯一第三方。</p>
@@ -417,6 +421,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>你的保險柜不會備份給我們。當你選擇備份或傳輸時，數據會發送到你配置的目標位置，而不是我們：</p>
 <p>WebDAV 伺服器（例如 NAS、自建伺服器或提供 WebDAV 的雲盤）——檔案會發送到你輸入的地址和帳號。憑據保存在你裝置上的 iOS 鑰匙串中。</p>
 <p>阿里雲盤——如果你連線自己的阿里雲盤帳號，你選擇的檔案會發送到該帳號。</p>
+<p>iCloud 雲碟備份（SPV 內置）——你可以把保險柜備份到自己的 iCloud 雲碟（儲存在本應用的私有 iCloud 容器中）。備份在你的裝置上以 AES-256-GCM 加密，密鑰由你的備份密碼派生（PBKDF2-HMAC-SHA256，20 萬次）。我們不持有密鑰，無法解密。</p>
+
 <p>iCloud / 裝置備份——如果你裝置上啓用了 iCloud 備份且包含本應用數據，Apple 會在你的 Apple 帳號下保存一份加密副本。你可以在 iOS 設置 → 你的 Apple 帳號 → iCloud → 管理帳號儲存空間中將其排除。</p>
 <p>本地 Wi-Fi 或 FTP 傳輸——傳輸頁面打開期間，同一網絡上的電腦可以讀取和寫入本應用。連線僅限你的本地網絡，關閉頁面後即停止。</p>
 <p>每個目標位置都受其自身隱私政策約束。你有責任選擇你信任的目標位置。</p>
@@ -455,14 +461,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>本政策力求通俗易懂，而非晦澀難懂。如有任何不清楚之處，請詢問我們。</p>
 </div>
 <div class="doc" data-lang="ja" data-title="プライバシーポリシー" hidden>
-<div class="meta-block"><div class="meta">アプリ：SPV – プライベートフォト金庫（iOS）</div><div class="meta">開発者：個人の独立開発者（以下「当方」）</div><div class="meta">最終更新：2026年12月12日</div><div class="meta">発効日：2026年12月12日</div></div><h1>プライバシーポリシー</h1>
+<div class="meta-block"><div class="meta">アプリ：SPV – プライベートフォト金庫（iOS）</div><div class="meta">開発者：個人の独立開発者（以下「当方」）</div><div class="meta">最終更新：2026年12月25日</div><div class="meta">発効日：2026年12月25日</div></div><h1>プライバシーポリシー</h1>
 <h2>1. 概要</h2>
 <p>本アプリにはアカウントも登録もありません。当方はあなたのコンテンツを保存するサーバーを運用していません。</p>
 <p>あなたの写真、動画、音声録音、ファイルはすべてお使いのデバイスに保存されます。当方はこれらを一切受け取らず、アクセスすることもできません。</p>
 <p>当方はあなたの個人情報を販売しません。</p>
 <p>本アプリは Google Firebase Analytics（利用統計）と Google AdMob（無料版の広告）を使用します。これらのサービスは第5節で説明するように、デバイスおよび利用データを収集する場合があります。</p>
 <p>購入は Apple が処理します。当方はあなたのカード情報を目にすることはありません。</p>
-<p>バックアップはあなたが開始したときのみ行われ、あなたが管理するストレージサービスに送信されます（第7節参照）。</p>
+<p>バックアップは、あなたが開始したとき、または有効にした任意の自動バックアップが実行されたとき（変更後、1日1回まで）に、あなたが管理するストレージサービスへ送信されます（第7節参照）。</p>
 <h2>2. 当方について</h2>
 <p>SPV は企業ではなく、個人の開発者によって開発・公開されています。そのため、企業サーバー、ユーザーデータベース、金庫のコンテンツを保存するバックエンドは存在しません。</p>
 <p>プライバシーに関するご質問、ご要望、ご苦情は、アプリ内のお問い合わせからご連絡ください。7日以内に返信するよう努めています。</p>
@@ -474,10 +480,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>繰り返し解除に失敗した後に自動撮影される侵入者写真。</p>
 <p>あなたのパスコード、ロック方式、アプリ設定（テーマ、アイコン選択、並び順）。</p>
 <p>解除試行に関するローカルログ。侵入履歴を表示するために必要です。</p>
-<p>当方は上記のいずれも受け取りません。金庫のコンテンツが当方にアップロードされることはなく、リモートコピーも存在せず、当方が読み取り、復元、復号する手段もありません。アプリを削除すると、このデータは削除され、当方が復元することはできません。</p>
+<p>当方は上記のいずれも受け取りません。金庫のコンテンツが当方にアップロードされることはなく、当方が読み取り、復元、復号する手段もありません。あなたが開始したバックアップまたは有効にした自動バックアップ（第7節）を除き、リモートコピーは存在しません。アプリを削除すると、この端末に保存されたデータは削除され、当方が復元することはできません。</p>
 <h2>4. 当方が求める権限とその理由</h2>
 <p>iOS は機能が初めて必要になったときに権限を求めます。いずれかを拒否しても、アプリの他の機能は引き続き使用できます。</p>
-<p>権限　アプリが求める理由　拒否した場合 写真ライブラリ　写真や動画を金庫にインポートし、フォルダーのカバーや音声機能を選択するため　カメラと音声機能は引き続き使用できます カメラ　写真や動画を直接金庫に撮影し、侵入者写真を撮るため　アプリ内カメラと侵入者撮影は利用できません マイク　アプリ内で音声メモや音声を録音するため　アプリ内録音は利用できません ローカルネットワーク　同じ Wi-Fi のコンピューターからアプリにファイルを送信できる一時転送ページを実行するため　Wi-Fi 転送は利用できません Face ID / Touch ID　パスコードを入力せずに金庫を解除するため　パスコードで解除できます 通知　有効にした侵入アラートを表示するため　侵入アラートは表示されません App トラッキングの透明性　パーソナライズ広告のために広告識別子を使用してもよいか尋ねるため　広告は表示されますが、非パーソナライズ広告になります Face ID と Touch ID の照合は iOS が行います。アプリは yes/no の結果のみを受け取り、生体データを目にすることはありません。</p>
+<p>権限　アプリが求める理由　拒否した場合 写真ライブラリ　写真や動画を金庫にインポートし、フォルダーのカバーや音声機能を選択するため　カメラと音声機能は引き続き使用できます カメラ　写真や動画を直接金庫に撮影し、侵入者写真を撮るため　アプリ内カメラと侵入者撮影は利用できません マイク　アプリ内で音声メモや音声を録音するため　アプリ内録音は利用できません ローカルネットワーク　同じ Wi-Fi のコンピューターからアプリにファイルを送信できる一時転送ページを実行するため　Wi-Fi 転送は利用できません Face ID / Touch ID　パスコードを入力せずに金庫を解除するため　パスコードで解除できます App トラッキングの透明性　パーソナライズ広告のために広告識別子を使用してもよいか尋ねるため　広告は表示されますが、非パーソナライズ広告になります Face ID と Touch ID の照合は iOS が行います。アプリは yes/no の結果のみを受け取り、生体データを目にすることはありません。</p>
 <p>特定のケースで、アプリが位置情報アクセスを求める場合があります。iOS が一部のカメラ操作に位置情報の許可プロンプトを付けるためです。本アプリは位置情報を収集、保存、送信しません。「許可しない」を選択してもすべての機能が動作し続けます。</p>
 <h2>5. サードパーティサービスが収集するデータ</h2>
 <p>無料版は広告と集約された利用統計によって支えられています。これらのサービスは Google が運営し、アプリからデータを受け取る唯一の相手です。</p>
@@ -503,6 +509,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>あなたの金庫は当方にバックアップされません。バックアップまたは転送を選択すると、データは当方ではなく、あなたが設定した宛先に送信されます：</p>
 <p>WebDAV サーバー（NAS、セルフホストサーバー、WebDAV を提供するクラウドドライブなど）— ファイルは入力したアドレスとアカウントに送信されます。認証情報はデバイスの iOS キーチェーンに保存されます。</p>
 <p>Aliyun Drive — 自分の Aliyun Drive アカウントを接続した場合、選択したファイルはそのアカウントに送信されます。</p>
+<p>iCloud Drive バックアップ（SPV に搭載）— 金庫のデータを、アプリ専用の iCloud コンテナ内にあるあなた自身の iCloud Drive にバックアップできます。バックアップは端末上で AES-256-GCM により暗号化され、鍵はバックアップパスワードから導出されます（PBKDF2-HMAC-SHA256、20万回）。当方は鍵を保持せず、復号できません。</p>
+
 <p>iCloud / デバイスのバックアップ — デバイスで iCloud バックアップが有効で、アプリのデータが含まれる場合、Apple が Apple アカウントの下に暗号化されたコピーを保存します。iOS の設定 → Apple アカウント → iCloud → ストレージの管理で、アプリを iCloud バックアップから除外できます。</p>
 <p>ローカル Wi-Fi または FTP 転送 — 転送ページが開いている間、同じネットワーク上のコンピューターがアプリの読み書きができます。接続はローカルネットワークに限定され、ページを閉じると停止します。</p>
 <p>各宛先はそれぞれのプライバシーポリシーに従います。信頼できる宛先を選択する責任はあなたにあります。</p>
@@ -541,14 +549,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>本ポリシーは読んで理解してもらうために書かれており、隠れるためのものではありません。不明な点があれば、お気軽にお尋ねください。</p>
 </div>
 <div class="doc" data-lang="ko" data-title="개인정보 처리방침" hidden>
-<div class="meta-block"><div class="meta">앱: SPV – 프라이빗 사진 금고 (iOS)</div><div class="meta">개발자: 개인 독립 개발자 (이하 &quot;당사&quot;)</div><div class="meta">최종 업데이트: 2026년 12월 12일</div><div class="meta">시행일: 2026년 12월 12일</div></div><h1>개인정보 처리방침</h1>
+<div class="meta-block"><div class="meta">앱: SPV – 프라이빗 사진 금고 (iOS)</div><div class="meta">개발자: 개인 독립 개발자 (이하 &quot;당사&quot;)</div><div class="meta">최종 업데이트: 2026년 12월 25일</div><div class="meta">시행일: 2026년 12월 25일</div></div><h1>개인정보 처리방침</h1>
 <h2>1. 요약</h2>
 <p>본 앱에는 계정도 가입도 없습니다. 당사는 사용자의 콘텐츠를 저장하는 서버를 운영하지 않습니다.</p>
 <p>사진, 동영상, 음성 녹음 및 파일은 모두 사용자의 기기에 저장됩니다. 당사는 이를 절대 수신하지 않으며 접근할 수도 없습니다.</p>
 <p>당사는 사용자의 개인정보를 판매하지 않습니다.</p>
 <p>본 앱은 Google Firebase Analytics(사용 통계)와 Google AdMob(무료 버전의 광고)를 사용합니다. 이러한 서비스는 제5절에 설명된 대로 기기 및 사용 데이터를 수집할 수 있습니다.</p>
 <p>구매는 Apple이 처리합니다. 당사는 사용자의 카드 정보를 볼 수 없습니다.</p>
-<p>백업은 사용자가 직접 시작할 때만 이루어지며, 사용자가 관리하는 저장 서비스로 전송됩니다(제7절 참조).</p>
+<p>백업은 사용자가 직접 시작할 때, 또는 사용자가 활성화한 선택적 자동 백업이 실행될 때(변경 후 하루 최대 1회) 사용자가 관리하는 저장 서비스로 전송됩니다(제7절 참조).</p>
 <h2>2. 당사 소개</h2>
 <p>SPV는 기업이 아닌 개인 개발자가 개발 및 배포합니다. 따라서 기업 서버, 사용자 데이터베이스 또는 금고 콘텐츠를 저장하는 백엔드가 없습니다.</p>
 <p>개인정보 관련 질문, 요청 또는 불만은 앱 내 문의 창구를 통해 연락해 주세요. 7일 이내에 답변드리고자 합니다.</p>
@@ -560,10 +568,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>반복된 잠금 해제 실패 후 자동으로 촬영되는 침입자 사진.</p>
 <p>비밀번호, 잠금 방식 및 앱 설정(테마, 아이콘 선택, 정렬 순서).</p>
 <p>잠금 시도에 관한 로컬 로그. 침입 기록을 표시하는 데 필요합니다.</p>
-<p>당사는 위의 어떤 정보도 수신하지 않습니다. 금고 콘텐츠가 당사로 업로드되지 않으며, 원격 사본도 없고, 당사가 읽거나 복원 또는 복호화할 방법도 없습니다. 앱을 삭제하면 이 데이터도 삭제되며 당사가 복구할 수 없습니다.</p>
+<p>당사는 위의 어떤 정보도 수신하지 않습니다. 금고 콘텐츠가 당사로 업로드되지 않으며, 당사가 읽거나 복원 또는 복호화할 방법도 없습니다. 사용자가 직접 시작한 백업 또는 활성화한 자동 백업(제7절)을 제외하면 원격 사본은 존재하지 않습니다. 앱을 삭제하면 이 기기에 저장된 데이터도 삭제되며 당사가 복구할 수 없습니다.</p>
 <h2>4. 당사가 요청하는 권한과 그 이유</h2>
 <p>iOS는 기능이 처음 필요할 때 권한을 요청합니다. 어떤 권한이든 거부해도 앱의 나머지 기능은 계속 사용할 수 있습니다.</p>
-<p>권한　앱이 요청하는 이유　거부 시 사진 라이브러리　사진과 동영상을 금고로 가져오고 폴더 커버 및 오디오 기능을 선택하게 하려고　카메라와 오디오 기능은 계속 사용할 수 있습니다 카메라　사진/동영상을 직접 금고에 촬영하고 침입자 사진을 찍으려고　앱 내 카메라와 침입자 촬영을 사용할 수 없습니다 마이크　앱 내에서 음성 메모와 오디오를 녹음하려고　앱 내 녹음을 사용할 수 없습니다 로컬 네트워크　같은 Wi-Fi의 컴퓨터가 앱에 파일을 보낼 수 있는 임시 전송 페이지를 실행하려고　Wi-Fi 전송을 사용할 수 없습니다 Face ID / Touch ID　비밀번호를 입력하지 않고 금고를 잠금 해제하려고　비밀번호로 잠금 해제할 수 있습니다 알림　사용자가 활성화한 침입 알림을 표시하려고　침입 알림이 표시되지 않습니다 앱 추적 투명성　맞춤 광고를 위해 광고 식별자를 사용해도 되는지 묻기 위해　광고는 계속 표시되지만 비맞춤 광고로 표시됩니다 Face ID 및 Touch ID 일치는 iOS가 수행합니다. 앱은 예/아니오 결과만 받으며 생체 데이터는 절대 보지 않습니다.</p>
+<p>권한　앱이 요청하는 이유　거부 시 사진 라이브러리　사진과 동영상을 금고로 가져오고 폴더 커버 및 오디오 기능을 선택하게 하려고　카메라와 오디오 기능은 계속 사용할 수 있습니다 카메라　사진/동영상을 직접 금고에 촬영하고 침입자 사진을 찍으려고　앱 내 카메라와 침입자 촬영을 사용할 수 없습니다 마이크　앱 내에서 음성 메모와 오디오를 녹음하려고　앱 내 녹음을 사용할 수 없습니다 로컬 네트워크　같은 Wi-Fi의 컴퓨터가 앱에 파일을 보낼 수 있는 임시 전송 페이지를 실행하려고　Wi-Fi 전송을 사용할 수 없습니다 Face ID / Touch ID　비밀번호를 입력하지 않고 금고를 잠금 해제하려고　비밀번호로 잠금 해제할 수 있습니다 앱 추적 투명성　맞춤 광고를 위해 광고 식별자를 사용해도 되는지 묻기 위해　광고는 계속 표시되지만 비맞춤 광고로 표시됩니다 Face ID 및 Touch ID 일치는 iOS가 수행합니다. 앱은 예/아니오 결과만 받으며 생체 데이터는 절대 보지 않습니다.</p>
 <p>특정한 경우 앱이 위치 접근을 요청할 수 있습니다. iOS가 일부 카메라 흐름에 위치 권한 프롬프트를 첨부하기 때문입니다. 본 앱은 위치를 수집, 저장 또는 전송하지 않습니다. &quot;허용 안 함&quot;을 안전하게 선택해도 모든 기능이 계속 작동합니다.</p>
 <h2>5. 타사 서비스가 수집하는 데이터</h2>
 <p>무료 버전은 광고와 집계된 사용 통계로 운영됩니다. 이러한 서비스는 Google이 운영하며 앱에서 데이터를 받는 유일한 당사자입니다.</p>
@@ -589,6 +597,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>금고는 당사에 백업되지 않습니다. 백업 또는 전송을 선택하면 데이터는 당사가 아닌 사용자가 구성한 목적지로 전송됩니다:</p>
 <p>WebDAV 서버(NAS, 자체 호스팅 서버 또는 WebDAV를 제공하는 클라우드 드라이브 등) — 파일은 입력한 주소와 계정으로 전송됩니다. 자격 증명은 기기의 iOS 키체인에 저장됩니다.</p>
 <p>Aliyun Drive — 사용자가 자신의 Aliyun Drive 계정을 연결하면 선택한 파일이 해당 계정으로 전송됩니다.</p>
+<p>iCloud Drive 백업(SPV 내장) – 금고를 앱 전용 iCloud 컨테이너 안의 사용자 iCloud Drive에 백업할 수 있습니다. 백업은 기기에서 AES-256-GCM으로 암호화되며, 키는 백업 비밀번호에서 파생됩니다(PBKDF2-HMAC-SHA256, 20만 회). 당사는 키를 보유하지 않으며 복호화할 수 없습니다.</p>
+
 <p>iCloud / 기기 백업 — 기기에서 iCloud 백업이 활성화되어 있고 앱 데이터가 포함된 경우 Apple이 Apple 계정 아래에 암호화된 사본을 저장합니다. iOS 설정 → Apple 계정 → iCloud → 저장 공간 관리에서 앱을 iCloud 백업에서 제외할 수 있습니다.</p>
 <p>로컬 Wi-Fi 또는 FTP 전송 — 전송 페이지가 열려 있는 동안 같은 네트워크의 컴퓨터가 앱을 읽고 쓸 수 있습니다. 연결은 로컬 네트워크로 제한되며 페이지를 닫으면 중지됩니다.</p>
 <p>각 목적지는 자체 개인정보 처리방침의 적용을 받습니다. 신뢰할 수 있는 목적지를 선택할 책임은 사용자에게 있습니다.</p>
@@ -627,14 +637,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>본 방침은 숨기려는 것이 아니라 읽히도록 작성되었습니다. 불명확한 점이 있으면 문의해 주세요.</p>
 </div>
 <div class="doc" data-lang="fr" data-title="Politique de confidentialité" hidden>
-<div class="meta-block"><div class="meta">Application : SPV – Coffre photo privé (iOS)</div><div class="meta">Développeur : développeur individuel indépendant (« nous »)</div><div class="meta">Dernière mise à jour : 12 décembre 2026</div><div class="meta">Date d&#x27;effet : 12 décembre 2026</div></div><h1>Politique de confidentialité</h1>
+<div class="meta-block"><div class="meta">Application : SPV – Coffre photo privé (iOS)</div><div class="meta">Développeur : développeur individuel indépendant (« nous »)</div><div class="meta">Dernière mise à jour : 25 décembre 2026</div><div class="meta">Date d&#x27;effet : 25 décembre 2026</div></div><h1>Politique de confidentialité</h1>
 <h2>1. En bref</h2>
 <p>Il n&#x27;y a ni compte ni inscription. Nous n&#x27;exploitons aucun serveur pour votre contenu.</p>
 <p>Vos photos, vidéos, enregistrements audio et fichiers restent sur votre appareil. Nous ne les recevons jamais et ne pouvons pas y accéder.</p>
 <p>Nous ne vendons pas vos informations personnelles.</p>
 <p>L&#x27;application utilise Google Firebase Analytics (statistiques d&#x27;utilisation) et Google AdMob (publicités dans la version gratuite). Ces services peuvent collecter des données sur l&#x27;appareil et l&#x27;utilisation, comme décrit à la section 5.</p>
 <p>Les achats sont traités par Apple. Nous ne voyons jamais les détails de votre carte.</p>
-<p>Les sauvegardes ne se produisent que lorsque vous les lancez, vers un service de stockage que vous contrôlez (voir section 7).</p>
+<p>Les sauvegardes n&#x27;ont lieu que lorsque vous les lancez – ou lorsque la sauvegarde automatique facultative que vous activez s&#x27;exécute (au plus une fois par jour après des modifications) – vers un service de stockage que vous contrôlez (voir section 7).</p>
 <h2>2. Qui nous sommes</h2>
 <p>SPV est développé et publié par un développeur individuel, et non par une entreprise. Il n&#x27;existe donc ni serveur d&#x27;entreprise, ni base de données d&#x27;utilisateurs, ni backend stockant le contenu du coffre.</p>
 <p>Pour toute question, demande ou plainte concernant la confidentialité, contactez-nous directement. Nous nous efforçons de répondre sous 7 jours.</p>
@@ -646,10 +656,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Photos d&#x27;intrus prises automatiquement après plusieurs tentatives de déverrouillage échouées.</p>
 <p>Votre mot de passe, votre type de verrouillage et vos paramètres (thème, choix de l&#x27;icône, ordre de tri).</p>
 <p>Journaux locaux sur les tentatives de déverrouillage, nécessaires pour vous afficher l&#x27;historique des intrusions.</p>
-<p>Nous ne recevons aucun de ces éléments. Aucun contenu du coffre n&#x27;est téléversé vers nous, aucune copie distante n&#x27;existe, et nous n&#x27;avons aucun moyen de le lire, de le restaurer ou de le déchiffrer. Si vous supprimez l&#x27;application, ces données sont supprimées et nous ne pouvons pas les récupérer.</p>
+<p>Nous ne recevons aucun de ces éléments. Aucun contenu du coffre n&#x27;est téléversé vers nous et nous n&#x27;avons aucun moyen de le lire, de le restaurer ou de le déchiffrer. Hormis une sauvegarde que vous lancez vous-même ou la sauvegarde automatique que vous activez (section 7), aucune copie distante n&#x27;existe. Si vous supprimez l&#x27;application, les données stockées sur cet appareil sont supprimées et nous ne pouvons pas les récupérer.</p>
 <h2>4. Les permissions que nous demandons et pourquoi</h2>
 <p>iOS demande une permission la première fois qu&#x27;une fonctionnalité en a besoin. Vous pouvez refuser l&#x27;une d&#x27;elles et continuer à utiliser le reste de l&#x27;application.</p>
-<p>AUTORISATION POURQUOI L&#x27;APPLICATION LA DEMANDE QUE SE PASSE-T-IL SI VOUS REFUSEZ Bibliothèque photos Pour importer photos et vidéos dans votre coffre et choisir une couverture de dossier et des fonctions audio Vous pouvez toujours utiliser l&#x27;appareil photo et les fonctions audio Appareil photo Pour prendre des photos/vidéos directement dans le coffre et capturer les intrus L&#x27;appareil photo intégré et la capture d&#x27;intrus sont indisponibles Micro Pour enregistrer des mémos vocaux et de l&#x27;audio dans l&#x27;application L&#x27;enregistrement intégré est indisponible Réseau local Pour exécuter une page de transfert temporaire permettant à un ordinateur du même Wi-Fi d&#x27;envoyer des fichiers Le transfert Wi-Fi est indisponible Face ID / Touch ID Pour déverrouiller le coffre sans saisir votre mot de passe Vous pouvez toujours déverrouiller avec le mot de passe Notifications Pour afficher les alertes d&#x27;intrus que vous avez activées Aucune alerte d&#x27;intrus Transparence du suivi Pour demander si l&#x27;application peut utiliser votre identifiant publicitaire pour des publicités personnalisées Vous voyez toujours des publicités, mais non personnalisées La correspondance Face ID et Touch ID est effectuée par iOS. L&#x27;application ne reçoit qu&#x27;un résultat oui/non et ne voit jamais vos données biométriques.</p>
+<p>AUTORISATION POURQUOI L&#x27;APPLICATION LA DEMANDE QUE SE PASSE-T-IL SI VOUS REFUSEZ Bibliothèque photos Pour importer photos et vidéos dans votre coffre et choisir une couverture de dossier et des fonctions audio Vous pouvez toujours utiliser l&#x27;appareil photo et les fonctions audio Appareil photo Pour prendre des photos/vidéos directement dans le coffre et capturer les intrus L&#x27;appareil photo intégré et la capture d&#x27;intrus sont indisponibles Micro Pour enregistrer des mémos vocaux et de l&#x27;audio dans l&#x27;application L&#x27;enregistrement intégré est indisponible Réseau local Pour exécuter une page de transfert temporaire permettant à un ordinateur du même Wi-Fi d&#x27;envoyer des fichiers Le transfert Wi-Fi est indisponible Face ID / Touch ID Pour déverrouiller le coffre sans saisir votre mot de passe Vous pouvez toujours déverrouiller avec le mot de passe Transparence du suivi Pour demander si l&#x27;application peut utiliser votre identifiant publicitaire pour des publicités personnalisées Vous voyez toujours des publicités, mais non personnalisées La correspondance Face ID et Touch ID est effectuée par iOS. L&#x27;application ne reçoit qu&#x27;un résultat oui/non et ne voit jamais vos données biométriques.</p>
 <p>Dans un cas précis, l&#x27;application peut demander l&#x27;accès à la localisation : iOS associe une invite d&#x27;autorisation de localisation à certains flux de l&#x27;appareil photo. L&#x27;application ne collecte, ne stocke et ne transmet pas votre position. Vous pouvez choisir en toute sécurité « Ne pas autoriser » ; toutes les fonctionnalités continuent de fonctionner.</p>
 <h2>5. Données collectées par les services tiers</h2>
 <p>La version gratuite est financée par la publicité et des statistiques d&#x27;utilisation agrégées. Ces services sont exploités par Google et sont les seuls à recevoir des données de l&#x27;application.</p>
@@ -675,6 +685,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Votre coffre n&#x27;est pas sauvegardé chez nous. Lorsque vous choisissez de sauvegarder ou de transférer, les données vont vers une destination que vous configurez, et non vers nous :</p>
 <p>Serveur WebDAV (par ex. : NAS, serveur auto-hébergé ou cloud offrant WebDAV) — les fichiers sont envoyés à l&#x27;adresse et au compte que vous avez saisis. Les identifiants sont stockés dans le trousseau iOS de votre appareil.</p>
 <p>Aliyun Drive — si vous connectez votre propre compte Aliyun Drive, les fichiers sélectionnés sont envoyés à ce compte.</p>
+<p>Sauvegarde iCloud Drive (intégrée à SPV) – vous pouvez sauvegarder votre coffre dans votre propre iCloud Drive, dans le conteneur iCloud privé de l&#x27;application. La sauvegarde est chiffrée sur votre appareil en AES-256-GCM avec une clé dérivée de votre mot de passe de sauvegarde (PBKDF2-HMAC-SHA256, 200 000 itérations). Nous ne détenons pas la clé et ne pouvons pas la déchiffrer.</p>
+
 <p>iCloud / sauvegarde de l&#x27;appareil — si la sauvegarde iCloud est activée sur votre appareil et que les données de l&#x27;application y sont incluses, Apple stocke une copie chiffrée sous votre compte Apple. Vous pouvez exclure l&#x27;application de la sauvegarde iCloud dans Réglages iOS → votre compte Apple → iCloud → Gérer le stockage.</p>
 <p>Transfert Wi-Fi ou FTP local — tant que la page de transfert est ouverte, un ordinateur du même réseau peut lire et écrire dans l&#x27;application. La connexion est limitée à votre réseau local et s&#x27;arrête lorsque vous fermez la page.</p>
 <p>Chaque destination est régie par sa propre politique de confidentialité. Il vous appartient de choisir des destinations de confiance.</p>
@@ -713,14 +725,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Cette politique est écrite pour être lue, non pour se cacher derrière. Si quelque chose n&#x27;est pas clair, demandez-nous.</p>
 </div>
 <div class="doc" data-lang="de" data-title="Datenschutzerklärung" hidden>
-<div class="meta-block"><div class="meta">App: SPV – Privater Foto-Tresor (iOS)</div><div class="meta">Entwickler: unabhängiger Einzelentwickler („wir&quot;)</div><div class="meta">Zuletzt aktualisiert: 12. Dezember 2026</div><div class="meta">Gültig ab: 12. Dezember 2026</div></div><h1>Datenschutzerklärung</h1>
+<div class="meta-block"><div class="meta">App: SPV – Privater Foto-Tresor (iOS)</div><div class="meta">Entwickler: unabhängiger Einzelentwickler („wir&quot;)</div><div class="meta">Zuletzt aktualisiert: 25. Dezember 2026</div><div class="meta">Gültig ab: 25. Dezember 2026</div></div><h1>Datenschutzerklärung</h1>
 <h2>1. Kurzfassung</h2>
 <p>Es gibt kein Konto und keine Anmeldung. Wir betreiben keinen Server für Ihre Inhalte.</p>
 <p>Ihre Fotos, Videos, Audioaufnahmen und Dateien bleiben auf Ihrem Gerät. Wir erhalten sie nie und können nicht darauf zugreifen.</p>
 <p>Wir verkaufen Ihre persönlichen Daten nicht.</p>
 <p>Die App nutzt Google Firebase Analytics (Nutzungsstatistik) und Google AdMob (Werbung in der kostenlosen Version). Diese Dienste können Geräte- und Nutzungsdaten erheben, wie in Abschnitt 5 beschrieben.</p>
 <p>Käufe werden von Apple abgewickelt. Wir sehen nie Ihre Kartendaten.</p>
-<p>Sicherungen erfolgen nur, wenn Sie sie selbst starten, und gehen an einen von Ihnen kontrollierten Speicherdienst (siehe Abschnitt 7).</p>
+<p>Sicherungen erfolgen nur, wenn Sie sie selbst starten – oder wenn die optionale automatische Sicherung, die Sie aktivieren, läuft (höchstens einmal täglich nach Änderungen) – und gehen an einen von Ihnen kontrollierten Speicherdienst (siehe Abschnitt 7).</p>
 <h2>2. Wer wir sind</h2>
 <p>SPV wird von einem Einzelentwickler und nicht von einem Unternehmen entwickelt und veröffentlicht. Es gibt daher keinen Firmenserver, keine Benutzerdatenbank und kein Backend, das Tresorinhalte speichert.</p>
 <p>Bei Datenschutzfragen, -anfragen oder -beschwerden kontaktieren Sie uns bitte direkt. Wir bemühen uns, innerhalb von 7 Tagen zu antworten.</p>
@@ -732,10 +744,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Einbrecherfotos, die nach wiederholten fehlgeschlagenen Entsperrversuchen automatisch aufgenommen werden.</p>
 <p>Ihr Passwort, Ihre Sperrart und Ihre App-Einstellungen (Design, Icon-Auswahl, Sortierreihenfolge).</p>
 <p>Lokale Protokolle über Entsperrversuche, die nötig sind, um Ihnen die Einbrecherhistorie anzuzeigen.</p>
-<p>Wir erhalten nichts davon. Tresorinhalte werden nicht zu uns hochgeladen, es gibt keine Remote-Kopie, und wir haben keine Möglichkeit, sie zu lesen, wiederherzustellen oder zu entschlüsseln. Wenn Sie die App löschen, werden diese Daten gelöscht und können von uns nicht wiederhergestellt werden.</p>
+<p>Wir erhalten nichts davon. Tresorinhalte werden nicht zu uns hochgeladen, und wir haben keine Möglichkeit, sie zu lesen, wiederherzustellen oder zu entschlüsseln. Abgesehen von einer Sicherung, die Sie selbst starten, oder der optionalen automatischen Sicherung, die Sie aktivieren (Abschnitt 7), gibt es keine Remote-Kopie. Wenn Sie die App löschen, werden die auf diesem Gerät gespeicherten Daten gelöscht und können von uns nicht wiederhergestellt werden.</p>
 <h2>4. Welche Berechtigungen wir anfordern und warum</h2>
 <p>iOS fragt eine Berechtigung, wenn eine Funktion sie erstmals benötigt. Sie können jede davon verweigern und trotzdem den Rest der App nutzen.</p>
-<p>BERECHTIGUNG WARUM DIE APP SIE ANFORDERT WAS PASSIERT BEI VERWEIGERUNG Fotobibliothek Um Fotos und Videos in Ihren Tresor zu importieren und ein Ordner-Cover sowie Audiofunktionen zu wählen Sie können weiterhin Kamera und Audiofunktionen nutzen Kamera Um Fotos/Videos direkt in den Tresor aufzunehmen und Einbrecherfotos zu machen App-interne Kamera und Einbrecheraufnahme sind nicht verfügbar Mikrofon Um Sprachnotizen und Audio innerhalb der App aufzunehmen App-interne Aufnahme ist nicht verfügbar Lokales Netzwerk Um eine temporäre Übertragungsseite zu betreiben, damit ein Computer im selben Wi-Fi Dateien an die App senden kann Wi-Fi-Übertragung ist nicht verfügbar Face ID / Touch ID Um den Tresor ohne Passwort zu entsperren Sie können weiterhin mit dem Passwort entsperren Benachrichtigungen Um von Ihnen aktivierte Einbrecheralarme anzuzeigen Keine Einbrecheralarme App-Tracking-Transparenz Um zu fragen, ob die App Ihre Werbekennung für personalisierte Werbung nutzen darf Sie sehen weiterhin Werbung, jedoch nicht personalisiert Die Face-ID- und Touch-ID-Überprüfung erfolgt durch iOS. Die App erhält nur ein Ja/Nein-Ergebnis und sieht niemals Ihre biometrischen Daten.</p>
+<p>BERECHTIGUNG WARUM DIE APP SIE ANFORDERT WAS PASSIERT BEI VERWEIGERUNG Fotobibliothek Um Fotos und Videos in Ihren Tresor zu importieren und ein Ordner-Cover sowie Audiofunktionen zu wählen Sie können weiterhin Kamera und Audiofunktionen nutzen Kamera Um Fotos/Videos direkt in den Tresor aufzunehmen und Einbrecherfotos zu machen App-interne Kamera und Einbrecheraufnahme sind nicht verfügbar Mikrofon Um Sprachnotizen und Audio innerhalb der App aufzunehmen App-interne Aufnahme ist nicht verfügbar Lokales Netzwerk Um eine temporäre Übertragungsseite zu betreiben, damit ein Computer im selben Wi-Fi Dateien an die App senden kann Wi-Fi-Übertragung ist nicht verfügbar Face ID / Touch ID Um den Tresor ohne Passwort zu entsperren Sie können weiterhin mit dem Passwort entsperren App-Tracking-Transparenz Um zu fragen, ob die App Ihre Werbekennung für personalisierte Werbung nutzen darf Sie sehen weiterhin Werbung, jedoch nicht personalisiert Die Face-ID- und Touch-ID-Überprüfung erfolgt durch iOS. Die App erhält nur ein Ja/Nein-Ergebnis und sieht niemals Ihre biometrischen Daten.</p>
 <p>In einem besonderen Fall kann die App Zugriff auf den Standort anfordern: iOS hängt bei bestimmten Kameraabläufen eine Standortberechtigungsanfrage an. Die App erhebt, speichert oder überträgt Ihren Standort nicht. Sie können bedenkenlos „Nicht erlauben&quot; wählen; alle Funktionen funktionieren weiter.</p>
 <h2>5. Von Drittdiensten erhobene Daten</h2>
 <p>Die kostenlose Version wird durch Werbung und aggregierte Nutzungsstatistiken finanziert. Diese Dienste werden von Google betrieben und sind die einzigen, die Daten von der App erhalten.</p>
@@ -761,6 +773,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Ihr Tresor wird nicht zu uns gesichert. Wenn Sie eine Sicherung oder Übertragung wählen, gehen die Daten an ein von Ihnen konfiguriertes Ziel, nicht zu uns:</p>
 <p>WebDAV-Server (z. B. NAS, selbst gehosteter Server oder eine Cloud mit WebDAV) — die Dateien werden an die von Ihnen eingegebene Adresse und das Konto gesendet. Zugangsdaten werden im iOS-Schlüsselbund Ihres Geräts gespeichert.</p>
 <p>Aliyun Drive — wenn Sie Ihr eigenes Aliyun-Drive-Konto verbinden, werden ausgewählte Dateien an dieses Konto gesendet.</p>
+<p>iCloud-Drive-Sicherung (in SPV integriert) – Sie können Ihren Tresor in Ihre eigene iCloud Drive sichern, im privaten iCloud-Container der App. Die Sicherung wird auf Ihrem Gerät mit AES-256-GCM verschlüsselt; der Schlüssel wird aus Ihrem Backup-Passwort abgeleitet (PBKDF2-HMAC-SHA256, 200.000 Runden). Wir kennen den Schlüssel nicht und können die Sicherung nicht entschlüsseln.</p>
+
 <p>iCloud-/Gerätesicherung — wenn iCloud-Sicherung auf Ihrem Gerät aktiviert ist und die App-Daten eingeschlossen sind, speichert Apple eine verschlüsselte Kopie unter Ihrem Apple-Konto. Sie können die App unter iOS-Einstellungen → Ihr Apple-Konto → iCloud → Speicher verwalten von der iCloud-Sicherung ausschließen.</p>
 <p>Lokale Wi-Fi- oder FTP-Übertragung — solange die Übertragungsseite geöffnet ist, kann ein Computer im selben Netzwerk die App lesen und beschreiben. Die Verbindung ist auf Ihr lokales Netzwerk beschränkt und endet beim Schließen der Seite.</p>
 <p>Für jedes Ziel gilt dessen eigene Datenschutzerklärung. Sie sind dafür verantwortlich, vertrauenswürdige Ziele zu wählen.</p>
@@ -799,14 +813,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Diese Erklärung ist zum Lesen geschrieben, nicht zum Verstecken. Wenn etwas unklar ist, fragen Sie uns.</p>
 </div>
 <div class="doc" data-lang="it" data-title="Informativa sulla privacy" hidden>
-<div class="meta-block"><div class="meta">App: SPV – Cassaforte foto privata (iOS)</div><div class="meta">Sviluppatore: sviluppatore indipendente («noi»)</div><div class="meta">Ultimo aggiornamento: 12 dicembre 2026</div><div class="meta">Data di effettività: 12 dicembre 2026</div></div><h1>Informativa sulla privacy</h1>
+<div class="meta-block"><div class="meta">App: SPV – Cassaforte foto privata (iOS)</div><div class="meta">Sviluppatore: sviluppatore indipendente («noi»)</div><div class="meta">Ultimo aggiornamento: 25 dicembre 2026</div><div class="meta">Data di effettività: 25 dicembre 2026</div></div><h1>Informativa sulla privacy</h1>
 <h2>1. In breve</h2>
 <p>Non c&#x27;è né account né registrazione. Non gestiamo alcun server per i tuoi contenuti.</p>
 <p>Le tue foto, i video, le registrazioni audio e i file restano sul tuo dispositivo. Non li riceviamo mai e non possiamo accedervi.</p>
 <p>Non vendiamo i tuoi dati personali.</p>
 <p>L&#x27;app usa Google Firebase Analytics (statistiche d&#x27;uso) e Google AdMob (pubblicità nella versione gratuita). Questi servizi possono raccogliere dati sul dispositivo e sull&#x27;utilizzo, come descritto nella Sezione 5.</p>
 <p>Gli acquisti sono gestiti da Apple. Non vediamo mai i dati della tua carta.</p>
-<p>I backup avvengono solo quando li avvii tu, verso un servizio di archiviazione che controlli (vedi Sezione 7).</p>
+<p>I backup avvengono solo quando li avvii tu – o quando viene eseguito il backup automatico opzionale che attivi (al massimo una volta al giorno dopo le modifiche) – verso un servizio di archiviazione che controlli (vedi Sezione 7).</p>
 <h2>2. Chi siamo</h2>
 <p>SPV è sviluppato e pubblicato da uno sviluppatore individuale, non da un&#x27;azienda. Non esiste quindi né un server aziendale, né un database utenti, né un backend che memorizza i contenuti della cassaforte.</p>
 <p>Per qualsiasi domanda, richiesta o reclamo sulla privacy, contattaci direttamente. Cerchiamo di rispondere entro 7 giorni.</p>
@@ -818,10 +832,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Foto degli intrusi scattate automaticamente dopo ripetuti tentativi di sblocco falliti.</p>
 <p>La tua password, il tipo di blocco e le impostazioni dell&#x27;app (tema, scelta dell&#x27;icona, ordinamento).</p>
 <p>Log locali sui tentativi di sblocco, necessari per mostrarti la cronologia degli intrusi.</p>
-<p>Non riceviamo nessuno di questi elementi. Nessun contenuto della cassaforte viene caricato verso di noi, non esiste alcuna copia remota e non abbiamo alcun modo di leggerlo, ripristinarlo o decrittografarlo. Se elimini l&#x27;app, questi dati vengono eliminati e non possiamo recuperarli.</p>
+<p>Non riceviamo nessuno di questi elementi. Nessun contenuto della cassaforte viene caricato verso di noi e non abbiamo alcun modo di leggerlo, ripristinarlo o decrittografarlo. A parte un backup che avvii tu o il backup automatico che attivi (Sezione 7), non esiste alcuna copia remota. Se elimini l&#x27;app, i dati memorizzati su questo dispositivo vengono eliminati e non possiamo recuperarli.</p>
 <h2>4. Le autorizzazioni che chiediamo e perché</h2>
 <p>iOS chiede un&#x27;autorizzazione la prima volta che una funzionalità ne ha bisogno. Puoi rifiutarne una qualsiasi e continuare a usare il resto dell&#x27;app.</p>
-<p>AUTORIZZAZIONE PERCHÉ L&#x27;APP LA CHIEDE COSA SUCCEDE SE RIFIUTI Libreria foto Per importare foto e video nella cassaforte e scegliere una copertina di cartella e le funzioni audio Puoi comunque usare la fotocamera e le funzioni audio Fotocamera Per scattare foto/video direttamente nella cassaforte e catturare gli intrusi La fotocamera integrata e la cattura degli intrusi non sono disponibili Microfono Per registrare note vocali e audio nell&#x27;app La registrazione integrata non è disponibile Rete locale Per eseguire una pagina di trasferimento temporanea che consenta a un computer nella stessa Wi-Fi di inviare file Il trasferimento Wi-Fi non è disponibile Face ID / Touch ID Per sbloccare la cassaforte senza digitare la password Puoi comunque sbloccare con la password Notifiche Per mostrare gli avvisi degli intrusi che hai attivato Nessun avviso degli intrusi Trasparenza del tracciamento Per chiedere se l&#x27;app può usare il tuo identificatore pubblicitario per annunci personalizzati Vedi comunque annunci, ma non personalizzati Il riconoscimento Face ID e Touch ID è eseguito da iOS. L&#x27;app riceve solo un risultato sì/no e non vede mai i tuoi dati biometrici.</p>
+<p>AUTORIZZAZIONE PERCHÉ L&#x27;APP LA CHIEDE COSA SUCCEDE SE RIFIUTI Libreria foto Per importare foto e video nella cassaforte e scegliere una copertina di cartella e le funzioni audio Puoi comunque usare la fotocamera e le funzioni audio Fotocamera Per scattare foto/video direttamente nella cassaforte e catturare gli intrusi La fotocamera integrata e la cattura degli intrusi non sono disponibili Microfono Per registrare note vocali e audio nell&#x27;app La registrazione integrata non è disponibile Rete locale Per eseguire una pagina di trasferimento temporanea che consenta a un computer nella stessa Wi-Fi di inviare file Il trasferimento Wi-Fi non è disponibile Face ID / Touch ID Per sbloccare la cassaforte senza digitare la password Puoi comunque sbloccare con la password Trasparenza del tracciamento Per chiedere se l&#x27;app può usare il tuo identificatore pubblicitario per annunci personalizzati Vedi comunque annunci, ma non personalizzati Il riconoscimento Face ID e Touch ID è eseguito da iOS. L&#x27;app riceve solo un risultato sì/no e non vede mai i tuoi dati biometrici.</p>
 <p>In un caso specifico, l&#x27;app può richiedere l&#x27;accesso alla posizione: iOS associa una richiesta di autorizzazione alla posizione ad alcuni flussi della fotocamera. L&#x27;app non raccoglie, memorizza né trasmette la tua posizione. Puoi scegliere in sicurezza «Non consentire»; tutte le funzionalità continuano a funzionare.</p>
 <h2>5. Dati raccolti da servizi di terze parti</h2>
 <p>La versione gratuita è finanziata dalla pubblicità e da statistiche d&#x27;uso aggregate. Questi servizi sono gestiti da Google e sono le uniche parti che ricevono dati dall&#x27;app.</p>
@@ -847,6 +861,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>La tua cassaforte non viene backupata presso di noi. Quando scegli di eseguire un backup o un trasferimento, i dati vanno a una destinazione che configuri, non a noi:</p>
 <p>Server WebDAV (per es.: NAS, server autogestito o un cloud che offra WebDAV) — i file vengono inviati all&#x27;indirizzo e all&#x27;account che hai inserito. Le credenziali sono memorizzate nel portachiavi iOS del tuo dispositivo.</p>
 <p>Aliyun Drive — se colleghi il tuo account Aliyun Drive, i file selezionati vengono inviati a quell&#x27;account.</p>
+<p>Backup su iCloud Drive (integrato in SPV) – puoi eseguire il backup della cassaforte sul tuo iCloud Drive, nel contenitore iCloud privato dell&#x27;app. Il backup è cifrato sul dispositivo con AES-256-GCM usando una chiave derivata dalla password di backup (PBKDF2-HMAC-SHA256, 200.000 iterazioni). Noi non possediamo la chiave e non possiamo decifrarlo.</p>
+
 <p>iCloud / backup del dispositivo — se il backup iCloud è attivo sul tuo dispositivo e i dati dell&#x27;app sono inclusi, Apple memorizza una copia crittografata sotto il tuo account Apple. Puoi escludere l&#x27;app dal backup iCloud in Impostazioni iOS → il tuo account Apple → iCloud → Gestisci spazio di archiviazione.</p>
 <p>Trasferimento Wi-Fi o FTP locale — mentre la pagina di trasferimento è aperta, un computer nella stessa rete può leggere e scrivere nell&#x27;app. La connessione è limitata alla tua rete locale e si interrompe quando chiudi la pagina.</p>
 <p>Ogni destinazione è regolata dalla propria informativa sulla privacy. Sei responsabile della scelta di destinazioni fidate.</p>
@@ -885,14 +901,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Questa informativa è scritta per essere letta, non per nascondersi dietro. Se qualcosa non è chiaro, chiedici.</p>
 </div>
 <div class="doc" data-lang="ru" data-title="Политика конфиденциальности" hidden>
-<div class="meta-block"><div class="meta">Приложение: SPV – Приватное хранилище фото (iOS)</div><div class="meta">Разработчик: независимый разработчик-одиночка («мы»)</div><div class="meta">Последнее обновление: 12 декабря 2026 г.</div><div class="meta">Дата вступления в силу: 12 декабря 2026 г.</div></div><h1>Политика конфиденциальности</h1>
+<div class="meta-block"><div class="meta">Приложение: SPV – Приватное хранилище фото (iOS)</div><div class="meta">Разработчик: независимый разработчик-одиночка («мы»)</div><div class="meta">Последнее обновление: 25 декабря 2026 г.</div><div class="meta">Дата вступления в силу: 25 декабря 2026 г.</div></div><h1>Политика конфиденциальности</h1>
 <h2>1. Кратко</h2>
 <p>Учётной записи и регистрации нет. Мы не используем сервер для вашего контента.</p>
 <p>Ваши фото, видео, аудиозаписи и файлы остаются на вашем устройстве. Мы никогда их не получаем и не можем к ним обратиться.</p>
 <p>Мы не продаём вашу личную информацию.</p>
 <p>Приложение использует Google Firebase Analytics (статистика использования) и Google AdMob (реклама в бесплатной версии). Эти сервисы могут собирать данные об устройстве и использовании, как описано в разделе 5.</p>
 <p>Покупки обрабатываются Apple. Мы никогда не видим данные вашей карты.</p>
-<p>Резервное копирование происходит только когда вы его запускаете, на сервис хранения, который вы контролируете (см. раздел 7).</p>
+<p>Резервное копирование происходит только когда вы его запускаете — либо когда срабатывает включённое вами необязательное авторезервное копирование (не чаще одного раза в сутки после изменений) — на сервис хранения, который вы контролируете (см. раздел 7).</p>
 <h2>2. Кто мы</h2>
 <p>SPV разработан и опубликован разработчиком-одиночкой, а не компанией. Поэтому не существует корпоративного сервера, базы данных пользователей или серверной части, хранящей содержимое хранилища.</p>
 <p>По любым вопросам, запросам или жалобам, связанным с конфиденциальностью, свяжитесь с нами напрямую. Мы стремимся ответить в течение 7 дней.</p>
@@ -904,10 +920,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Фото нарушителей, автоматически делаемые после многократных неудачных попыток разблокировки.</p>
 <p>Ваш пароль, тип блокировки и настройки приложения (тема, выбор иконки, порядок сортировки).</p>
 <p>Локальные журналы попыток разблокировки, необходимые для показа истории вторжений.</p>
-<p>Мы не получаем ничего из перечисленного. Содержимое хранилища не загружается к нам, удалённой копии не существует, и мы не можем его прочитать, восстановить или расшифровать. Если вы удалите приложение, эти данные будут удалены, и мы не сможем их восстановить.</p>
+<p>Мы не получаем ничего из перечисленного. Содержимое хранилища не загружается к нам, и мы не можем его прочитать, восстановить или расшифровать. Помимо резервной копии, которую вы запускаете сами, или включённого вами авторезервного копирования (раздел 7), удалённой копии не существует. Если вы удалите приложение, данные на этом устройстве будут удалены, и мы не сможем их восстановить.</p>
 <h2>4. Какие разрешения мы запрашиваем и почему</h2>
 <p>iOS запрашивает разрешение, когда функция впервые в нём нуждается. Вы можете отказать в любом из них и продолжать использовать остальное приложение.</p>
-<p>РАЗРЕШЕНИЕ ПОЧЕМУ ПРИЛОЖЕНИЕ ЕГО ЗАПРАШИВАЕТ ЧТО ПРОИЗОЙДЁТ, ЕСЛИ ВЫ ОТКАЖЕТЕ Фотобиблиотека Чтобы импортировать фото и видео в хранилище и выбрать обложку папки и аудиофункции Вы по-прежнему можете использовать камеру и аудиофункции Камера Чтобы снимать фото/видео прямо в хранилище и фотографировать нарушителей Встроенная камера и съёмка нарушителей недоступны Микрофон Чтобы записывать голосовые заметки и аудио внутри приложения Встроенная запись недоступна Локальная сеть Чтобы запустить временную страницу передачи, позволяющую компьютеру в той же Wi-Fi отправлять файлы Передача по Wi-Fi недоступна Face ID / Touch ID Чтобы разблокировать хранилище без ввода пароля Вы можете разблокировать паролем Уведомления Чтобы показывать включённые вами оповещения о вторжении Оповещений о вторжении не будет Прозрачность отслеживания Чтобы спросить, может ли приложение использовать ваш рекламный идентификатор для персонализированной рекламы Вы по-прежнему видите рекламу, но не персонализированную Распознавание Face ID и Touch ID выполняется iOS. Приложение получает только результат «да/нет» и никогда не видит ваши биометрические данные.</p>
+<p>РАЗРЕШЕНИЕ ПОЧЕМУ ПРИЛОЖЕНИЕ ЕГО ЗАПРАШИВАЕТ ЧТО ПРОИЗОЙДЁТ, ЕСЛИ ВЫ ОТКАЖЕТЕ Фотобиблиотека Чтобы импортировать фото и видео в хранилище и выбрать обложку папки и аудиофункции Вы по-прежнему можете использовать камеру и аудиофункции Камера Чтобы снимать фото/видео прямо в хранилище и фотографировать нарушителей Встроенная камера и съёмка нарушителей недоступны Микрофон Чтобы записывать голосовые заметки и аудио внутри приложения Встроенная запись недоступна Локальная сеть Чтобы запустить временную страницу передачи, позволяющую компьютеру в той же Wi-Fi отправлять файлы Передача по Wi-Fi недоступна Face ID / Touch ID Чтобы разблокировать хранилище без ввода пароля Вы можете разблокировать паролем Прозрачность отслеживания Чтобы спросить, может ли приложение использовать ваш рекламный идентификатор для персонализированной рекламы Вы по-прежнему видите рекламу, но не персонализированную Распознавание Face ID и Touch ID выполняется iOS. Приложение получает только результат «да/нет» и никогда не видит ваши биометрические данные.</p>
 <p>В одном конкретном случае приложение может запросить доступ к местоположению: iOS прикрепляет запрос разрешения на местоположение к некоторым сценариям камеры. Приложение не собирает, не хранит и не передаёт ваше местоположение. Вы можете спокойно выбрать «Не разрешать» — все функции продолжат работать.</p>
 <h2>5. Данные, собираемые сторонними сервисами</h2>
 <p>Бесплатная версия поддерживается рекламой и агрегированной статистикой использования. Эти сервисы управляются Google и являются единственными сторонами, получающими данные от приложения.</p>
@@ -933,6 +949,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Ваше хранилище не копируется к нам. Когда вы выбираете резервное копирование или передачу, данные направляются в место, которое вы настраиваете, а не к нам:</p>
 <p>Сервер WebDAV (например, NAS, самостоятельно размещённый сервер или облако с поддержкой WebDAV) — файлы отправляются на введённые вами адрес и учётную запись. Учётные данные хранятся в связке ключей iOS на вашем устройстве.</p>
 <p>Aliyun Drive — если вы подключаете свою учётную запись Aliyun Drive, выбранные файлы отправляются в неё.</p>
+<p>Резервная копия в iCloud Drive (встроена в SPV) — вы можете сохранить резервную копию сейфа в свой iCloud Drive, в приватном iCloud-контейнере приложения. Копия шифруется на устройстве алгоритмом AES-256-GCM ключом, производным от вашего пароля резервной копии (PBKDF2-HMAC-SHA256, 200 000 раундов). У нас нет ключа, и мы не можем её расшифровать.</p>
+
 <p>iCloud / резервная копия устройства — если на устройстве включена резервная копия iCloud и данные приложения включены в неё, Apple хранит зашифрованную копию под вашей учётной записью Apple. Вы можете исключить приложение из резервной копии iCloud в Настройках iOS → ваша учётная запись Apple → iCloud → Управление хранилищем.</p>
 <p>Локальная передача по Wi-Fi или FTP — пока страница передачи открыта, компьютер в той же сети может читать и записывать данные в приложение. Соединение ограничено вашей локальной сетью и прекращается при закрытии страницы.</p>
 <p>Каждое место назначения регулируется своей политикой конфиденциальности. Вы несёте ответственность за выбор доверенных мест.</p>
@@ -971,14 +989,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Эта политика написана, чтобы её читали, а не чтобы за ней прятаться. Если что-то непонятно, спрашивайте нас.</p>
 </div>
 <div class="doc" data-lang="pl" data-title="Polityka prywatności" hidden>
-<div class="meta-block"><div class="meta">Aplikacja: SPV – Prywatny sejf zdjęć (iOS)</div><div class="meta">Deweloper: niezależny deweloper indywidualny («my»)</div><div class="meta">Ostatnia aktualizacja: 12 grudnia 2026 r.</div><div class="meta">Data wejścia w życie: 12 grudnia 2026 r.</div></div><h1>Polityka prywatności</h1>
+<div class="meta-block"><div class="meta">Aplikacja: SPV – Prywatny sejf zdjęć (iOS)</div><div class="meta">Deweloper: niezależny deweloper indywidualny («my»)</div><div class="meta">Ostatnia aktualizacja: 25 grudnia 2026 r.</div><div class="meta">Data wejścia w życie: 25 grudnia 2026 r.</div></div><h1>Polityka prywatności</h1>
 <h2>1. W skrócie</h2>
 <p>Nie ma konta ani rejestracji. Nie prowadzimy serwera dla Twoich treści.</p>
 <p>Twoje zdjęcia, filmy, nagrania audio i pliki pozostają na Twoim urządzeniu. Nigdy ich nie otrzymujemy i nie możemy do nich uzyskać dostępu.</p>
 <p>Nie sprzedajemy Twoich danych osobowych.</p>
 <p>Aplikacja korzysta z Google Firebase Analytics (statystyka użytkowania) oraz Google AdMob (reklamy w wersji bezpłatnej). Usługi te mogą zbierać dane o urządzeniu i użytkowaniu, jak opisano w sekcji 5.</p>
 <p>Zakupy są obsługiwane przez Apple. Nigdy nie widzimy danych Twojej karty.</p>
-<p>Kopia zapasowa powstaje tylko wtedy, gdy ją rozpoczniesz, i trafia do usługi pamięci przez Ciebie kontrolowanej (patrz sekcja 7).</p>
+<p>Kopia zapasowa powstaje tylko wtedy, gdy sam ją uruchomisz – lub gdy uruchomi się opcjonalna automatyczna kopia zapasowa, którą włączysz (maksymalnie raz dziennie po zmianach) – i trafia do usługi pamięci przez Ciebie kontrolowanej (patrz sekcja 7).</p>
 <h2>2. Kim jesteśmy</h2>
 <p>SPV jest opracowywany i publikowany przez dewelopera indywidualnego, a nie firmę. Nie istnieje więc korporacyjny serwer, baza danych użytkowników ani zaplecze przechowujące zawartość sejfu.</p>
 <p>W sprawach pytań, próśb lub skarg dotyczących prywatności skontaktuj się z nami bezpośrednio. Staramy się odpowiadać w ciągu 7 dni.</p>
@@ -990,10 +1008,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Zdjęcia intruza robione automatycznie po wielokrotnych nieudanych próbach odblokowania.</p>
 <p>Twoje hasło, rodzaj blokady i ustawienia aplikacji (motyw, wybór ikony, kolejność sortowania).</p>
 <p>Lokalne dzienniki prób odblokowania, potrzebne do pokazania Ci historii włamań.</p>
-<p>Nie otrzymujemy niczego z powyższych. Zawartość sejfu nie jest przesyłana do nas, nie istnieje kopia zdalna i nie mamy sposobu jej odczytać, przywrócić ani odszyfrować. Jeśli usuniesz aplikację, te dane zostaną usunięte i nie będziemy mogli ich odzyskać.</p>
+<p>Nie otrzymujemy niczego z powyższych. Zawartość sejfu nie jest przesyłana do nas i nie mamy sposobu jej odczytać, przywrócić ani odszyfrować. Poza kopią zapasową, którą sam uruchomisz, lub automatyczną kopią zapasową, którą włączysz (sekcja 7), nie istnieje kopia zdalna. Jeśli usuniesz aplikację, dane zapisane na tym urządzeniu zostaną usunięte i nie będziemy mogli ich odzyskać.</p>
 <h2>4. Jakich uprawnień prosimy i dlaczego</h2>
 <p>iOS prosi o uprawnienie, gdy funkcja po raz pierwszy go potrzebuje. Możesz odmówić dowolnego z nich i nadal korzystać z pozostałej części aplikacji.</p>
-<p>UPRAWNIENIE DLACZEGO APLIKACJA GO PROSI CO SIĘ STANIE, JEŚLI ODMÓWISZ Biblioteka zdjęć Aby importować zdjęcia i filmy do sejfu oraz wybierać okładkę folderu i funkcje audio Nadal możesz korzystać z aparatu i funkcji audio Aparat Aby robić zdjęcia/filmy bezpośrednio do sejfu i przechwytywać intruza Aparat w aplikacji i przechwytywanie intruza są niedostępne Mikrofon Aby nagrywać notatki głosowe i audio w aplikacji Nagrywanie w aplikacji jest niedostępne Sieć lokalna Aby uruchomić tymczasową stronę przesyłania, pozwalającą komputerowi w tej samej sieci Wi-Fi wysyłać pliki Przesyłanie Wi-Fi jest niedostępne Face ID / Touch ID Aby odblokować sejf bez wpisywania hasła Nadal możesz odblokować hasłem Powiadomienia Aby pokazywać włączone przez Ciebie alerty o włamaniu Brak alertów o włamaniu Przejrzystość śledzenia Aby zapytać, czy aplikacja może używać Twojego identyfikatora reklamowego do spersonalizowanych reklam Nadal widzisz reklamy, ale niespersonalizowane Dopasowanie Face ID i Touch ID wykonuje iOS. Aplikacja otrzymuje tylko wynik tak/nie i nigdy nie widzi Twoich danych biometrycznych.</p>
+<p>UPRAWNIENIE DLACZEGO APLIKACJA GO PROSI CO SIĘ STANIE, JEŚLI ODMÓWISZ Biblioteka zdjęć Aby importować zdjęcia i filmy do sejfu oraz wybierać okładkę folderu i funkcje audio Nadal możesz korzystać z aparatu i funkcji audio Aparat Aby robić zdjęcia/filmy bezpośrednio do sejfu i przechwytywać intruza Aparat w aplikacji i przechwytywanie intruza są niedostępne Mikrofon Aby nagrywać notatki głosowe i audio w aplikacji Nagrywanie w aplikacji jest niedostępne Sieć lokalna Aby uruchomić tymczasową stronę przesyłania, pozwalającą komputerowi w tej samej sieci Wi-Fi wysyłać pliki Przesyłanie Wi-Fi jest niedostępne Face ID / Touch ID Aby odblokować sejf bez wpisywania hasła Nadal możesz odblokować hasłem Przejrzystość śledzenia Aby zapytać, czy aplikacja może używać Twojego identyfikatora reklamowego do spersonalizowanych reklam Nadal widzisz reklamy, ale niespersonalizowane Dopasowanie Face ID i Touch ID wykonuje iOS. Aplikacja otrzymuje tylko wynik tak/nie i nigdy nie widzi Twoich danych biometrycznych.</p>
 <p>W jednym konkretnym przypadku aplikacja może poprosić o dostęp do lokalizacji: iOS dołącza prośbę o uprawnienie do lokalizacji do niektórych procesów aparatu. Aplikacja nie zbiera, nie przechowuje ani nie przesyła Twojej lokalizacji. Możesz bezpiecznie wybrać «Nie zezwalaj» — wszystkie funkcje nadal działają.</p>
 <h2>5. Dane zbierane przez usługi trzecie</h2>
 <p>Wersja bezpłatna jest finansowana przez reklamy i zagregowane statystyki użytkowania. Usługi te są prowadzone przez Google i są jedynymi podmiotami otrzymującymi dane z aplikacji.</p>
@@ -1019,6 +1037,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Twój sejf nie jest kopiowany do nas. Gdy wybierzesz kopię zapasową lub przesyłanie, dane trafiają do miejsca docelowego, które konfigurujesz, a nie do nas:</p>
 <p>Serwer WebDAV (np. NAS, serwer hostowany samodzielnie lub dysk w chmurze oferujący WebDAV) — pliki są wysyłane na wprowadzony przez Ciebie adres i konto. Dane uwierzytelniające są przechowywane w pęku kluczy iOS na Twoim urządzeniu.</p>
 <p>Aliyun Drive — jeśli podłączysz własne konto Aliyun Drive, wybrane pliki są wysyłane na to konto.</p>
+<p>Kopia zapasowa w iCloud Drive (wbudowana w SPV) – możesz wykonać kopię zapasową sejfu na własnym iCloud Drive, w prywatnym kontenerze iCloud aplikacji. Kopia jest szyfrowana na urządzeniu algorytmem AES-256-GCM kluczem wyprowadzonym z hasła do kopii zapasowej (PBKDF2-HMAC-SHA256, 200 000 rund). Nie posiadamy klucza i nie możemy jej odszyfrować.</p>
+
 <p>iCloud / kopia zapasowa urządzenia — jeśli na urządzeniu włączona jest kopia iCloud i dane aplikacji są w niej uwzględnione, Apple przechowuje zaszyfrowaną kopię pod Twoim kontem Apple. Możesz wykluczyć aplikację z kopii iCloud w Ustawieniach iOS → Twoje konto Apple → iCloud → Zarządzaj pamięcią.</p>
 <p>Lokalne przesyłanie Wi-Fi lub FTP — gdy strona przesyłania jest otwarta, komputer w tej samej sieci może czytać i zapisywać w aplikacji. Połączenie jest ograniczone do Twojej sieci lokalnej i kończy się po zamknięciu strony.</p>
 <p>Każde miejsce docelowe podlega własnej polityce prywatności. To Ty odpowiadasz za wybór zaufanych miejsc.</p>
@@ -1057,14 +1077,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Niniejsza polityka jest napisana, by ją czytano, a nie by się za nią chować. Jeśli coś jest niejasne, zapytaj nas.</p>
 </div>
 <div class="doc" data-lang="nl" data-title="Privacybeleid" hidden>
-<div class="meta-block"><div class="meta">App: SPV – Privé Fotokluis (iOS)</div><div class="meta">Ontwikkelaar: een onafhankelijke individuele ontwikkelaar (&quot;wij&quot;, &quot;ons&quot;, &quot;onze&quot;)</div><div class="meta">Laatst bijgewerkt: 12 december 2026</div><div class="meta">Ingangsdatum: 12 december 2026</div></div><h1>Privacybeleid</h1>
+<div class="meta-block"><div class="meta">App: SPV – Privé Fotokluis (iOS)</div><div class="meta">Ontwikkelaar: een onafhankelijke individuele ontwikkelaar (&quot;wij&quot;, &quot;ons&quot;, &quot;onze&quot;)</div><div class="meta">Laatst bijgewerkt: 25 december 2026</div><div class="meta">Ingangsdatum: 25 december 2026</div></div><h1>Privacybeleid</h1>
 <h2>1. In het kort</h2>
 <p>Er is geen account en geen registratie. Wij exploiteren geen server voor uw inhoud.</p>
 <p>Uw foto&#x27;s, video&#x27;s, audio-opnamen en bestanden blijven op uw apparaat. Wij ontvangen ze nooit en kunnen er niet bij.</p>
 <p>Wij verkopen uw persoonsgegevens niet.</p>
 <p>De app gebruikt Google Firebase Analytics (gebruiksstatistieken) en Google AdMob (advertenties in de gratis versie). Deze diensten kunnen apparaat- en gebruikersgegevens verzamelen zoals beschreven in sectie 5.</p>
 <p>Aankopen worden door Apple verwerkt. Wij zien nooit uw kaartgegevens.</p>
-<p>Back-ups vinden alleen plaats wanneer u ze start, naar een opslagdienst die u beheert (sectie 7).</p>
+<p>Back-ups vinden alleen plaats wanneer u ze start – of wanneer de optionele automatische back-up die u inschakelt draait (hoogstens één keer per dag na wijzigingen) – naar een opslagdienst die u beheert (sectie 7).</p>
 <h2>2. Wie wij zijn</h2>
 <p>SPV is ontwikkeld en uitgegeven door een individuele ontwikkelaar, niet door een onderneming. Er is daarom geen bedrijfsserver, geen gebruikersdatabase en geen backend die de inhoud van de kluis opslaat.</p>
 <p>Voor elke privacyvraag, -aanvraag of -klacht kunt u rechtstreeks contact met ons opnemen. Wij streven ernaar binnen 7 dagen te reageren.</p>
@@ -1076,10 +1096,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Inbraakfoto&#x27;s die automatisch worden gemaakt na herhaalde mislukte ontgrendelingspogingen.</p>
 <p>Uw toegangscode, vergrendelingstype en app-instellingen (thema, pictogramkeuze, sorteervolgorde).</p>
 <p>Lokale logboeken over ontgrendelingspogingen, nodig om u de inbraakgeschiedenis te tonen.</p>
-<p>Wij ontvangen niets van het bovenstaande. Er vindt geen verzending van kluisinhoud naar ons plaats, er bestaat geen externe kopie en wij hebben geen enkele manier om deze te lezen, te herstellen of te ontsleutelen. Als u de app verwijdert, worden deze gegevens ermee verwijderd en kunnen wij ze niet herstellen.</p>
+<p>Wij ontvangen niets van het bovenstaande. Er vindt geen verzending van kluisinhoud naar ons plaats en wij hebben geen enkele manier om deze te lezen, te herstellen of te ontsleutelen. Afgezien van een back-up die u zelf start of de automatische back-up die u inschakelt (sectie 7), bestaat er geen externe kopie. Als u de app verwijdert, worden de op dit toestel opgeslagen gegevens ermee verwijderd en kunnen wij ze niet herstellen.</p>
 <h2>4. De toestemmingen die wij vragen en waarom</h2>
 <p>iOS vraagt om toestemming wanneer een functie die voor het eerst nodig heeft. U kunt elk van die verzoeken weigeren en toch de rest van de app gebruiken.</p>
-<p>TOESTEMMING WAAROM DE APP DIT VRAAGT WAT ER GEBEURT ALS U WEIGERT Fotobibliotheek Om foto&#x27;s en video&#x27;s naar uw kluis te importeren en een mapomslag en audiofuncties te kiezen U kunt de camera en de audiofuncties nog steeds gebruiken Camera Om foto&#x27;s/video&#x27;s rechtstreeks in de kluis te maken en inbraakfoto&#x27;s vast te leggen De camera in de app en de vastlegging van inbraakfoto&#x27;s zijn niet beschikbaar Microfoon Om spraakmemo&#x27;s en audio in de app op te nemen Opnemen in de app is niet beschikbaar Lokaal netwerk Om een tijdelijke overdrachtspagina te gebruiken zodat een computer in hetzelfde netwerk bestanden naar de app kan sturen Wi-Fi-overdracht is niet beschikbaar Face ID / Touch ID Om de kluis te ontgrendelen zonder uw toegangscode in te voeren U kunt nog steeds met de toegangscode ontgrendelen Meldingen Om de door u ingeschakelde inbraakmeldingen te tonen Geen inbraakmeldingen Transparantie van app-tracking Om te vragen of de app uw advertentie-identificatie mag gebruiken voor gepersonaliseerde advertenties U ziet nog steeds advertenties, maar niet-gepersonaliseerd De vergelijking van Face ID en Touch ID wordt door iOS uitgevoerd. De app ontvangt alleen een ja/nee-resultaat en ziet nooit uw biometrische gegevens.</p>
+<p>TOESTEMMING WAAROM DE APP DIT VRAAGT WAT ER GEBEURT ALS U WEIGERT Fotobibliotheek Om foto&#x27;s en video&#x27;s naar uw kluis te importeren en een mapomslag en audiofuncties te kiezen U kunt de camera en de audiofuncties nog steeds gebruiken Camera Om foto&#x27;s/video&#x27;s rechtstreeks in de kluis te maken en inbraakfoto&#x27;s vast te leggen De camera in de app en de vastlegging van inbraakfoto&#x27;s zijn niet beschikbaar Microfoon Om spraakmemo&#x27;s en audio in de app op te nemen Opnemen in de app is niet beschikbaar Lokaal netwerk Om een tijdelijke overdrachtspagina te gebruiken zodat een computer in hetzelfde netwerk bestanden naar de app kan sturen Wi-Fi-overdracht is niet beschikbaar Face ID / Touch ID Om de kluis te ontgrendelen zonder uw toegangscode in te voeren U kunt nog steeds met de toegangscode ontgrendelen Transparantie van app-tracking Om te vragen of de app uw advertentie-identificatie mag gebruiken voor gepersonaliseerde advertenties U ziet nog steeds advertenties, maar niet-gepersonaliseerd De vergelijking van Face ID en Touch ID wordt door iOS uitgevoerd. De app ontvangt alleen een ja/nee-resultaat en ziet nooit uw biometrische gegevens.</p>
 <p>In één specifiek geval kan de app om locatietoegang vragen: iOS koppelt een verzoek om locatietoegang aan sommige cameraprocessen. De app verzamelt, slaat of verzendt uw locatie niet. U kunt veilig &#x27;Niet toestaan&#x27; kiezen en elke functie blijft werken.</p>
 <h2>5. Gegevens verzameld door diensten van derden</h2>
 <p>De gratis versie wordt gefinancierd door advertenties en geaggregeerde gebruiksstatistieken. Deze diensten worden door Google geëxploiteerd en zijn de enige partijen die gegevens van de app ontvangen.</p>
@@ -1105,6 +1125,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Er wordt geen back-up van uw kluis naar ons gemaakt. Wanneer u kiest voor een back-up of overdracht, gaan de gegevens naar een bestemming die u instelt, niet naar ons:</p>
 <p>WebDAV-server (bijvoorbeeld een NAS, een zelf gehoste server of een cloudschijf die WebDAV biedt) — de bestanden worden naar het ingevulde adres en account verzonden. De inloggegevens worden in de iOS Keychain op uw apparaat opgeslagen.</p>
 <p>Aliyun Drive — als u uw eigen Aliyun Drive-account koppelt, worden de geselecteerde bestanden naar dat account verzonden.</p>
+<p>iCloud Drive-back-up (ingebouwd in SPV) – u kunt uw kluis back-uppen naar uw eigen iCloud Drive, in de privé-iCloudcontainer van de app. De back-up wordt op uw toestel versleuteld met AES-256-GCM met een sleutel die is afgeleid van uw back-upwachtwoord (PBKDF2-HMAC-SHA256, 200.000 rondes). Wij bezitten de sleutel niet en kunnen de back-up niet ontsleutelen.</p>
+
 <p>iCloud / back-up van het apparaat — als iCloud-back-up op uw apparaat is ingeschakeld en de gegevens van de app zijn opgenomen, slaat Apple een versleutelde kopie op onder uw Apple-account. U kunt de app uitsluiten van iCloud-back-up in iOS-instellingen → uw Apple-account → iCloud → Opslag van account beheren.</p>
 <p>Lokale Wi-Fi- of FTP-overdracht — zolang de overdrachtspagina openstaat, kan een computer in hetzelfde netwerk de app lezen en beschrijven. De verbinding is beperkt tot uw lokale netwerk en stopt wanneer u de pagina sluit.</p>
 <p>Elke bestemming wordt door zijn eigen privacybeleid beheerst. Het is uw verantwoordelijkheid om bestemmingen te kiezen die u vertrouwt.</p>
@@ -1143,14 +1165,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Dit beleid is geschreven om gelezen te worden, niet om zich erachter te verschuilen. Als iets hier onduidelijk is, vraag het ons.</p>
 </div>
 <div class="doc" data-lang="sv" data-title="Integritetspolicy" hidden>
-<div class="meta-block"><div class="meta">App: SPV – Privat fotovalv (iOS)</div><div class="meta">Utvecklare: en oberoende enskild utvecklare (”vi”, ”oss”, ”vår”)</div><div class="meta">Senast uppdaterad: 12 december 2026</div><div class="meta">Ikraftträdandedatum: 12 december 2026</div></div><h1>Integritetspolicy</h1>
+<div class="meta-block"><div class="meta">App: SPV – Privat fotovalv (iOS)</div><div class="meta">Utvecklare: en oberoende enskild utvecklare (”vi”, ”oss”, ”vår”)</div><div class="meta">Senast uppdaterad: 25 december 2026</div><div class="meta">Ikraftträdandedatum: 25 december 2026</div></div><h1>Integritetspolicy</h1>
 <h2>1. Den korta versionen</h2>
 <p>Det finns inget konto och ingen registrering. Vi driver ingen server för ditt innehåll.</p>
 <p>Dina foton, videor, ljudinspelningar och filer stannar på din enhet. Vi tar aldrig emot dem och kan inte komma åt dem.</p>
 <p>Vi säljer inte dina personuppgifter.</p>
 <p>Appen använder Google Firebase Analytics (användningsstatistik) och Google AdMob (reklam i den kostnadsfria versionen). Dessa tjänster kan samla in data om enheten och användningen enligt beskrivningen i avsnitt 5.</p>
 <p>Köp behandlas av Apple. Vi ser aldrig dina kortuppgifter.</p>
-<p>Säkerhetskopiering sker endast när du startar den, till en lagringstjänst som du kontrollerar (avsnitt 7).</p>
+<p>Säkerhetskopior sker endast när du startar dem – eller när den valfria automatiska säkerhetskopiering du aktiverar körs (högst en gång per dag efter ändringar) – till en lagringstjänst som du kontrollerar (avsnitt 7).</p>
 <h2>2. Vilka vi är</h2>
 <p>SPV utvecklas och publiceras av en enskild utvecklare, inte av ett företag. Därför finns ingen företagsserver, ingen användardatabas och ingen serverdel som lagrar innehållet i valvet.</p>
 <p>För frågor, förfrågningar eller klagomål om integritet, kontakta oss direkt. Vi strävar efter att svara inom 7 dagar.</p>
@@ -1162,10 +1184,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Intrångsbilder som tas automatiskt efter upprepade misslyckade upplåsningsförsök.</p>
 <p>Din lösenkod, låstyp och appinställningar (tema, ikonval, sorteringsordning).</p>
 <p>Lokala loggar om upplåsningsförsök, som behövs för att visa dig historiken över intrångsförsök.</p>
-<p>Vi tar inte emot något av ovanstående. Inget innehåll från valvet laddas upp till oss, det finns ingen fjärrkopia och vi har inget sätt att läsa, återställa eller dekryptera det. Om du raderar appen raderas även dessa data, och vi kan inte återställa dem.</p>
+<p>Vi tar inte emot något av ovanstående. Inget innehåll från valvet laddas upp till oss och vi har inget sätt att läsa, återställa eller dekryptera det. Förutom en säkerhetskopia som du själv startar eller den automatiska säkerhetskopiering du aktiverar (avsnitt 7) finns ingen fjärrkopia. Om du raderar appen raderas data som sparats på den här enheten, och vi kan inte återställa dem.</p>
 <h2>4. Behörigheter vi begär och varför</h2>
 <p>iOS ber om behörighet första gången en funktion behöver den. Du kan neka vilken som helst av dem och fortfarande använda resten av appen.</p>
-<p>BEHÖRIGHET VARFÖR APPEN BER OM DEN VAD SOM HÄNDER OM DU NEKAR Bildbibliotek För att importera foton och videor till ditt valv och låta dig välja en mappomslagsbild och ljudfunktioner Du kan fortfarande använda kameran och ljudfunktionerna Kamera För att ta foton/videor direkt in i valvet och fånga intrångsbilder Kameran i appen och inspelning av intrångsbilder är inte tillgängliga Mikrofon För att spela in röstmemon och ljud inne i appen Inspelning i appen är inte tillgänglig Lokalt nätverk För att köra en tillfällig överföringssida så att en dator på samma Wi-Fi kan skicka filer till appen Wi-Fi-överföring är inte tillgänglig Face ID / Touch ID För att låsa upp valvet utan att skriva din lösenkod Du kan fortfarande låsa upp med lösenkoden Aviseringar För att visa de intrångsvarningar du aktiverat Inga intrångsvarningar App-spårningstransparens För att fråga om appen får använda din reklamidentifierare för personanpassad reklam Du ser fortfarande reklam, men icke-personanpassad Matchning med Face ID och Touch ID utförs av iOS. Appen får bara ett ja/nej-svar och ser aldrig dina biometriska data.</p>
+<p>BEHÖRIGHET VARFÖR APPEN BER OM DEN VAD SOM HÄNDER OM DU NEKAR Bildbibliotek För att importera foton och videor till ditt valv och låta dig välja en mappomslagsbild och ljudfunktioner Du kan fortfarande använda kameran och ljudfunktionerna Kamera För att ta foton/videor direkt in i valvet och fånga intrångsbilder Kameran i appen och inspelning av intrångsbilder är inte tillgängliga Mikrofon För att spela in röstmemon och ljud inne i appen Inspelning i appen är inte tillgänglig Lokalt nätverk För att köra en tillfällig överföringssida så att en dator på samma Wi-Fi kan skicka filer till appen Wi-Fi-överföring är inte tillgänglig Face ID / Touch ID För att låsa upp valvet utan att skriva din lösenkod Du kan fortfarande låsa upp med lösenkoden App-spårningstransparens För att fråga om appen får använda din reklamidentifierare för personanpassad reklam Du ser fortfarande reklam, men icke-personanpassad Matchning med Face ID och Touch ID utförs av iOS. Appen får bara ett ja/nej-svar och ser aldrig dina biometriska data.</p>
 <p>Appen kan begära åtkomst till platsen i ett särskilt fall: iOS kopplar en begäran om platsbehörighet till vissa kameraflöden. Appen samlar inte in, lagrar eller överför din plats. Du kan tryggt välja ”Tillåt inte”, och alla funktioner fortsätter att fungera.</p>
 <h2>5. Data som samlas in av tredjepartstjänster</h2>
 <p>Den kostnadsfria versionen finansieras genom reklam och aggregerad användningsstatistik. Dessa tjänster drivs av Google och är de enda som tar emot data från appen.</p>
@@ -1191,6 +1213,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Ditt valv säkerhetskopieras inte till oss. När du väljer att göra en säkerhetskopia eller överföring går data till en destination som du konfigurerar, inte till oss:</p>
 <p>WebDAV-server (till exempel en NAS, en server du huserar själv eller en molnlagring som erbjuder WebDAV) — filerna skickas till den adress och det konto du angav. Inloggningsuppgifterna lagras i iOS Keychain på din enhet.</p>
 <p>Aliyun Drive — om du ansluter ditt eget Aliyun Drive-konto skickas de filer du väljer till det kontot.</p>
+<p>Säkerhetskopia till iCloud Drive (inbyggd i SPV) – du kan säkerhetskopiera valvet till din egen iCloud Drive, i appens privata iCloud-container. Säkerhetskopian krypteras på din enhet med AES-256-GCM med en nyckel som härleds från ditt säkerhetskopielösenord (PBKDF2-HMAC-SHA256, 200 000 varv). Vi har inte nyckeln och kan inte dekryptera den.</p>
+
 <p>iCloud / säkerhetskopia av enheten — om iCloud-säkerhetskopiering är aktiverad på din enhet och appens data ingår, lagrar Apple en krypterad kopia under ditt Apple-konto. Du kan undanta appen från iCloud-säkerhetskopiering i iOS-inställningar → ditt Apple-konto → iCloud → Hantera lagringsutrymme.</p>
 <p>Lokal Wi-Fi- eller FTP-överföring — medan överföringssidan är öppen kan en dator i samma nätverk läsa från och skriva till appen. Anslutningen är begränsad till ditt lokala nätverk och avslutas när du stänger sidan.</p>
 <p>Varje destination styrs av sin egen integritetspolicy. Det är ditt ansvar att välja destinationer du litar på.</p>
@@ -1229,14 +1253,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Denna policy är skriven för att läsas, inte för att gömma sig bakom. Om något här är oklart, fråga oss.</p>
 </div>
 <div class="doc" data-lang="da" data-title="Databeskyttelsespolitik" hidden>
-<div class="meta-block"><div class="meta">App: SPV – Private Photo Vault (iOS)</div><div class="meta">Udvikler: en uafhængig privatudvikler (»vi«, »os«, »vores«)</div><div class="meta">Sidst opdateret: 12. december 2026</div><div class="meta">Ikrafttrædelsesdato: 12. december 2026</div></div><h1>Databeskyttelsespolitik</h1>
+<div class="meta-block"><div class="meta">App: SPV – Private Photo Vault (iOS)</div><div class="meta">Udvikler: en uafhængig privatudvikler (»vi«, »os«, »vores«)</div><div class="meta">Sidst opdateret: 25. december 2026</div><div class="meta">Ikrafttrædelsesdato: 25. december 2026</div></div><h1>Databeskyttelsespolitik</h1>
 <h2>1. Den korte version</h2>
 <p>Der er ingen konto og ingen tilmelding. Vi driver ingen server til dit indhold.</p>
 <p>Dine fotos, videoer, lydoptagelser og filer forbliver på din enhed. Vi modtager dem aldrig og kan ikke få adgang til dem.</p>
 <p>Vi sælger ikke dine personlige oplysninger.</p>
 <p>Appen bruger Google Firebase Analytics (brugsstatistik) og Google AdMob (reklamer i gratisversionen). Disse tjenester kan indsamle data om enheden og brugen som beskrevet i afsnit 5.</p>
 <p>Køb behandles af Apple. Vi ser aldrig dine kortdetaljer.</p>
-<p>Sikkerhedskopier oprettes kun, når du selv starter dem, til en lagringsservice, du kontrollerer (afsnit 7).</p>
+<p>Backups sker kun, når du selv starter dem – eller når den valgfrie automatiske sikkerhedskopiering, du aktiverer, kører (højst én gang dagligt efter ændringer) – til en lagringstjeneste, du kontrollerer (afsnit 7).</p>
 <h2>2. Hvem vi er</h2>
 <p>SPV er udviklet og udgivet af en privatudvikler, ikke en virksomhed. Derfor findes der ingen virksomhedsserver, ingen brugerdatabase og ingen bagvedliggende tjeneste, der lagrer indholdet i boksen.</p>
 <p>For enhver henvendelse, anmodning eller klage om databeskyttelse kan du kontakte os direkte. Vi bestræber os på at svare inden for 7 dage.</p>
@@ -1248,10 +1272,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Indbrudsfotos, der tages automatisk efter gentagne mislykkede oplåsningsforsøg.</p>
 <p>Din adgangskode, låsetype og appindstillinger (tema, ikonvalg, sorteringsrækkefølge).</p>
 <p>Lokale logfiler om oplåsningsforsøg, som er nødvendige for at vise dig historikken over indbrud.</p>
-<p>Vi modtager ingen af ovenstående oplysninger. Der sker ingen opload af boksens indhold til os, ingen fjernkopi, og vi har ingen mulighed for at læse, gendanne eller dekryptere det. Hvis du sletter appen, slettes disse data sammen med den, og vi kan ikke gendanne dem.</p>
+<p>Vi modtager ingen af ovenstående oplysninger. Der sker ingen opload af boksens indhold til os, og vi har ingen mulighed for at læse, gendanne eller dekryptere det. Bortset fra en sikkerhedskopi, du selv starter, eller den automatiske sikkerhedskopiering, du aktiverer (afsnit 7), findes der ingen fjernkopi. Hvis du sletter appen, slettes data på denne enhed sammen med den, og vi kan ikke gendanne dem.</p>
 <h2>4. De tilladelser, vi anmoder om, og hvorfor</h2>
 <p>iOS spørger om tilladelse første gang, en funktion har brug for den. Du kan afvise enhver af dem og stadig bruge resten af appen.</p>
-<p>TILLADELSE HVORFOR APPEN SPØRGER HVAD DER SKER, HVIS DU AFVISER Fotobibliotek For at importere fotos og videoer til din boks og lade dig vælge et mappeomslag og lydfunktioner Du kan stadig bruge kameraet og lydfunktionerne Kamera For at tage fotos/videoer direkte i boksen og optage indbrudsfotos Kameraet i appen og indbrudsoptagelse er ikke tilgængelige Mikrofon For at optage talenotater og lyd i appen Optagelse i appen er ikke tilgængelig Lokalt netværk For at køre en midlertidig overførelsesside, så en computer på det samme Wi-Fi kan sende filer til appen Wi-Fi-overførsel er ikke tilgængelig Face ID / Touch ID For at låse boksen op uden at taste din adgangskode Du kan stadig låse op med adgangskoden Notifikationer For at vise de indbrudsalarmer, du har aktiveret Ingen indbrudsalarmer App-sporingsgennemsigtighed For at spørge, om appen må bruge din reklameidentifikator til personlig tilpassede reklamer Du ser stadig reklamer, men ikke personlig tilpassede Face ID- og Touch ID-match udføres af iOS. Appen modtager kun et ja/nej-resultat og ser aldrig dine biometriske data.</p>
+<p>TILLADELSE HVORFOR APPEN SPØRGER HVAD DER SKER, HVIS DU AFVISER Fotobibliotek For at importere fotos og videoer til din boks og lade dig vælge et mappeomslag og lydfunktioner Du kan stadig bruge kameraet og lydfunktionerne Kamera For at tage fotos/videoer direkte i boksen og optage indbrudsfotos Kameraet i appen og indbrudsoptagelse er ikke tilgængelige Mikrofon For at optage talenotater og lyd i appen Optagelse i appen er ikke tilgængelig Lokalt netværk For at køre en midlertidig overførelsesside, så en computer på det samme Wi-Fi kan sende filer til appen Wi-Fi-overførsel er ikke tilgængelig Face ID / Touch ID For at låse boksen op uden at taste din adgangskode Du kan stadig låse op med adgangskoden App-sporingsgennemsigtighed For at spørge, om appen må bruge din reklameidentifikator til personlig tilpassede reklamer Du ser stadig reklamer, men ikke personlig tilpassede Face ID- og Touch ID-match udføres af iOS. Appen modtager kun et ja/nej-resultat og ser aldrig dine biometriske data.</p>
 <p>Appen kan anmode om adgang til placering i ét bestemt tilfælde: iOS knytter en anmodning om placeringsadgang til visse kameraforløb. Appen indsamler, lagrer eller sender ikke din placering. Du kan trygt vælge »Tillad ikke«, og alle funktioner fortsætter med at virke.</p>
 <h2>5. Data, der indsamles af tredjepartstjenester</h2>
 <p>Gratisversionen understøttes af reklamer og samlede brugsstatistikker. Disse tjenester drives af Google og er de eneste, der modtager data fra appen.</p>
@@ -1277,6 +1301,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Der oprettes ikke sikkerhedskopi af din boks hos os. Når du vælger at oprette en sikkerhedskopi eller overføre data, sendes de til et mål, du konfigurerer, ikke til os:</p>
 <p>WebDAV-server (for eksempel en NAS, en selvhostet server eller et skydrev, der understøtter WebDAV) — filerne sendes til den adresse og konto, du har angivet. Legitimationsoplysningerne gemmes i iOS Keychain på din enhed.</p>
 <p>Aliyun Drive — hvis du forbinder din egen Aliyun Drive-konto, sendes de valgte filer til den konto.</p>
+<p>iCloud Drive-sikkerhedskopi (indbygget i SPV) – du kan sikkerhedskopiere din boks til din egen iCloud Drive i appens private iCloud-container. Sikkerhedskopien krypteres på din enhed med AES-256-GCM med en nøgle udledt af din backup-adgangskode (PBKDF2-HMAC-SHA256, 200.000 runder). Vi har ikke nøglen og kan ikke dekryptere den.</p>
+
 <p>iCloud / enhedssikkerhedskopi — hvis iCloud Backup er aktiveret på din enhed, og appens data er inkluderet, gemmer Apple en krypteret kopi under din Apple-konto. Du kan udelukke appen fra iCloud Backup i iOS-indstillinger → din Apple-konto → iCloud → Administrer lagerplads.</p>
 <p>Lokal Wi-Fi- eller FTP-overførsel — mens overførelsessiden er åben, kan en computer på det samme netværk læse fra og skrive til appen. Forbindelsen er begrænset til dit lokale netværk og afbrydes, når du lukker siden.</p>
 <p>Hvert mål er omfattet af sin egen databeskyttelsespolitik. Det er dit ansvar at vælge mål, du stoler på.</p>
@@ -1315,14 +1341,14 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Denne politik er skrevet for at blive læst, ikke for at gemme sig bag. Hvis noget her er uklart, spørg os.</p>
 </div>
 <div class="doc" data-lang="fi" data-title="Tietosuojakäytäntö" hidden>
-<div class="meta-block"><div class="meta">Sovellus: SPV – Yksityinen valokuvakassakaappi (iOS)</div><div class="meta">Kehittäjä: itsenäinen yksityinen kehittäjä (“me”, “meitä”, “meidän”)</div><div class="meta">Päivitetty viimeksi: 12. joulukuuta 2026</div><div class="meta">Voimaantulopäivä: 12. joulukuuta 2026</div></div><h1>Tietosuojakäytäntö</h1>
+<div class="meta-block"><div class="meta">Sovellus: SPV – Yksityinen valokuvakassakaappi (iOS)</div><div class="meta">Kehittäjä: itsenäinen yksityinen kehittäjä (“me”, “meitä”, “meidän”)</div><div class="meta">Päivitetty viimeksi: 25. joulukuuta 2026</div><div class="meta">Voimaantulopäivä: 25. joulukuuta 2026</div></div><h1>Tietosuojakäytäntö</h1>
 <h2>1. Lyhyesti</h2>
 <p>Tiliä ei ole eikä rekisteröitymistä tarvita. Emme ylläpidä palvelinta sisältösi varten.</p>
 <p>Valokuvasi, videosi, äänitallenteesi ja tiedostosi pysyvät laitteellasi. Emme koskaan saa niitä emmekä voi käyttää niitä.</p>
 <p>Emme myy henkilötietojasi.</p>
 <p>Sovellus käyttää Google Firebase Analyticsia (käyttötilastot) ja Google AdMobia (mainoksia ilmaisversiossa). Nämä palvelut voivat kerätä laitetta ja käyttöä koskevia tietoja kohdan 5 mukaisesti.</p>
 <p>Apple käsittelee ostot. Emme koskaan näe korttisi tietoja.</p>
-<p>Varmuuskopiot tehdään vain sinun aloittaessasi ne, tallennuspalveluun, jota sinä hallitset (kohta 7).</p>
+<p>Varmuuskopiot tehdään vain, kun käynnistät ne itse – tai kun valinnainen automaattinen varmuuskopiointi, jonka otat käyttöön, käynnistyy (enintään kerran päivässä muutosten jälkeen) – tallennuspaikkaan, jota sinä hallitset (kohta 7).</p>
 <h2>2. Ketä olemme</h2>
 <p>SPV:n on kehittänyt ja julkaissut yksityishenkilö, ei yritys. Siksi meillä ei ole yrityspalvelinta, käyttäjätietokantaa eikä taustajärjestelmää, joka tallentaisi kassakaapin sisältöä.</p>
 <p>Kaikissa tietosuojaan liittyvissä kysymyksissä, pyynnöissä ja valituksissa voit ottaa meihin suoraan yhteyttä. Pyrimme vastaamaan 7 päivän kuluessa.</p>
@@ -1334,10 +1360,10 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Murtokuvat, jotka otetaan automaattisesti useiden epäonnistuneiden avausyritysten jälkeen.</p>
 <p>Salasanasi, lukitustyyppisi ja sovelluksen asetukset (teema, kuvakkeen valinta, lajittelujärjestys).</p>
 <p>Paikalliset lokit avausyrityksistä, joita tarvitaan murtohistorian näyttämiseen sinulle.</p>
-<p>Emme saa mitään edellä mainituista. Kassakaapin sisältöä ei ladata meille, siitä ei ole etäkopiota, eikä meillä ole mitään tapaa lukea, palauttaa tai purkaa sen salausta. Jos poistat sovelluksen, nämä tiedot poistuvat sen mukana, emmekä me voi palauttaa niitä.</p>
+<p>Emme saa mitään edellä mainituista. Kassakaapin sisältöä ei ladata meille, eikä meillä ole mitään tapaa lukea, palauttaa tai purkaa sen salausta. Lukuun ottamatta itse käynnistämääsi varmuuskopiota tai käyttöön ottamaasi automaattista varmuuskopiointia (kohta 7) etäkopiota ei ole. Jos poistat sovelluksen, tälle laitteelle tallennetut tiedot poistuvat sen mukana, emmekä me voi palauttaa niitä.</p>
 <h2>4. Pyytämämme luvat ja niiden syyt</h2>
 <p>iOS pyytää lupaa ensimmäisen kerran, kun jokin ominaisuus sitä tarvitsee. Voit kieltäytyä mistä tahansa niistä ja silti käyttää sovelluksen muuta osaa.</p>
-<p>LUPA MIKSI SOVELLUS PYYTÄÄ SITÄ MITÄ TAPAHTUU, JOS KIELTÄYDYT Valokuvakirjasto Tuodaksesi valokuvia ja videoita kassakaappiisi ja valitaksesi kansion kannen sekä käyttääksesi audio-ominaisuuksia Voit edelleen käyttää kameraa ja audio-ominaisuuksia Kamera Ottaaksesi valokuvia/videoita suoraan kassakaappiin ja tallentaaksesi murtokuvia Sovelluksen sisäinen kamera ja murtokuvien tallennus eivät ole käytettävissä Mikrofoni Äänimuistiinpanojen ja äänen tallentamiseen sovelluksen sisällä Sovelluksen sisäinen tallennus ei ole käytettävissä Paikallinen verkko Väliaikaisen siirtosivun käyttämiseen, jotta saman Wi-Fi-verkon tietokone voi lähettää tiedostoja sovellukseen Wi-Fi-siirto ei ole käytettävissä Face ID / Touch ID Kassakaapin avaamiseen ilman salasanan kirjoittamista Voit edelleen avata salasanalla Ilmoitukset Ottamiesi murtohälytysten näyttämiseen Ei murtohälytyksiä Sovelluksen seurannan läpinäkyvyys Kysyäksesi, saako sovellus käyttää mainostunnistettasi personoituihin mainoksiin Näet edelleen mainoksia, mutta ei-personoituja Face ID- ja Touch ID -tunnistuksen suorittaa iOS. Sovellus saa vain kyllä/ei-tuloksen eikä koskaan näe biometrisiä tietojasi.</p>
+<p>LUPA MIKSI SOVELLUS PYYTÄÄ SITÄ MITÄ TAPAHTUU, JOS KIELTÄYDYT Valokuvakirjasto Tuodaksesi valokuvia ja videoita kassakaappiisi ja valitaksesi kansion kannen sekä käyttääksesi audio-ominaisuuksia Voit edelleen käyttää kameraa ja audio-ominaisuuksia Kamera Ottaaksesi valokuvia/videoita suoraan kassakaappiin ja tallentaaksesi murtokuvia Sovelluksen sisäinen kamera ja murtokuvien tallennus eivät ole käytettävissä Mikrofoni Äänimuistiinpanojen ja äänen tallentamiseen sovelluksen sisällä Sovelluksen sisäinen tallennus ei ole käytettävissä Paikallinen verkko Väliaikaisen siirtosivun käyttämiseen, jotta saman Wi-Fi-verkon tietokone voi lähettää tiedostoja sovellukseen Wi-Fi-siirto ei ole käytettävissä Face ID / Touch ID Kassakaapin avaamiseen ilman salasanan kirjoittamista Voit edelleen avata salasanalla Sovelluksen seurannan läpinäkyvyys Kysyäksesi, saako sovellus käyttää mainostunnistettasi personoituihin mainoksiin Näet edelleen mainoksia, mutta ei-personoituja Face ID- ja Touch ID -tunnistuksen suorittaa iOS. Sovellus saa vain kyllä/ei-tuloksen eikä koskaan näe biometrisiä tietojasi.</p>
 <p>Sovellus voi pyytää sijaintioikeutta yhdessä erityistapauksessa: iOS liittää sijaintilupakyselyn joihinkin kameratoimintoihin. Sovellus ei kerää, tallenna eikä lähetä sijaintiasi. Voit turvallisesti valita “Älä salli”; kaikki ominaisuudet toimivat edelleen.</p>
 <h2>5. Kolmansien osapuolten palveluiden keräämät tiedot</h2>
 <p>Ilmaisversiota rahoitetaan mainoksilla ja koostetuilla käyttötilastoilla. Näitä palveluita ylläpitää Google, ja ne ovat ainoat osapuolet, jotka saavat tietoja sovellukselta.</p>
@@ -1363,6 +1389,8 @@ border:1px solid var(--line);border-radius:999px;padding:8px 32px 8px 14px;curso
 <p>Kassakaappiasi ei varmuuskopioida meille. Kun päätät varmuuskopioida tai siirtää, tiedot menevät määrittämääsi kohteeseen, eivät meille:</p>
 <p>WebDAV-palvelin (esimerkiksi NAS, itse isännöity palvelin tai WebDAV:tä tarjoava pilvipalvelu) — tiedot lähetetään antamaasi osoitteeseen ja tilille. Tunnisteet tallennetaan laitteesi iOS Keychainiin.</p>
 <p>Aliyun Drive — jos yhdistät oman Aliyun Drive -tilisi, valitsemasi tiedot lähetetään kyseiselle tilille.</p>
+<p>iCloud Drive -varmuuskopio (sisäänrakennettu SPV:hen) – voit varmuuskopioida holvisi omaan iCloud Drive -tiliisi sovelluksen yksityiseen iCloud-säiliöön. Varmuuskopio salataan laitteellasi AES-256-GCM-menetelmällä avaimella, joka johdetaan varmuuskopiosalasanastasi (PBKDF2-HMAC-SHA256, 200 000 kierrosta). Meillä ei ole avainta emmekä voi purkaa salausta.</p>
+
 <p>iCloud / laitteen varmuuskopio — jos iCloud-varmuuskopiointi on käytössä laitteellasi ja sovelluksen tiedot sisältyvät siihen, Apple tallentaa salatun kopion Apple-tilisi alle. Voit jättää sovelluksen iCloud-varmuuskopioinnin ulkopuolelle iOS:n asetuksissa → Apple-tilisi → iCloud → Hallitse tilin tallennustilaa.</p>
 <p>Paikallinen Wi-Fi- tai FTP-siirto — siirtosivun ollessa avoinna samassa verkossa oleva tietokone voi lukea ja kirjoittaa sovellusta. Yhteys rajoittuu paikalliseen verkkoosi ja päättyy, kun suljet sivun.</p>
 <p>Jokaista kohdetta sääntää sen oma tietosuojakäytäntö. Sinun vastuullasi on valita luottamasi kohteet.</p>

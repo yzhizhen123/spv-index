@@ -3,8 +3,8 @@
 **App:** SPV – Private Photo Vault (iOS)
 **Developer:** an independent individual developer ("we", "us", "our")
 **Contact:** a26225737@gmail.com
-**Last updated:** December 12, 2026
-**Effective date:** December 12, 2026
+**Last updated:** December 25, 2026
+**Effective date:** December 25, 2026
 
 ---
 
@@ -15,7 +15,7 @@
 - **We do not sell your personal information.**
 - The app uses **Google Firebase Analytics** (usage statistics) and **Google AdMob** (advertising in the free version). These services may collect device and usage data as described in Section 5.
 - **Purchases are processed by Apple.** We never see your card details.
-- **Backups happen only when you start them**, to a storage service you control (Section 7).
+- **Backups happen only when you start them** — or when the optional automatic backup you enable runs (at most once a day after changes) — to a storage destination you control (Section 7).
 
 ---
 
@@ -39,7 +39,7 @@ The following is created and stored **only inside the app's private storage on y
 - Your passcode, lock type, and app settings (theme, icon choice, sort order).
 - Local logs about unlock attempts, needed to show you the break-in history.
 
-**We do not receive any of the above.** There is no upload of vault content to us, no remote copy, and no way for us to read, restore or decrypt it. If you delete the app, this data is deleted with it and cannot be recovered by us.
+**We do not receive any of the above.** There is no upload of vault content to us and no way for us to read, restore or decrypt it. Apart from a backup you start yourself or the automatic backup you enable (Section 7), there is no remote copy. If you delete the app, data stored on this device is deleted with it and cannot be recovered by us.
 
 ---
 
@@ -54,7 +54,6 @@ iOS asks for permission the first time a feature needs it. You can refuse any of
 | **Microphone** | To record voice memos and audio inside the app | In-app recording is unavailable |
 | **Local Network** | To run a temporary transfer page so a computer on the same Wi-Fi can send files to the app | Wi-Fi transfer is unavailable |
 | **Face ID / Touch ID** | To unlock the vault without typing your passcode | You can still unlock with the passcode |
-| **Notifications** | To show break-in alerts you enabled | No break-in alerts |
 | **App Tracking Transparency** | To ask whether the app may use your advertising identifier for personalized ads | You still see ads, but non-personalized |
 
 Face ID and Touch ID matching is performed by iOS. The app only receives a yes/no result and never sees your biometric data.
@@ -107,6 +106,7 @@ We never receive your name, email, billing address or card number. Manage or can
 
 Your vault is not backed up to us. When you choose to back up or transfer, the data goes **to a destination you configure**, not to us:
 
+- **iCloud Drive backup built into SPV** — you can back up your vault to your own iCloud Drive, inside the app's private iCloud container. The backup is encrypted on your device with AES-256-GCM using a key derived from your backup password (PBKDF2-HMAC-SHA256, 200,000 rounds); we hold neither the key nor the data and cannot decrypt it. If you enable automatic backup, it runs at most once a day after changes.
 - **WebDAV server** (for example, a NAS, a self-hosted server, or a cloud drive that offers WebDAV) — the files are sent to the address and account you entered. Credentials are stored in the iOS Keychain on your device.
 - **Aliyun Drive** — if you connect your own Aliyun Drive account, files you select are sent to that account.
 - **iCloud / device backup** — if iCloud Backup is enabled on your device and the app's data is included, Apple stores an encrypted copy under your Apple Account. You can exclude the app from iCloud Backup in **iOS Settings → your Apple Account → iCloud → Manage Account Storage**.

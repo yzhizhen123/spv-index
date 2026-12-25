@@ -3,7 +3,7 @@
 **App:** SPV – Private Photo Vault (iOS)
 **Licensor:** an independent individual developer ("we", "us", "our")
 **Contact:** a26225737@gmail.com
-**Last updated:** December 12, 2026
+**Last updated:** December 25, 2026
 
 ---
 
@@ -56,7 +56,7 @@ The App offers the following auto-renewable subscriptions. The product names and
 | Subscription | Product ID | Length | Price (USD, reference) | Renewal |
 |---|---|---|---|---|
 | SPV PRO Monthly | `com.zz.MyPrivateFile.subscription.1.month` | 1 month | US$3.99 per month, first month free for eligible new subscribers | Auto-renews monthly |
-| SPV PRO Yearly | `com.zz.MyPrivateFile.subscription.1.year` | 12 months | US$19.99 per year | Auto-renews every 12 months |
+| SPV PRO Yearly | `com.zz.MyPrivateFile.subscription.1.year` | 12 months | US$16.99 per year | Auto-renews every 12 months |
 
 - **Price:** prices in the App are shown in your local currency and **may differ by region**; the price shown at the moment of purchase is the price that applies.
 - **Payment:** charged to your Apple Account at confirmation of purchase.
