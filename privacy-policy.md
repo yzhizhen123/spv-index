@@ -140,7 +140,7 @@ No method of storage is perfectly secure. If someone knows your device passcode,
 
 Depending on where you live, you may have the right to access, correct, delete, port or restrict the processing of your personal data, to object to processing, and to withdraw consent (for example, for personalized ads).
 
-Because vault content never leaves your device, most requests are satisfied directly in the app:
+Because vault content stays under your control, most requests are satisfied directly in the app:
 
 - **Access / portability:** use the app's export and backup features.
 - **Deletion:** delete items in the app, or delete the app to remove everything it stored.
